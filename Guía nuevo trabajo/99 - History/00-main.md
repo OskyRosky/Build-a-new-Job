@@ -6,6 +6,14 @@ Registro de cambios de [Main (página principal)](../../README.md). Lo más reci
 
 ## 2026-12-06
 
+- (Osky, en GitHub web) Título cambiado a "Guía en la obtención de una mejor posición laboral." e imagen `ima1.png` en la introducción.
+- Mejoras de presentación del README principal (sin cambiar el contenido):
+  - Insignias arriba: idioma, licencia y última actualización.
+  - Subtítulo de una línea que dice para quién es la guía.
+  - Espacios ocultos para imágenes futuras: `ima2.png` en "Cómo usar esta guía" e `ima3.png` en la visión del punto 9.
+  - Emoji por etapa en la tabla.
+  - "Empieza aquí 👉 Etapa 1" después de la tabla.
+  - Nueva sección "Licencia" y archivo `LICENSE` (CC BY 4.0).
 - Reescritura del README principal (pedido de Osky):
   - Nuevo título: "Guía en la construcción de un portafolio laboral".
   - Nueva introducción narrativa (alguien quiere un nuevo puesto; en vez de enviar CVs, construir cimientos para tener la mayor probabilidad de ser contratado). La frase "no es una guía para enviar CVs" pasa al texto, sin el recuadro destacado.
