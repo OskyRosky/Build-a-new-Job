@@ -62,4 +62,4 @@ Todos los cambios de la guía quedan registrados por sección en [99 - History](
 
 ## Imágen de test
 
-![job](/resources/ima1.png)
+![job](/ima/ima1.png)
