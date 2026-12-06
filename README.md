@@ -8,9 +8,9 @@
 
 ¿Quieres un nuevo puesto laboral? Un nuevo empleo, un cargo distinto o empezar en otra empresa.
 
-**¿Cuál es la mejor forma de obtenerlo?**
-
 ![ml3](/ima/ima1.png)
+
+**¿Cuál es la mejor forma de obtenerlo?**
 
 No es enviar currículums sin parar. Es construir antes **cimientos fuertes**: saber quién eres como profesional, cómo te presentas, qué has logrado y a dónde vas. Así llegas a las ofertas y entrevistas con la mayor probabilidad de ser contratado.
 
