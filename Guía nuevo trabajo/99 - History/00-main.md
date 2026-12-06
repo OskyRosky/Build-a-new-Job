@@ -6,6 +6,7 @@ Registro de cambios de [Main (página principal)](../../README.md). Lo más reci
 
 ## 2026-12-06
 
+- Texto más corto y directo (pedido de Osky): subtítulo como encabezado grande con 🎯; intro nueva ("¿Quieres un nuevo puesto laboral?" y en línea aparte, en negrita, "¿Cuál es la mejor forma de obtenerlo?"); "Cómo usar esta guía" en 3 puntos; textos de etapas, principios, contribuir y licencia recortados sin cambiar ideas.
 - (Osky, en GitHub web) Título cambiado a "Guía en la obtención de una mejor posición laboral." e imagen `ima1.png` en la introducción.
 - Mejoras de presentación del README principal (sin cambiar el contenido):
   - Insignias arriba: idioma, licencia y última actualización.

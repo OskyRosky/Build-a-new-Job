@@ -4,33 +4,33 @@
 [![Licencia: CC BY 4.0](https://img.shields.io/badge/licencia-CC%20BY%204.0-lightgrey)](LICENSE)
 ![Última actualización](https://img.shields.io/github/last-commit/OskyRosky/Build-a-new-Job?label=última%20actualización)
 
-*Para cualquier persona que quiere un nuevo empleo, un nuevo cargo o un cambio laboral, y quiere llegar preparada.*
+### 🎯 Para cualquier persona que quiere un nuevo empleo, un nuevo cargo o un cambio laboral, y quiere llegar preparada.
 
-Imagina que quieres un nuevo puesto. Puede ser un nuevo empleo, un cargo distinto o empezar en otra empresa o institución. La pregunta es: ¿cuál es la mejor forma de proceder?
+¿Quieres un nuevo puesto laboral? Un nuevo empleo, un cargo distinto o empezar en otra empresa.
+
+**¿Cuál es la mejor forma de obtenerlo?**
 
 ![ml3](/ima/ima1.png)
 
-Casi siempre la primera reacción es empezar a enviar currículums. Pero lanzar candidaturas sin preparación rara vez funciona. Lo que de verdad marca la diferencia es construir antes unos **cimientos fuertes**: tener claro quién eres como profesional, cómo te presentas, qué has logrado y a dónde quieres llegar. Así, cuando llegue el momento de las ofertas y las entrevistas, tendrás la mayor probabilidad de ser contratado.
+No es enviar currículums sin parar. Es construir antes **cimientos fuertes**: saber quién eres como profesional, cómo te presentas, qué has logrado y a dónde vas. Así llegas a las ofertas y entrevistas con la mayor probabilidad de ser contratado.
 
-Para eso existe esta guía. No es una guía para enviar CVs, sino para construir esos cimientos, y a la vez para empezar a construir algo propio. Sirve para cualquier perfil: ingeniería de software, administración, medicina, docencia, diseño y más.
+Para eso es esta guía. Sirve para cualquier perfil: software, administración, medicina, docencia, diseño y más.
 
 ## Cómo usar esta guía
 
 <!-- Imagen pendiente: ![como-usar](/ima/ima2.png) -->
 
-Esta guía busca darte la mayor probabilidad de éxito cuando quieras un nuevo trabajo, un nuevo cargo o un cambio laboral dentro de una empresa o institución. Para lograrlo, hay ciertos aspectos que conviene tener claros antes de postular.
-
-Se recomienda avanzar en orden, etapa por etapa, porque cada una se apoya en la anterior. En cada etapa encontrarás ejemplos de currículums, preguntas y formas de presentarte. Tómalos como referencia y adáptalos a tu propia historia.
-
-No es una guía para leer una sola vez. Vuelve a ella periódicamente, y sobre todo cada vez que tengas una nueva oferta o una nueva entrevista. Cada repaso te ayuda a llegar mejor preparado.
+- **Avanza en orden.** Cada etapa se apoya en la anterior.
+- **Usa los ejemplos como referencia.** CVs, preguntas y formas de presentarte, adaptados a tu historia.
+- **Vuelve a ella.** Repásala periódicamente y cada vez que tengas una nueva oferta o entrevista.
 
 ## Las 8 etapas (+1 visión final)
 
-Las etapas 1 a 8 aumentan tu probabilidad de optar por una mejor posición laboral, ya sea un nuevo contrato en otra empresa o un nuevo cargo dentro de la tuya. La etapa 9 es la visión de fondo: el empleo es la plataforma, no el destino. El verdadero bienestar viene de tener fuentes de ingreso propias y diversificadas.
+Las etapas 1 a 8 aumentan tu probabilidad de lograr una mejor posición laboral, en otra empresa o en la tuya. La 9 es la visión de fondo: el empleo es la plataforma, no el destino. El verdadero bienestar viene de tener ingresos propios y diversificados.
 
 <!-- Imagen pendiente: ![vision-9](/ima/ima3.png) -->
 
-En cada etapa verás la pregunta que responde y el entregable que deberías tener al terminarla. Úsalos para comprobar si de verdad estás cumpliendo con cada etapa.
+Cada etapa tiene una pregunta y un entregable. Úsalos para saber si ya la cumpliste.
 
 | # | Etapa | Pregunta que responde | Entregable |
 |---|-------|----------------------|------------|
@@ -48,7 +48,7 @@ En cada etapa verás la pregunta que responde y el entregable que deberías tene
 
 ## Principios
 
-Estas son las ideas que atraviesan toda la guía. Te sirven para tomar decisiones cuando no sepas cómo seguir.
+Las ideas que guían todas las decisiones.
 
 ### Principios de claridad
 
@@ -70,12 +70,12 @@ Estas son las ideas que atraviesan toda la guía. Te sirven para tomar decisione
 
 ## Contribuir
 
-Si esta guía te parece útil, te agradeceríamos mucho que le dieras una ⭐ estrella al repositorio.
+¿Te sirvió? Dale una ⭐ al repositorio.
 
-Y si conoces a alguien que está sin empleo o que busca una nueva posición, compártele este enlace y anímale a leer la guía. Puede ayudarle a prepararse mejor y a aumentar sus probabilidades de conseguir el trabajo que busca.
+¿Conoces a alguien sin empleo o que busca una nueva posición? Compártele esta guía.
 
 ¿Encontraste un recurso útil o una buena pregunta de entrevista? Abre un *issue* o un *pull request*.
 
 ## Licencia
 
-Esta guía se comparte bajo la licencia [Creative Commons Atribución 4.0 (CC BY 4.0)](LICENSE). Puedes usarla, adaptarla y compartirla libremente, siempre que menciones la fuente.
+Esta guía se comparte bajo la licencia [Creative Commons Atribución 4.0 (CC BY 4.0)](LICENSE). Úsala, adáptala y compártela, citando la fuente.
