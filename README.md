@@ -1,6 +1,8 @@
-# Guía en la construcción de un portafolio laboral
+# Guía en la obtención de una mejor posición laboral.
 
 Imagina que quieres un nuevo puesto. Puede ser un nuevo empleo, un cargo distinto o empezar en otra empresa o institución. La pregunta es: ¿cuál es la mejor forma de proceder?
+
+![ml3](/ima/ima1.png)
 
 Casi siempre la primera reacción es empezar a enviar currículums. Pero lanzar candidaturas sin preparación rara vez funciona. Lo que de verdad marca la diferencia es construir antes unos **cimientos fuertes**: tener claro quién eres como profesional, cómo te presentas, qué has logrado y a dónde quieres llegar. Así, cuando llegue el momento de las ofertas y las entrevistas, tendrás la mayor probabilidad de ser contratado.
 
