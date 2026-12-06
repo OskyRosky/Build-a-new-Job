@@ -24,8 +24,6 @@ Tu perfil tiene que estar claro en dos momentos:
 
 ## Paso 1. Nombra tu perfil como lo nombra el mercado
 
-![Nombra tu perfil](../../ima/ima5.png)
-
 Usa el título que aparece en las ofertas, no uno inventado.
 
 - ✅ Software Engineer, Product Manager, Data Analyst, Data Engineer, Administrador de Operaciones, Médico Internista, Economista.
