@@ -3,11 +3,11 @@
 
 # Etapa 1: Definir tu perfil profesional
 
+![Descubrir tu perfil profesional](../../ima/ima3.png)
+
 Antes de buscar, necesitas responder con claridad: **¿qué tipo de profesional soy y qué le ofrezco al mercado?**
 
 Si no puedes explicarlo en una frase, nadie más podrá: ni los sistemas que filtran CVs ni el recruiter.
-
-<!-- Imagen pendiente: ![perfil](../../ima/ima4.png) -->
 
 ## ¿Por qué empezar aquí?
 
@@ -86,7 +86,7 @@ Saber de antemano qué quieres te ayuda a filtrar ofertas:
 
 Toma 10 ofertas de tu perfil objetivo y marca cuántas veces aparece cada habilidad. Las que aparecen en 7 o más son **obligatorias**: si te falta alguna, va directo a tu plan de formación (Etapa 6).
 
-<!-- Imagen pendiente: ![validacion](../../ima/ima5.png) -->
+![Ejercicio de validación](../../ima/ima4.png)
 
 ## Plantilla
 
