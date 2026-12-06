@@ -14,15 +14,14 @@ Sirve para cualquier perfil (ingeniería de software, administración, medicina,
 
 | # | Etapa | Pregunta que responde | Entregable |
 |---|-------|----------------------|------------|
-| 1 | [Perfil profesional](01-perfil-profesional/) | ¿Qué soy y qué le ofrezco al mercado? | Ficha de perfil + top 5 habilidades |
-| 2 | [Presencia y marca](02-presencia-y-marca/) | ¿Cómo me presento y cómo me encuentran? | LinkedIn, CV y sitio web actualizados |
-| 3 | [Portafolio (STAR)](03-portafolio-star/) | ¿Qué he hecho y qué impacto tuvo? | 3 a 6 proyectos descritos en formato STAR |
-| 4 | [Seguimiento](04-seguimiento/) | ¿A qué postulo, por qué y cuánto encaja? | Tracker (CSV/Excel o huntr.co) |
-| 5 | [Postular](05-postular/) | ¿Dónde y cómo postulo? | Lista de empresas objetivo + postulaciones |
-| 6 | [Constancia y formación](06-constancia-y-formacion/) | ¿Qué hago mientras espero? | Rutina semanal + plan de aprendizaje |
-| 7 | [Entrevistas](07-entrevistas/) | ¿Cómo me preparo para cada conversación? | Preparación JD vs CV + banco de preguntas |
-| 8 | [Mejores ofertas](08-mejores-ofertas/) | ¿Esta oferta vale la pena? | Matriz para evaluar ofertas |
-
+| 1 | [Perfil profesional](Gu%C3%ADa%20nuevo%20trabajo/01-perfil-profesional/) | ¿Qué soy y qué le ofrezco al mercado? | Ficha de perfil + top 5 habilidades |
+| 2 | [Presencia y marca](Gu%C3%ADa%20nuevo%20trabajo/02-presencia-y-marca/) | ¿Cómo me presento y cómo me encuentran? | LinkedIn, CV y sitio web actualizados |
+| 3 | [Portafolio (STAR)](Gu%C3%ADa%20nuevo%20trabajo/03-portafolio-star/) | ¿Qué he hecho y qué impacto tuvo? | 3 a 6 proyectos descritos en formato STAR |
+| 4 | [Seguimiento](Gu%C3%ADa%20nuevo%20trabajo/04-seguimiento/) | ¿A qué postulo, por qué y cuánto encaja? | Tracker (CSV/Excel o huntr.co) |
+| 5 | [Postular](Gu%C3%ADa%20nuevo%20trabajo/05-postular/) | ¿Dónde y cómo postulo? | Lista de empresas objetivo + postulaciones |
+| 6 | [Constancia y formación](Gu%C3%ADa%20nuevo%20trabajo/06-constancia-y-formacion/) | ¿Qué hago mientras espero? | Rutina semanal + plan de aprendizaje |
+| 7 | [Entrevistas](Gu%C3%ADa%20nuevo%20trabajo/07-entrevistas/) | ¿Cómo me preparo para cada conversación? | Preparación JD vs CV + banco de preguntas |
+| 8 | [Mejores ofertas](Gu%C3%ADa%20nuevo%20trabajo/08-mejores-ofertas/) | ¿Esta oferta vale la pena? | Matriz para evaluar ofertas |
 ## Principios
 
 - **Calidad sobre cantidad.** 10 postulaciones bien elegidas valen más que 100 al azar.
