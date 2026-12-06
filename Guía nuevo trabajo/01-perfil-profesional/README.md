@@ -52,7 +52,7 @@ Puede haber mezclas, como un senior con funciones de lead. Lo importante es ser 
 
 ## Paso 3. Lista tus habilidades y elige un top 5 de cada tipo
 
-![Top 5 de habilidades](../../ima/ima6.png)
+
 
 | Tipo | Qué es | Ejemplos |
 |------|--------|----------|
@@ -61,6 +61,8 @@ Puede haber mezclas, como un senior con funciones de lead. Lo importante es ser 
 | **De dominio** | Industria o sector que conoces | Banca, salud, educación, logística, sector público |
 
 No llenes la lista de todo lo que sabes. Elige **un top 5 por cada tipo**: las que más te diferencian y más piden las ofertas que te interesan.
+
+![Top 5 de habilidades](../../ima/ima6.png)
 
 ## Paso 4. Escribe tu propuesta de valor
 
