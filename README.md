@@ -46,6 +46,8 @@ Cada etapa tiene una pregunta y un entregable. Úsalos para saber si ya la cumpl
 
 **Empieza aquí 👉 [Etapa 1: Perfil profesional](Gu%C3%ADa%20nuevo%20trabajo/01-perfil-profesional/)**
 
+![ml3](/ima/ima2.png)
+
 ## Principios
 
 Las ideas que guían todas las decisiones.
