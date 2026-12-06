@@ -4,7 +4,7 @@ _Última actualización: AAAA-MM-DD_
 
 ## 1. Identidad profesional
 - **Título de perfil (como lo dice el mercado):**
-- **Nivel:** junior / semi-senior / senior / lead / gerente
+- **Nivel:** junior / mid / senior / lead
 - **Años de experiencia relevante:**
 - **Industria(s) que conozco:**
 
