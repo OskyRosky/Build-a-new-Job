@@ -59,3 +59,7 @@ Todos los cambios de la guía quedan registrados por sección en [99 - History](
 ## Contribuir
 
 ¿Encontraste un recurso útil o una pregunta de entrevista buena? Abre un *issue* o un *pull request*.
+
+## Imágen de test
+
+![job](/resources/ima1.png)
