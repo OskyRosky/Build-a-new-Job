@@ -6,6 +6,15 @@ Registro de cambios de [Main (página principal)](../../README.md). Lo más reci
 
 ## 2026-12-06
 
+- Reescritura del README principal (pedido de Osky):
+  - Nuevo título: "Guía en la construcción de un portafolio laboral".
+  - Nueva introducción narrativa (alguien quiere un nuevo puesto; en vez de enviar CVs, construir cimientos para tener la mayor probabilidad de ser contratado). La frase "no es una guía para enviar CVs" pasa al texto, sin el recuadro destacado.
+  - "Cómo usar esta guía" en prosa: avanzar en orden, usar los ejemplos como referencia, volver a la guía periódicamente y en cada oferta.
+  - "Las 8 etapas (+1 visión final)": texto ajustado (las etapas 1 a 8 aumentan la probabilidad de optar por una mejor posición laboral) y explicación de la pregunta y el entregable de cada etapa.
+  - Principios con frase introductoria y agrupados en claridad, técnicos, crecimiento y bienestar.
+  - Eliminadas las secciones "Estructura del repositorio", "Historial" e "Imágen de test".
+  - "Contribuir": pide una estrella y compartir la guía con personas sin empleo o que buscan una nueva posición.
+- (Osky) Nueva sección "Imágen de test" al final del README con `![job](/resources/ima1.png)`, y nueva carpeta `ima/` con `ima1.png`. Ojo: la imagen está en `ima/`, no en `resources/`, así que el enlace no la muestra; la ruta correcta sería `ima/ima1.png`. También se creó la carpeta vacía `docs/`.
 - Creada la carpeta `99 - History` con un historial .md por sección (00-main a 09-bienestar-laboral) y enlace desde la sección "Historial" del README principal.
 - Creada la carpeta `00 - Main` (reservada para el menú principal; aún vacía).
 - Título y descripción: la guía también apunta a construir algo propio, no solo a conseguir empleo.

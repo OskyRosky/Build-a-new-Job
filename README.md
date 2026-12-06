@@ -1,18 +1,24 @@
-# Guía para conseguir un nuevo trabajo
+# Guía en la construcción de un portafolio laboral
 
-> No es una guía para "enviar CVs". Es una guía para **construir los cimientos** que te permiten postular, con confianza, a los mejores puestos del mercado, y a la vez construir algo propio.
+Imagina que quieres un nuevo puesto. Puede ser un nuevo empleo, un cargo distinto o empezar en otra empresa o institución. La pregunta es: ¿cuál es la mejor forma de proceder?
 
-Sirve para cualquier perfil (ingeniería de software, administración, medicina, docencia, diseño...). Cada etapa tiene una explicación corta, un checklist y plantillas que puedes copiar y adaptar.
+Casi siempre la primera reacción es empezar a enviar currículums. Pero lanzar candidaturas sin preparación rara vez funciona. Lo que de verdad marca la diferencia es construir antes unos **cimientos fuertes**: tener claro quién eres como profesional, cómo te presentas, qué has logrado y a dónde quieres llegar. Así, cuando llegue el momento de las ofertas y las entrevistas, tendrás la mayor probabilidad de ser contratado.
+
+Para eso existe esta guía. No es una guía para enviar CVs, sino para construir esos cimientos, y a la vez para empezar a construir algo propio. Sirve para cualquier perfil: ingeniería de software, administración, medicina, docencia, diseño y más.
 
 ## Cómo usar esta guía
 
-1. Avanza **en orden**: cada etapa se apoya en la anterior.
-2. Copia las plantillas a tu propia carpeta (o haz *fork* del repo) y complétalas con tu información.
-3. Revisa la guía completa cada 3 a 6 meses, aunque no estés buscando trabajo. Tu perfil cambia.
+Esta guía busca darte la mayor probabilidad de éxito cuando quieras un nuevo trabajo, un nuevo cargo o un cambio laboral dentro de una empresa o institución. Para lograrlo, hay ciertos aspectos que conviene tener claros antes de postular.
+
+Se recomienda avanzar en orden, etapa por etapa, porque cada una se apoya en la anterior. En cada etapa encontrarás ejemplos de currículums, preguntas y formas de presentarte. Tómalos como referencia y adáptalos a tu propia historia.
+
+No es una guía para leer una sola vez. Vuelve a ella periódicamente, y sobre todo cada vez que tengas una nueva oferta o una nueva entrevista. Cada repaso te ayuda a llegar mejor preparado.
 
 ## Las 8 etapas (+1 visión final)
 
-Las etapas 1 a 8 te llevan a conseguir un buen trabajo. La 9 es la visión de fondo: el empleo es una plataforma, no el destino. El verdadero bienestar viene de tener fuentes de ingreso propias y diversificadas.
+Las etapas 1 a 8 aumentan tu probabilidad de optar por una mejor posición laboral, ya sea un nuevo contrato en otra empresa o un nuevo cargo dentro de la tuya. La etapa 9 es la visión de fondo: el empleo es la plataforma, no el destino. El verdadero bienestar viene de tener fuentes de ingreso propias y diversificadas.
+
+En cada etapa verás la pregunta que responde y el entregable que deberías tener al terminarla. Úsalos para comprobar si de verdad estás cumpliendo con cada etapa.
 
 | # | Etapa | Pregunta que responde | Entregable |
 |---|-------|----------------------|------------|
@@ -28,38 +34,30 @@ Las etapas 1 a 8 te llevan a conseguir un buen trabajo. La 9 es la visión de fo
 
 ## Principios
 
+Estas son las ideas que atraviesan toda la guía. Te sirven para tomar decisiones cuando no sepas cómo seguir.
+
+### Principios de claridad
+
 - **Calidad sobre cantidad.** 10 postulaciones bien elegidas valen más que 100 al azar.
 - **Evidencia sobre adjetivos.** No digas "proactivo"; muestra un proyecto con resultados medibles.
+
+### Principios técnicos
+
 - **Sitio de la empresa primero.** LinkedIn sirve para descubrir; postular en el sitio de carreras de la empresa suele ser más seguro.
-- **Nunca dejes de formarte.** La espera es tiempo de mejora, no de pausa.
 - **Registra todo.** Lo que no se mide, no se mejora.
+
+### Principios de crecimiento
+
+- **Nunca dejes de formarte.** La espera es tiempo de mejora, no de pausa.
+
+### Principios de bienestar
+
 - **No pongas todos los huevos en una canasta.** Empleo, negocio e inversiones tienen riesgo. Diversifica de forma controlada y reflexionada, y cuida siempre el flujo de caja.
-
-## Estructura del repositorio
-
-    .
-    ├── README.md                         ← estás aquí
-    └── Guía nuevo trabajo/
-        ├── 00 - Main/                    ← menú principal (en construcción)
-        ├── 01-perfil-profesional/        ← plantilla-perfil.md
-        ├── 02-presencia-y-marca/         ← checklist-linkedin-cv.md
-        ├── 03-portafolio-star/           ← plantilla-star.md
-        ├── 04-seguimiento/               ← tracker-postulaciones.csv
-        ├── 05-postular/                  ← empresas-objetivo.csv
-        ├── 06-constancia-y-formacion/    ← plan-semanal.md
-        ├── 07-entrevistas/               ← banco-preguntas.md, jd-vs-cv.md
-        ├── 08-mejores-ofertas/           ← matriz-evaluacion-oferta.md
-        ├── 09-bienestar-laboral/         ← README.md
-        └── 99 - History/                 ← historial de cambios por sección
-
-## Historial
-
-Todos los cambios de la guía quedan registrados por sección en [99 - History](Gu%C3%ADa%20nuevo%20trabajo/99%20-%20History/).
 
 ## Contribuir
 
-¿Encontraste un recurso útil o una pregunta de entrevista buena? Abre un *issue* o un *pull request*.
+Si esta guía te parece útil, te agradeceríamos mucho que le dieras una ⭐ estrella al repositorio.
 
-## Imágen de test
+Y si conoces a alguien que está sin empleo o que busca una nueva posición, compártele este enlace y anímale a leer la guía. Puede ayudarle a prepararse mejor y a aumentar sus probabilidades de conseguir el trabajo que busca.
 
-![job](/resources/ima1.png)
+¿Encontraste un recurso útil o una buena pregunta de entrevista? Abre un *issue* o un *pull request*.
