@@ -37,6 +37,9 @@ Ese título va en **todos lados**: titular de LinkedIn, encabezado del CV, sitio
 - Palabras y frases clave que se repiten (herramientas, metodologías, responsabilidades).
 - Perfiles parecidos al tuyo que aparecen junto a esas ofertas.
 
+![Top 5 de habilidades](../../ima/ima5.png)
+
+
 Con esa lista vas a construir y ajustar todo lo que sigue.
 
 ## Paso 2. Define tu nivel con honestidad
@@ -66,7 +69,7 @@ No llenes la lista de todo lo que sabes. Elige **un top 5 por cada tipo**: las q
 
 ## Paso 4. Escribe tu propuesta de valor
 
-![Propuesta de valor](../../ima/ima7.png)
+
 
 Una o dos frases que resuman quién eres y qué aportas:
 
@@ -77,6 +80,8 @@ Ejemplos:
 - "Soy Data Analyst con 3 años en banca. Me especializo en SQL, Power BI y modelos de riesgo, y reduje en 40% el tiempo de los reportes mensuales."
 - "Soy Product Manager con 5 años en e-commerce. Lidero equipos de producto y aumenté la conversión del checkout en 15%."
 - "Soy médica internista con 6 años en hospital público, con experiencia en gestión de pacientes crónicos y formación de residentes."
+
+![Propuesta de valor](../../ima/ima7.png)
 
 ## Paso 5. Define qué buscas
 
