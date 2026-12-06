@@ -1,3 +1,6 @@
+<!-- nav -->
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 1: Perfil profesional](../01-perfil-profesional/) · [Etapa 3: Portafolio (STAR) →](../03-portafolio-star/)
+
 # Etapa 2: Presencia y presentación
 
 Antes de salir al mercado, define **cómo te describes** y asegúrate de que los recruiters **te puedan encontrar**.
@@ -28,3 +31,8 @@ Tu presencia mínima:
 ## Checklist completo
 
 👉 [checklist-linkedin-cv.md](checklist-linkedin-cv.md)
+
+---
+
+<!-- nav -->
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 1: Perfil profesional](../01-perfil-profesional/) · [Etapa 3: Portafolio (STAR) →](../03-portafolio-star/)

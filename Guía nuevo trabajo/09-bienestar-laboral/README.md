@@ -1,3 +1,6 @@
+<!-- nav -->
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 8: Mejores ofertas](../08-mejores-ofertas/)
+
 # 9: El verdadero bienestar laboral
 
 > Las etapas 1 a 8 te ayudan a conseguir un **buen trabajo**. Este punto 9 no es una etapa más de la búsqueda: es **la visión de fondo**. El objetivo último no es trabajar para alguien, es **construir algo propio**.
@@ -74,4 +77,5 @@ Todo tiene riesgo: el empleo, el negocio y el *trading*. La respuesta no es camb
 
 ---
 
-Volver al [inicio de la guía](../../README.md).
+<!-- nav -->
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 8: Mejores ofertas](../08-mejores-ofertas/)

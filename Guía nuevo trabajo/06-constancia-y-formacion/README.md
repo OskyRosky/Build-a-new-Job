@@ -1,3 +1,6 @@
+<!-- nav -->
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 5: Postular](../05-postular/) · [Etapa 7: Entrevistas →](../07-entrevistas/)
+
 # Etapa 6: Constancia y formación continua
 
 Buscar trabajo es una maratón. Las respuestas tardan semanas. **No bajes los brazos** y, sobre todo, **no esperes de brazos cruzados**: la espera es el mejor momento para mejorar.
@@ -36,3 +39,8 @@ Convierte lo aprendido en **evidencia**: un certificado, un proyecto nuevo en tu
 ## Plantilla
 
 👉 [plan-semanal.md](plan-semanal.md)
+
+---
+
+<!-- nav -->
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 5: Postular](../05-postular/) · [Etapa 7: Entrevistas →](../07-entrevistas/)

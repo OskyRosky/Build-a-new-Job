@@ -1,3 +1,6 @@
+<!-- nav -->
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 6: Constancia y formación](../06-constancia-y-formacion/) · [Etapa 8: Mejores ofertas →](../08-mejores-ofertas/)
+
 # Etapa 7: Preparación para entrevistas
 
 Cuando lleguen las respuestas, prepárate para **cada conversación**. Un proceso típico:
@@ -37,3 +40,8 @@ Cuando lleguen las respuestas, prepárate para **cada conversación**. Un proces
 
 - 👉 [jd-vs-cv.md](jd-vs-cv.md): comparación oferta vs tu perfil
 - 👉 [banco-preguntas.md](banco-preguntas.md): preguntas frecuentes y preguntas para el entrevistador
+
+---
+
+<!-- nav -->
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 6: Constancia y formación](../06-constancia-y-formacion/) · [Etapa 8: Mejores ofertas →](../08-mejores-ofertas/)

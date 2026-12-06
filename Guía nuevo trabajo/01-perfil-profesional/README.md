@@ -1,3 +1,6 @@
+<!-- nav -->
+[🏠 Volver a la guía general](../../README.md) · [Etapa 2: Presencia y marca →](../02-presencia-y-marca/)
+
 # Etapa 1: Definir tu perfil profesional
 
 Antes de buscar, necesitas responder con claridad: **¿qué tipo de profesional soy y qué le ofrezco al mercado?**
@@ -26,3 +29,8 @@ Toma 10 ofertas de tu perfil objetivo y marca cuántas veces aparece cada habili
 ## Plantilla
 
 👉 [plantilla-perfil.md](plantilla-perfil.md)
+
+---
+
+<!-- nav -->
+[🏠 Volver a la guía general](../../README.md) · [Etapa 2: Presencia y marca →](../02-presencia-y-marca/)

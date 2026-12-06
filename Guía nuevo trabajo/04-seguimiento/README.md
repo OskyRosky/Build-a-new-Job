@@ -1,3 +1,6 @@
+<!-- nav -->
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 3: Portafolio (STAR)](../03-portafolio-star/) · [Etapa 5: Postular →](../05-postular/)
+
 # Etapa 4: Herramienta de seguimiento de postulaciones
 
 **Antes de enviar la primera postulación**, prepara un lugar donde registrar a qué postulas, por qué, y qué tanto encaja con tu perfil.
@@ -43,3 +46,8 @@ Sin seguimiento: olvidas a quién escribiste, repites errores y no sabes qué fu
 ## Plantilla
 
 👉 [tracker-postulaciones.csv](tracker-postulaciones.csv): ábrelo con Excel o impórtalo en Google Sheets.
+
+---
+
+<!-- nav -->
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 3: Portafolio (STAR)](../03-portafolio-star/) · [Etapa 5: Postular →](../05-postular/)

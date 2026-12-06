@@ -1,3 +1,6 @@
+<!-- nav -->
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 4: Seguimiento](../04-seguimiento/) · [Etapa 6: Constancia y formación →](../06-constancia-y-formacion/)
+
 # Etapa 5: Lanzar las postulaciones
 
 Con perfil, presencia, portafolio y tracker listos, ahora sí: a postular.
@@ -45,3 +48,8 @@ Divide en tres niveles:
 ## Plantilla
 
 👉 [empresas-objetivo.csv](empresas-objetivo.csv)
+
+---
+
+<!-- nav -->
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 4: Seguimiento](../04-seguimiento/) · [Etapa 6: Constancia y formación →](../06-constancia-y-formacion/)

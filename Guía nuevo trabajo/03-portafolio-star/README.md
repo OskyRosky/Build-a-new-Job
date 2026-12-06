@@ -1,3 +1,6 @@
+<!-- nav -->
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 2: Presencia y marca](../02-presencia-y-marca/) · [Etapa 4: Seguimiento →](../04-seguimiento/)
+
 # Etapa 3: Portafolio de proyectos (formato STAR)
 
 Tu portafolio es la **evidencia** de lo que dices en tu CV y LinkedIn. Está ligado al CV (versión breve) y a tu sitio web (versión extendida).
@@ -30,3 +33,8 @@ STAR sirve dos veces: para describir proyectos en el CV/sitio web y para **respo
 ## Plantilla
 
 👉 [plantilla-star.md](plantilla-star.md)
+
+---
+
+<!-- nav -->
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 2: Presencia y marca](../02-presencia-y-marca/) · [Etapa 4: Seguimiento →](../04-seguimiento/)
