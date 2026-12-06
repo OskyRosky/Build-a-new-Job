@@ -1,0 +1,11 @@
+# Historial: Etapa 3: Portafolio (STAR)
+
+Registro de cambios de [Etapa 3: Portafolio (STAR)](../03-portafolio-star/). Lo más reciente va arriba.
+
+[← Índice del historial](README.md)
+
+## 2026-12-06
+
+- Barra de navegación arriba y abajo: volver a la guía general, etapa anterior y etapa siguiente.
+- Creación inicial de la etapa: README (explicación + checklist) y `plantilla-star.md`.
+

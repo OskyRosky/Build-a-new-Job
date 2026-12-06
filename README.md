@@ -40,6 +40,7 @@ Las etapas 1 a 8 te llevan a conseguir un buen trabajo. La 9 es la visión de fo
     .
     ├── README.md                         ← estás aquí
     └── Guía nuevo trabajo/
+        ├── 00 - Main/                    ← menú principal (en construcción)
         ├── 01-perfil-profesional/        ← plantilla-perfil.md
         ├── 02-presencia-y-marca/         ← checklist-linkedin-cv.md
         ├── 03-portafolio-star/           ← plantilla-star.md
@@ -48,7 +49,12 @@ Las etapas 1 a 8 te llevan a conseguir un buen trabajo. La 9 es la visión de fo
         ├── 06-constancia-y-formacion/    ← plan-semanal.md
         ├── 07-entrevistas/               ← banco-preguntas.md, jd-vs-cv.md
         ├── 08-mejores-ofertas/           ← matriz-evaluacion-oferta.md
-        └── 09-bienestar-laboral/         ← README.md
+        ├── 09-bienestar-laboral/         ← README.md
+        └── 99 - History/                 ← historial de cambios por sección
+
+## Historial
+
+Todos los cambios de la guía quedan registrados por sección en [99 - History](Gu%C3%ADa%20nuevo%20trabajo/99%20-%20History/).
 
 ## Contribuir
 
