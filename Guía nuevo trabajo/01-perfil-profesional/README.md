@@ -24,6 +24,8 @@ Tu perfil tiene que estar claro en dos momentos:
 
 ## Paso 1. Nombra tu perfil como lo nombra el mercado
 
+![Nombra tu perfil](../../ima/ima5.png)
+
 Usa el título que aparece en las ofertas, no uno inventado.
 
 - ✅ Software Engineer, Product Manager, Data Analyst, Data Engineer, Administrador de Operaciones, Médico Internista, Economista.
@@ -52,6 +54,8 @@ Puede haber mezclas, como un senior con funciones de lead. Lo importante es ser 
 
 ## Paso 3. Lista tus habilidades y elige un top 5 de cada tipo
 
+![Top 5 de habilidades](../../ima/ima6.png)
+
 | Tipo | Qué es | Ejemplos |
 |------|--------|----------|
 | **Técnicas / duras** | Lo que sabes hacer | Python, SQL, Excel avanzado, contabilidad NIIF, cirugía laparoscópica |
@@ -61,6 +65,8 @@ Puede haber mezclas, como un senior con funciones de lead. Lo importante es ser 
 No llenes la lista de todo lo que sabes. Elige **un top 5 por cada tipo**: las que más te diferencian y más piden las ofertas que te interesan.
 
 ## Paso 4. Escribe tu propuesta de valor
+
+![Propuesta de valor](../../ima/ima7.png)
 
 Una o dos frases que resuman quién eres y qué aportas:
 

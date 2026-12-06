@@ -28,7 +28,7 @@ Para eso es esta guía. Sirve para cualquier perfil: software, administración, 
 
 Las etapas 1 a 8 aumentan tu probabilidad de lograr una mejor posición laboral, en otra empresa o en la tuya. La 9 es la visión de fondo: el empleo es la plataforma, no el destino. El verdadero bienestar viene de tener ingresos propios y diversificados.
 
-<!-- Imagen pendiente: ![vision-9](/ima/ima5.png) -->
+<!-- Imagen pendiente: ![vision-9](/ima/ima8.png) -->
 
 Cada etapa tiene una pregunta y un entregable. Úsalos para saber si ya la cumpliste.
 
