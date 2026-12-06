@@ -3,9 +3,9 @@
 
 # Etapa 1: Definir tu perfil profesional
 
-![Descubrir tu perfil profesional](../../ima/ima3.png)
-
 Antes de buscar, necesitas responder con claridad: **¿qué tipo de profesional soy y qué le ofrezco al mercado?**
+
+![Descubrir tu perfil profesional](../../ima/ima3.png)
 
 Si no puedes explicarlo en una frase, nadie más podrá: ni los sistemas que filtran CVs ni el recruiter.
 
