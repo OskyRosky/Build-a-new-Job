@@ -1,5 +1,5 @@
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [Etapa 2: Presencia y marca →](../02-presencia-y-marca/)
+[🏠 Volver a la guía general](../../README.md) · [Etapa 2: Presentación y presencia →](../02-presencia-y-marca/)
 
 # Etapa 1: Definir tu perfil profesional
 
@@ -129,4 +129,4 @@ Leer esta etapa no basta. La claridad llega cuando lo trabajas y lo dejas por es
 ---
 
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [Etapa 2: Presencia y marca →](../02-presencia-y-marca/)
+[🏠 Volver a la guía general](../../README.md) · [Etapa 2: Presentación y presencia →](../02-presencia-y-marca/)

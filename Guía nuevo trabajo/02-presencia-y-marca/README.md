@@ -1,80 +1,133 @@
 <!-- nav -->
 [🏠 Volver a la guía general](../../README.md) · [← Etapa 1: Perfil profesional](../01-perfil-profesional/) · [Etapa 3: Portafolio (STAR) →](../03-portafolio-star/)
 
-# Etapa 2: Presencia y marca
+# Etapa 2: Presentación y presencia
 
-<!-- Imagen pendiente: ![presencia](../../ima/ima9.png) -->
+![Presentación y presencia](../../ima/ima9.png)
 
-Ya sabes qué eres y qué ofreces (Etapa 1). Ahora toca **mostrarlo**: que te encuentren y que, cuando te encuentren, entiendan tu perfil en segundos.
+En la Etapa 1 definiste **quién eres**. Ahora toca trabajar dos cosas:
 
-## ¿Por qué importa?
+- **Presentación:** cómo te muestras. Es la primera impresión que alguien tiene de lo que haces.
+- **Presencia:** dónde te encuentran y por dónde te contactan, si les gustó lo que vieron.
 
-**1. Si no te encuentran, no existes.** Los recruiters buscan candidatos en LinkedIn por palabras clave, y los sistemas de filtrado (ATS e IA) leen tu CV buscando esas mismas palabras. Un perfil incompleto o vago queda fuera antes de que alguien lo lea.
+Hoy muchos recruiters revisan tu LinkedIn y tu página web antes de llamarte. Lo que encuentren ahí decide si das el siguiente paso.
 
-**2. Todo debe contar la misma historia.** Tu título, tus fechas y tus logros deben coincidir en LinkedIn, CV y sitio web. Si un recruiter ve "Data Analyst" en uno y "Consultor" en otro, duda.
+## Parte 1. Presentación
 
-**3. Todo se alinea con tu perfil.** Lo que muestres aquí sale directo de la Etapa 1: tu título de mercado, tu top 5 y tu propuesta de valor.
+Como mínimo necesitas **dos presentaciones**: tu **currículum** y tu **perfil de LinkedIn**. Una **página web** es el tercer paso que te diferencia.
 
-## Tu presencia mínima
+### 1.1 El currículum
 
-| Canal | Para qué sirve | ¿Obligatorio? |
-|-------|----------------|---------------|
-| **LinkedIn** | Que te encuentren los recruiters; red de contactos | Sí |
-| **CV** | El documento que envías al postular | Sí |
-| **Sitio web / portafolio** | Profundizar en proyectos; diferenciarte | Recomendado |
-| **GitHub, Behance, Google Scholar, etc.** | Evidencia según tu profesión | Según el perfil |
+![El currículum](../../ima/ima10.png)
 
-## Paso 1. LinkedIn: que te encuentren
+El CV es la base: mucho de lo demás (LinkedIn, página web) se construye a partir de él.
 
-<!-- Imagen pendiente: ![linkedin](../../ima/ima10.png) -->
+**Estructura recomendada, en este orden:**
 
-| Elemento | Qué poner | Ejemplo |
-|----------|-----------|---------|
-| **Titular** | Título de mercado + especialidad + palabras clave | `Data Analyst \| SQL · Power BI · Python \| Banca` |
-| **Foto** | Rostro claro, fondo neutro | — |
-| **Banner** | Algo relacionado con tu profesión | Tu stack, tu sector o una frase de valor |
-| **Acerca de** | Propuesta de valor + 2-3 logros + qué buscas | Sale de tu plantilla de la Etapa 1 |
-| **Experiencia** | Logros medibles en cada puesto | "Reduje 40% el tiempo de reportes" |
-| **Habilidades** | Tu top 5 primero | Las mismas de la Etapa 1 |
-| **Open to Work** | Activado (solo visible para recruiters si estás empleado) | — |
+| # | Sección | Qué va |
+|---|---------|--------|
+| 1 | **Nombre** | Arriba, grande y claro. |
+| 2 | **Perfil** | Tu título de mercado (Etapa 1). Ej.: `Data Scientist \| AI Engineer \| Data Engineer` |
+| 3 | **Contacto y presencia** | Email, LinkedIn, GitHub, página web. |
+| 4 | **Profile summary** | Quién eres, años de experiencia, sectores y qué aportas, en 4 a 6 líneas. |
+| 5 | **Skills** | Técnicas y blandas, agrupadas por categoría. Idiomas. |
+| 6 | **Work experience** | Puesto, empresa, país y fechas. Debajo, proyectos y logros concretos. |
+| 7 | **Additional work experience** | Consultorías, docencia, proyectos independientes. |
+| 8 | **Academic & research** | Títulos, investigaciones, publicaciones. |
+| 9 | **Reference** | Personas que puedan dar referencias, o "disponibles a solicitud". |
 
-❌ Evita titulares como "Buscando nuevas oportunidades" o "Apasionado por aprender". No dicen qué eres.
+**Lo que NO debe llevar:**
 
-## Paso 2. CV: que pase el filtro y convenza
+- ❌ **Foto.** En muchos procesos genera sesgos o rechazos.
+- ❌ **Datos personales sensibles:** número de cédula o identificación, dirección exacta, fecha de nacimiento, estado civil.
+- ❌ Diseños con columnas complejas, tablas o gráficos que los filtros automáticos (ATS) no leen bien.
 
-<!-- Imagen pendiente: ![cv](../../ima/ima11.png) -->
+**Logros, no tareas:** verbo de acción + qué hiciste + resultado medible.
 
-**Formato**
+- ❌ "Responsable de reportes."
+- ✅ "Automaticé los reportes mensuales con Python y reduje 12 horas de trabajo manual por semana."
 
-- 1 página (hasta 2 si tienes más de 10 años de experiencia).
-- PDF con nombre claro: `Nombre-Apellido-CV-Rol.pdf`.
-- Diseño simple, compatible con ATS: sin tablas complejas ni columnas raras. Foto solo si es costumbre en tu país.
-- Orden: Encabezado → Resumen → Experiencia → Proyectos → Educación → Habilidades → Idiomas.
+**Un CV maestro + versiones adaptadas.** Ten un CV completo y ajusta el perfil, el summary y las skills a cada oferta importante.
 
-**Contenido: logros, no tareas**
+📄 **Ejemplo real:** [CV de ejemplo (PDF)](../../docs/CV%20Oscar%20CM%202025.pdf). Úsalo como referencia de estructura, no como plantilla para copiar.
 
-> **Verbo de acción** + **qué hiciste** + **resultado medible**
+### 1.2 El perfil de LinkedIn
 
-- ❌ "Responsable del soporte técnico."
-- ✅ "Reduje 40% el tiempo de respuesta del soporte implementando un sistema de tickets."
+![LinkedIn](../../ima/ima11.png)
 
-**Un CV maestro + versiones adaptadas.** Ten un CV completo con todo, y para cada oferta importante ajusta el resumen y las palabras clave a lo que pide.
+LinkedIn es tu CV vivo y el lugar donde más recruiters buscan.
 
-**Prueba ATS rápida:** copia el texto de tu PDF y pégalo en un bloc de notas. Si sale desordenado, simplifica el diseño.
+| Elemento | Qué poner |
+|----------|-----------|
+| **Titular** | Tu título de mercado + palabras clave. Ej.: `Data Analyst \| SQL · Power BI · Python \| Banca` |
+| **Ubicación** | País y ciudad, y si aceptas remoto. |
+| **Foto y banner** | Foto profesional; banner relacionado con tu profesión. |
+| **Acerca de** | En primera persona y claro: "Soy [perfil] y hago [esto]". Tu propuesta de valor + 2 o 3 logros + qué buscas. |
+| **Experiencia** | Lo mismo que tu CV: logros medibles en cada puesto. |
+| **Habilidades** | Tu top 5 primero. |
+| **Intereses y pasatiempos** | Un poco de ti; ayuda a conectar. |
+| **Open to Work** | Activado (visible solo para recruiters si estás empleado). |
 
-## Paso 3. Sitio web y evidencia
+❌ Evita titulares como "Buscando nuevas oportunidades". No dicen qué eres.
 
-No es obligatorio, pero te diferencia. Sirve para mostrar lo que un CV no alcanza a contar.
+### 1.3 La página web (con GitHub Pages)
 
-- **Sitio simple:** GitHub Pages, Notion, Carrd o WordPress, con "Sobre mí", proyectos y CV descargable.
-- **Evidencia según tu profesión:** GitHub (software, datos), Behance (diseño), Google Scholar o ResearchGate (investigación, medicina).
+![Página web](../../ima/ima12.png)
 
-## Paso 4. Consistencia y visibilidad
+Una página web amplía lo que el CV no alcanza a contar: proyectos, explicaciones, imágenes y resultados.
 
-- Mismo título, fechas y logros en todos los canales.
-- Email profesional (`nombre.apellido@...`).
-- Busca tu nombre en Google: debería aparecer tu LinkedIn o tu sitio.
-- Revisa tus perfiles personales públicos: nada que perjudique tu imagen.
+**GitHub Pages** te permite publicar una página **gratis**, en una dirección como `tunombre.github.io`. Y hoy, con ayuda de la inteligencia artificial, puedes lograr diseños muy atractivos sin ser experto.
+
+**Qué debería tener:**
+
+- **Inicio / Sobre mí:** quién eres y tu propuesta de valor.
+- **Portafolio:** tus proyectos con contexto, qué hiciste y resultados (lo trabajas en la Etapa 3).
+- **CV descargable.**
+- **Contacto:** email, LinkedIn y GitHub.
+
+**Cómo empezar:**
+
+1. Crea una cuenta en GitHub.
+2. Crea un repositorio llamado `tunombre.github.io`.
+3. Pídele a una IA una página HTML sencilla con tus secciones y súbela.
+4. Activa GitHub Pages en la configuración del repositorio.
+
+No es obligatorio para todas las profesiones, pero siempre suma.
+
+## Parte 2. Presencia
+
+![Presencia](../../ima/ima13.png)
+
+Si a alguien le gustó tu presentación, **¿dónde te encuentra y cómo te contacta?** Ese camino tiene que estar claro y funcionando.
+
+| Canal | Para qué sirve |
+|-------|----------------|
+| **LinkedIn** | Te encuentran los recruiters y te escriben directo. |
+| **Página web / GitHub Pages** | Te encuentran al buscarte en Google; ven tu portafolio completo. |
+| **Perfil de GitHub** | Evidencia de tu trabajo (software, datos, IA). |
+| **Correo electrónico** | El contacto formal. Que sea profesional: `nombre.apellido@...` |
+| **Plataformas de tu sector** | Según tu profesión: Behance (diseño), Google Scholar o ResearchGate (investigación), etc. |
+
+**Revisa tu presencia:**
+
+- Busca tu nombre en Google: debería aparecer tu LinkedIn o tu página.
+- Los enlaces de tu CV funcionan y llevan al lugar correcto.
+- Tus perfiles personales públicos no tienen nada que perjudique tu imagen.
+
+## Reglas de oro
+
+- **Consistencia:** el mismo título, fechas y logros en CV, LinkedIn y página web.
+- **Palabras clave:** usa los términos exactos de las ofertas. Recruiters y ATS buscan por palabras.
+- **Logros, no tareas:** siempre con resultados.
+- **Actualiza seguido:** cada proyecto nuevo, cada logro, cada certificación.
+
+## La primera impresión vale la inversión
+
+![Primera impresión](../../ima/ima14.png)
+
+Una presentación bien trabajada aumenta muchísimo la probabilidad de que te busquen. Postular de forma masiva con una IA es algo genérico; una base sólida de CV, LinkedIn y página web es lo que los recruiters, que muchas veces son humanos, notan.
+
+Vale la pena invertir aquí. No se hace una vez: se trabaja y se mejora constantemente.
 
 ## Checklist completo
 
@@ -82,24 +135,22 @@ No es obligatorio, pero te diferencia. Sirve para mostrar lo que un CV no alcanz
 
 ## ✅ Para cerrar la Etapa 2 debes tener
 
-**LinkedIn**
+**Presentación**
 
-- [ ] Titular con mi título de mercado y palabras clave.
-- [ ] Foto, banner y "Acerca de" con mi propuesta de valor.
-- [ ] Experiencia escrita como logros medibles.
-- [ ] Top 5 de habilidades al inicio y Open to Work activado.
+- [ ] CV con la estructura recomendada, sin foto ni datos personales sensibles.
+- [ ] Cada experiencia escrita como logros (verbo + acción + resultado).
+- [ ] Perfil de LinkedIn completo: titular, ubicación, "Acerca de", experiencia, top 5 y Open to Work.
+- [ ] (Recomendado) Página web publicada, por ejemplo en GitHub Pages.
 
-**CV**
+**Presencia**
 
-- [ ] CV maestro en PDF, formato ATS, 1 a 2 páginas.
-- [ ] Cada experiencia con logros (verbo + acción + resultado).
-- [ ] Pasó la prueba de copiar y pegar.
+- [ ] Contacto claro en el CV: email, LinkedIn, GitHub o página web.
+- [ ] Todos los enlaces funcionan.
+- [ ] Al buscar mi nombre en Google aparece mi perfil profesional.
 
 **Consistencia**
 
-- [ ] Título, fechas y logros iguales en LinkedIn, CV y sitio web.
-- [ ] Al buscar mi nombre en Google aparece mi perfil profesional.
-- [ ] (Recomendado) Sitio web o perfil de evidencia según mi profesión.
+- [ ] Título, fechas y logros iguales en CV, LinkedIn y página web.
 
 ---
 

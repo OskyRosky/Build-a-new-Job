@@ -4,6 +4,10 @@ Registro de cambios de [Main (página principal)](../../README.md). Lo más reci
 
 [← Índice del historial](README.md)
 
+## 2026-12-07
+
+- Tabla y navegación: etapa 2 renombrada a "Presentación y presencia".
+
 ## 2026-12-06
 
 - Espacio oculto de la imagen del punto 9 cambiado de `ima5.png` a `ima8.png`.

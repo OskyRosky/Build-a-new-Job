@@ -35,7 +35,7 @@ Cada etapa tiene una pregunta y un entregable. Úsalos para saber si ya la cumpl
 | # | Etapa | Pregunta que responde | Entregable |
 |---|-------|----------------------|------------|
 | 1 | 🧭 [Perfil profesional](Gu%C3%ADa%20nuevo%20trabajo/01-perfil-profesional/) | ¿Qué soy y qué le ofrezco al mercado? | Ficha de perfil + top 5 habilidades |
-| 2 | 🪪 [Presencia y marca](Gu%C3%ADa%20nuevo%20trabajo/02-presencia-y-marca/) | ¿Cómo me presento y cómo me encuentran? | LinkedIn, CV y sitio web actualizados |
+| 2 | 🪪 [Presentación y presencia](Gu%C3%ADa%20nuevo%20trabajo/02-presencia-y-marca/) | ¿Cómo me presento y cómo me encuentran? | LinkedIn, CV y sitio web actualizados |
 | 3 | 🗂️ [Portafolio (STAR)](Gu%C3%ADa%20nuevo%20trabajo/03-portafolio-star/) | ¿Qué he hecho y qué impacto tuvo? | 3 a 6 proyectos descritos en formato STAR |
 | 4 | 📊 [Seguimiento](Gu%C3%ADa%20nuevo%20trabajo/04-seguimiento/) | ¿A qué postulo, por qué y cuánto encaja? | Tracker (CSV/Excel o huntr.co) |
 | 5 | 📨 [Postular](Gu%C3%ADa%20nuevo%20trabajo/05-postular/) | ¿Dónde y cómo postulo? | Lista de empresas objetivo + postulaciones |

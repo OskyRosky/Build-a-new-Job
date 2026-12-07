@@ -1,5 +1,5 @@
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 2: Presencia y marca](../02-presencia-y-marca/) · [Etapa 4: Seguimiento →](../04-seguimiento/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 2: Presentación y presencia](../02-presencia-y-marca/) · [Etapa 4: Seguimiento →](../04-seguimiento/)
 
 # Etapa 3: Portafolio de proyectos (formato STAR)
 
@@ -37,4 +37,4 @@ STAR sirve dos veces: para describir proyectos en el CV/sitio web y para **respo
 ---
 
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 2: Presencia y marca](../02-presencia-y-marca/) · [Etapa 4: Seguimiento →](../04-seguimiento/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 2: Presentación y presencia](../02-presencia-y-marca/) · [Etapa 4: Seguimiento →](../04-seguimiento/)
