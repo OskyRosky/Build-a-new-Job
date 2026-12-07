@@ -37,7 +37,7 @@ Ese título va en **todos lados**: titular de LinkedIn, encabezado del CV, sitio
 - Palabras y frases clave que se repiten (herramientas, metodologías, responsabilidades).
 - Perfiles parecidos al tuyo que aparecen junto a esas ofertas.
 
-![Top 5 de habilidades](../../ima/ima5.png)
+![Top 5 de habilidades](../../ima/ima6.png)
 
 
 Con esa lista vas a construir y ajustar todo lo que sigue.
@@ -65,7 +65,7 @@ Puede haber mezclas, como un senior con funciones de lead. Lo importante es ser 
 
 No llenes la lista de todo lo que sabes. Elige **un top 5 por cada tipo**: las que más te diferencian y más piden las ofertas que te interesan.
 
-![Top 5 de habilidades](../../ima/ima6.png)
+![Top 5 de habilidades](../../ima/ima5.png)
 
 ## Paso 4. Escribe tu propuesta de valor
 
