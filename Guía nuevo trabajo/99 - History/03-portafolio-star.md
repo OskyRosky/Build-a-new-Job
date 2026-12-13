@@ -4,6 +4,10 @@ Registro de cambios de [Etapa 3: Portafolio (STAR)](../03-portafolio-star/). Lo 
 
 [← Índice del historial](README.md)
 
+## 2026-12-13
+
+- Reescritura completa según Osky: conexión con Etapas 1 y 2 (tener tu esencia clara y documentada antes de la entrevista); por qué ir más allá del CV con un documento aparte; tres niveles de un proyecto (CV, portafolio web, documento STAR); STAR con términos en inglés y por qué lo usan los entrevistadores; respuesta débil vs STAR; 7 pasos; preguntas de seguimiento; errores comunes; checklist de cierre. Espacios ocultos para ima17 e ima18.
+
 ## 2026-12-06
 
 - Barra de navegación arriba y abajo: volver a la guía general, etapa anterior y etapa siguiente.

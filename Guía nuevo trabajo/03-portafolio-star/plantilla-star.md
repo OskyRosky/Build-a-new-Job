@@ -29,6 +29,12 @@ Copia este bloque por cada proyecto.
 
 **¿Qué aprendí? / ¿Qué haría distinto?** (útil para entrevistas)
 
+**Preguntas de seguimiento (prepáralas):**
+- ¿Por qué esta solución? ¿Qué alternativas consideré?
+- ¿Qué fue lo más difícil y cómo lo resolví?
+- ¿Qué hice yo y qué hizo el equipo?
+- ¿Cómo medí el resultado?
+
 ---
 
 ## Ejemplo 1: Software Engineer

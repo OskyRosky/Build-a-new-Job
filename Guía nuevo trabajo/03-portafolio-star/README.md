@@ -3,36 +3,126 @@
 
 # Etapa 3: Portafolio de proyectos (formato STAR)
 
-Tu portafolio es la **evidencia** de lo que dices en tu CV y LinkedIn. Está ligado al CV (versión breve) y a tu sitio web (versión extendida).
+En la Etapa 1 definiste **quién eres**. En la Etapa 2, **cómo te presentas y dónde te encuentran**. Ahora toca algo que casi nadie hace bien: **documentar lo que has hecho**.
+
+Antes de que te llamen a una entrevista necesitas tener clara tu esencia profesional: qué proyectos hiciste, qué problema resolvían, qué hiciste tú y qué se logró. Y no solo tenerlo en la cabeza: **tenerlo por escrito**.
+
+<!-- Imagen pendiente: ![Portafolio de proyectos](../../ima/ima17.png) -->
+
+## ¿Por qué ir más allá del CV?
+
+El CV resume cada proyecto en una o dos líneas. Eso basta para pasar el primer filtro, pero no para la entrevista.
+
+En la entrevista te van a pedir que profundices:
+
+- ¿Qué hiciste exactamente en ese proyecto?
+- ¿Por qué lo hiciste así y no de otra forma?
+- ¿Qué pasó cuando algo salió mal?
+- ¿Cuál fue el impacto?
+
+Si no lo tienes documentado, improvisas. Y al improvisar olvidas detalles, no das números y no transmites el valor real de tu trabajo.
+
+Por eso, además del CV, necesitas un **documento aparte** donde cada proyecto esté explicado a fondo. Es tu respaldo para preparar entrevistas, alimentar tu página web y actualizar tu CV.
+
+## Tres niveles de un mismo proyecto
+
+Cada proyecto se cuenta en tres versiones, de la más corta a la más completa:
+
+| Nivel | Dónde vive | Extensión | Para qué |
+|-------|-----------|-----------|----------|
+| 1. **Resumen** | CV y LinkedIn | 1-2 líneas | Pasar el filtro y llamar la atención. |
+| 2. **Portafolio** | Página web / GitHub | 1-2 párrafos + imágenes o enlaces | Que el recruiter vea evidencia de tu trabajo. |
+| 3. **Documento STAR** | Tu documento personal (puede ser privado) | Una página por proyecto | Prepararte para la entrevista y responder con detalle. |
+
+El nivel 3 es la base: de ahí salen los otros dos.
 
 ## ¿Qué es STAR?
 
-| Letra | Significado | Pregunta | Peso aprox. |
-|-------|-------------|----------|-------------|
-| **S** | Situación | ¿Cuál era el contexto? | 15% |
-| **T** | Tarea | ¿Cuál era tu responsabilidad o el reto? | 15% |
-| **A** | Acción | ¿Qué hiciste **tú** concretamente? | 50% |
-| **R** | Resultado | ¿Qué se logró? (con números) | 20% |
+STAR es la forma estándar de contar una experiencia. Hoy la usan la mayoría de recruiters y entrevistadores: hacen preguntas del tipo **"Cuéntame de una vez que..."** y esperan que respondas siguiendo esta estructura.
 
-STAR sirve dos veces: para describir proyectos en el CV/sitio web y para **responder preguntas de entrevista** ("Cuéntame de una vez que...").
+| Letra | En inglés | En español | Pregunta que responde | Peso aprox. |
+|-------|-----------|------------|----------------------|-------------|
+| **S** | Situation | Situación | ¿Cuál era el contexto o el problema? | 15% |
+| **T** | Task | Tarea | ¿Cuál era tu responsabilidad o el reto? | 15% |
+| **A** | Action | Acción | ¿Qué hiciste **tú**, paso a paso? | 50% |
+| **R** | Result | Resultado | ¿Qué se logró? ¿Cómo se midió? | 20% |
 
-## Pasos
+<!-- Imagen pendiente: ![El método STAR](../../ima/ima18.png) -->
 
-1. Haz una lista de todos los proyectos o logros de los últimos 3-5 años.
-2. Elige los **3 a 6 más relevantes** para el perfil que buscas.
-3. Escribe cada uno en formato STAR **extendido** (para entrevistas y sitio web).
-4. Resume cada uno a **1-2 líneas** (para el CV y LinkedIn).
-5. Asegúrate de que, entre todos, cubran tu top 5 de habilidades.
+### ¿Por qué los entrevistadores usan STAR?
+
+- **Lo que hiciste antes predice lo que harás después.** Por eso preguntan por situaciones reales, no hipotéticas.
+- **Les permite comparar candidatos** con el mismo criterio.
+- **Separa a quien hizo el trabajo de quien solo estuvo cerca.** Los detalles de la Acción y los números del Resultado no se inventan fácilmente.
+
+Si tus proyectos ya están escritos en STAR, cada respuesta sale ordenada, concreta y con impacto.
+
+## Respuesta débil vs respuesta STAR
+
+Pregunta: *"Cuéntame de un proyecto del que estés orgulloso."*
+
+❌ **Débil:**
+> "Trabajé en un proyecto de reportes con el equipo de finanzas. Usamos Python y salió muy bien."
+
+✅ **STAR:**
+> **S:** El equipo de finanzas tardaba 3 días cada mes en armar sus reportes a mano, y había errores frecuentes.
+> **T:** Me pidieron automatizar el proceso sin cambiar el formato que usaba la gerencia.
+> **A:** Entrevisté a los analistas para mapear cada paso, conecté las fuentes de datos con Python, agregué validaciones automáticas y capacité al equipo para usar la nueva herramienta.
+> **R:** El reporte pasó de 3 días a 2 horas, los errores bajaron a casi cero y el equipo ganó tiempo para análisis.
+
+La segunda respuesta muestra contexto, responsabilidad, acciones propias y resultados medibles.
+
+## Cómo construir tu portafolio
+
+1. **Haz una lista** de todos tus proyectos y logros de los últimos 3 a 5 años. Sin filtrar todavía.
+2. **Elige los 3 a 6 más relevantes** para el perfil que buscas (Etapa 1). Que entre todos cubran tu top 5 de habilidades.
+3. **Escribe cada uno en STAR completo** con la [plantilla](plantilla-star.md). Una página por proyecto.
+4. **Busca los números:** tiempo ahorrado, dinero, porcentajes, usuarios, pacientes, estudiantes. Si no tienes el dato exacto, usa una estimación honesta ("aprox. 20%").
+5. **Agrega evidencia:** enlaces, capturas, repositorios, presentaciones, artículos.
+6. **Resume** cada proyecto en 1-2 líneas para el CV y en 1-2 párrafos para tu página web.
+7. **Practica en voz alta.** Cada historia debe poder contarse en 2 minutos.
+
+## Prepárate para las preguntas de seguimiento
+
+Después de tu respuesta STAR, el entrevistador va a profundizar. Para cada proyecto, ten respuesta a:
+
+- ¿Por qué elegiste esa solución? ¿Qué alternativas consideraste?
+- ¿Qué fue lo más difícil y cómo lo resolviste?
+- ¿Qué salió mal o no funcionó a la primera?
+- ¿Qué hiciste tú y qué hizo el equipo?
+- ¿Cómo mediste el resultado?
+- ¿Qué harías distinto hoy?
+
+Agrega estas respuestas al documento de cada proyecto.
 
 ## Errores comunes
 
-- Hablar en "nosotros" todo el tiempo: el entrevistador quiere saber qué hiciste **tú**.
-- Resultados sin números. Si no tienes el dato exacto, usa una estimación honesta ("aprox. 20%").
-- Proyectos sin relación con el rol al que postulas.
+- ❌ **Hablar siempre en "nosotros".** El entrevistador quiere saber qué hiciste **tú**. Reconoce al equipo, pero deja clara tu parte.
+- ❌ **Resultados sin números.** "Mejoró mucho" no dice nada.
+- ❌ **Quedarse en la Situación.** Mucho contexto y poca Acción. La Acción es la mitad de la respuesta.
+- ❌ **Proyectos sin relación** con el rol al que postulas.
+- ❌ **Inventar o exagerar.** Las preguntas de seguimiento lo revelan.
 
 ## Plantilla
 
-👉 [plantilla-star.md](plantilla-star.md)
+👉 [plantilla-star.md](plantilla-star.md): plantilla para cada proyecto, con ejemplos de distintos perfiles (software, docencia, administración).
+
+## ✅ Para cerrar la Etapa 3 debes tener
+
+**Documentado**
+
+- [ ] Una lista completa de mis proyectos y logros de los últimos 3 a 5 años.
+- [ ] Entre 3 y 6 proyectos escritos en STAR completo, con números.
+- [ ] Respuestas a las preguntas de seguimiento de cada proyecto.
+
+**Publicado**
+
+- [ ] Cada proyecto resumido en 1-2 líneas en mi CV y LinkedIn.
+- [ ] Mis mejores proyectos en mi página web o GitHub, con evidencia.
+
+**Practicado**
+
+- [ ] Puedo contar cada proyecto en STAR, en voz alta, en 2 minutos.
 
 ---
 
