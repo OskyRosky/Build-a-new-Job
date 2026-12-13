@@ -7,7 +7,7 @@ En la Etapa 1 definiste **quién eres**. En la Etapa 2, **cómo te presentas y d
 
 Antes de que te llamen a una entrevista necesitas tener clara tu esencia profesional: qué proyectos hiciste, qué problema resolvían, qué hiciste tú y qué se logró. Y no solo tenerlo en la cabeza: **tenerlo por escrito**.
 
-<!-- Imagen pendiente: ![Portafolio de proyectos](../../ima/ima17.png) -->
+![Documentar tus proyectos](../../ima/ima17.png)
 
 ## ¿Por qué ir más allá del CV?
 
@@ -36,6 +36,8 @@ Cada proyecto se cuenta en tres versiones, de la más corta a la más completa:
 
 El nivel 3 es la base: de ahí salen los otros dos.
 
+![Tres niveles de un mismo proyecto](../../ima/ima20.png)
+
 ## ¿Qué es STAR?
 
 STAR es la forma estándar de contar una experiencia. Hoy la usan la mayoría de recruiters y entrevistadores: hacen preguntas del tipo **"Cuéntame de una vez que..."** y esperan que respondas siguiendo esta estructura.
@@ -47,7 +49,7 @@ STAR es la forma estándar de contar una experiencia. Hoy la usan la mayoría de
 | **A** | Action | Acción | ¿Qué hiciste **tú**, paso a paso? | 50% |
 | **R** | Result | Resultado | ¿Qué se logró? ¿Cómo se midió? | 20% |
 
-<!-- Imagen pendiente: ![El método STAR](../../ima/ima18.png) -->
+![El método STAR](../../ima/ima19.png)
 
 ### ¿Por qué los entrevistadores usan STAR?
 
@@ -72,6 +74,8 @@ Pregunta: *"Cuéntame de un proyecto del que estés orgulloso."*
 
 La segunda respuesta muestra contexto, responsabilidad, acciones propias y resultados medibles.
 
+![Respuesta débil vs respuesta STAR](../../ima/ima21.png)
+
 ## Organiza tu portafolio en un solo documento
 
 Lo ideal es tener **todos tus proyectos en un solo lugar**, organizados y escritos en STAR. Puede ser una hoja de Excel o Google Sheets con una fila por proyecto:
@@ -84,6 +88,8 @@ Lo ideal es tener **todos tus proyectos en un solo lugar**, organizados y escrit
 | **Descripción STAR** | Situación, Tarea, Acción y Resultado, completos. |
 
 Tenerlo así **antes de las entrevistas** cambia todo: hablas con **propiedad y claridad** de lo que has hecho, porque ya lo pensaste, lo ordenaste y lo escribiste. No dependes de la memoria en el momento de más nervios.
+
+![Llegar a la entrevista con tu portafolio STAR](../../ima/ima18.png)
 
 También te sirve para elegir rápido qué proyectos contar según la oferta y para actualizar tu CV y tu página web.
 
