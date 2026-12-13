@@ -93,7 +93,32 @@ Tenerlo así **antes de las entrevistas** cambia todo: hablas con **propiedad y 
 
 También te sirve para elegir rápido qué proyectos contar según la oferta y para actualizar tu CV y tu página web.
 
-📊 **Ejemplo real:** [Portafolio de proyectos STAR (Excel)](../../docs/Portafolio%20de%20proyectos%20STAR%20-%20ejemplo.xlsx). 25 proyectos de distintos trabajos, cada uno con su versión corta para el CV y su descripción STAR completa. Úsalo como referencia de estructura.
+#### 📊 Ejemplo real
+
+Este es un portafolio real con 25 proyectos de distintos trabajos. Míralo en la vista resumida (haz clic para descargar el Excel) o [descárgalo aquí](../../docs/Portafolio%20de%20proyectos%20STAR%20-%20ejemplo.xlsx). Úsalo como referencia de estructura, no como plantilla para copiar.
+
+<p align="center">
+  <a href="../../docs/Portafolio%20de%20proyectos%20STAR%20-%20ejemplo.xlsx"><img src="../../ima/ima22.png" width="800" alt="Vista del portafolio STAR en Excel"></a>
+</p>
+
+Cada celda de la columna **Description** guarda la historia completa de un proyecto. Así se ve una de ellas:
+
+<p align="center">
+  <img src="../../ima/ima23.png" width="650" alt="Descripción STAR completa de un proyecto">
+</p>
+
+**¿Por qué es un buen formato de portafolio?**
+
+- ✅ **Todo en un solo lugar.** Los 25 proyectos de toda la carrera, en una sola hoja. Nada depende de la memoria.
+- ✅ **Una fila por proyecto.** Fácil de recorrer, filtrar y ordenar por empresa o tema.
+- ✅ **Dos versiones de cada proyecto.** La columna Project tiene el resumen que va en el CV; la columna Description tiene la historia completa para la entrevista.
+- ✅ **STAR en cada descripción.** Situación, Tarea, Acción y Resultado, siempre en el mismo orden. Cada respuesta de entrevista ya está pensada.
+- ✅ **La Acción está en primera persona.** "I developed...", "I implemented...": deja claro qué hizo la persona, no solo el equipo.
+- ✅ **Agrupado por empresa.** Muestra la trayectoria completa y permite elegir rápido qué proyectos contar según la oferta.
+- ✅ **Clientes descritos de forma genérica.** "A U.S. energy company": se entiende el contexto sin revelar información confidencial.
+- ✅ **Fácil de mantener.** Cada proyecto nuevo es una fila más. De aquí salen el CV, la página web y la preparación de entrevistas.
+
+💡 **Para hacerlo aún más fuerte:** agrega números en el Resultado siempre que puedas (tiempo ahorrado, porcentajes, dinero, usuarios).
 
 👉 Para empezar el tuyo: [plantilla-portafolio.csv](plantilla-portafolio.csv) (ábrela con Excel o impórtala en Google Sheets).
 
