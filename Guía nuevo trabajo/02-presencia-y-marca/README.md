@@ -3,8 +3,6 @@
 
 # Etapa 2: Presentación y presencia
 
-![Presentación y presencia](../../ima/ima9.png)
-
 En la Etapa 1 definiste **quién eres**. Ahora toca trabajar dos cosas:
 
 - **Presentación:** cómo te muestras. Es la primera impresión que alguien tiene de lo que haces.
@@ -12,15 +10,17 @@ En la Etapa 1 definiste **quién eres**. Ahora toca trabajar dos cosas:
 
 Hoy muchos recruiters revisan tu LinkedIn y tu página web antes de llamarte. Lo que encuentren ahí decide si das el siguiente paso.
 
+![Presentación y presencia](../../ima/ima9.png)
+
 ## Parte 1. Presentación
 
 Como mínimo necesitas **dos presentaciones**: tu **currículum** y tu **perfil de LinkedIn**. Una **página web** es el tercer paso que te diferencia.
 
 ### 1.1 El currículum
 
-![El currículum](../../ima/ima10.png)
-
 El CV es la base: mucho de lo demás (LinkedIn, página web) se construye a partir de él.
+
+![El currículum](../../ima/ima10.png)
 
 **Estructura recomendada, en este orden:**
 
@@ -53,9 +53,9 @@ El CV es la base: mucho de lo demás (LinkedIn, página web) se construye a part
 
 ### 1.2 El perfil de LinkedIn
 
-![LinkedIn](../../ima/ima11.png)
-
 LinkedIn es tu CV vivo y el lugar donde más recruiters buscan.
+
+![LinkedIn](../../ima/ima11.png)
 
 | Elemento | Qué poner |
 |----------|-----------|
@@ -72,11 +72,11 @@ LinkedIn es tu CV vivo y el lugar donde más recruiters buscan.
 
 ### 1.3 La página web (con GitHub Pages)
 
-![Página web](../../ima/ima12.png)
-
 Una página web amplía lo que el CV no alcanza a contar: proyectos, explicaciones, imágenes y resultados.
 
 **GitHub Pages** te permite publicar una página **gratis**, en una dirección como `tunombre.github.io`. Y hoy, con ayuda de la inteligencia artificial, puedes lograr diseños muy atractivos sin ser experto.
+
+![Página web](../../ima/ima12.png)
 
 **Qué debería tener:**
 
@@ -96,9 +96,9 @@ No es obligatorio para todas las profesiones, pero siempre suma.
 
 ## Parte 2. Presencia
 
-![Presencia](../../ima/ima13.png)
-
 Si a alguien le gustó tu presentación, **¿dónde te encuentra y cómo te contacta?** Ese camino tiene que estar claro y funcionando.
+
+![Presencia](../../ima/ima13.png)
 
 | Canal | Para qué sirve |
 |-------|----------------|
@@ -123,11 +123,11 @@ Si a alguien le gustó tu presentación, **¿dónde te encuentra y cómo te cont
 
 ## La primera impresión vale la inversión
 
-![Primera impresión](../../ima/ima14.png)
-
 Una presentación bien trabajada aumenta muchísimo la probabilidad de que te busquen. Postular de forma masiva con una IA es algo genérico; una base sólida de CV, LinkedIn y página web es lo que los recruiters, que muchas veces son humanos, notan.
 
 Vale la pena invertir aquí. No se hace una vez: se trabaja y se mejora constantemente.
+
+![Primera impresión](../../ima/ima14.png)
 
 ## Checklist completo
 

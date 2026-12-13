@@ -4,6 +4,10 @@ Registro de cambios de [Etapa 2: Presencia y marca](../02-presencia-y-marca/). L
 
 [← Índice del historial](README.md)
 
+## 2026-12-13
+
+- Orden de imágenes: ninguna imagen va justo después de un título. Cada sección abre con su explicación y luego la imagen (ima9 a ima14).
+
 ## 2026-12-07
 
 - Reestructuración según Osky: nombre "Presentación y presencia". Parte 1 Presentación (CV con estructura en 9 secciones y qué no debe llevar, CV de ejemplo descargable en docs/; LinkedIn; página web con GitHub Pages). Parte 2 Presencia (canales de contacto). Reglas de oro, cierre sobre la primera impresión y checklist final. 6 imágenes: ima9 a ima14.
