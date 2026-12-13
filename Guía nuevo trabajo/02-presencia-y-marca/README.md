@@ -89,7 +89,7 @@ Este es un CV real que sigue estas reglas. Míralo en miniatura (haz clic para a
 
 LinkedIn es tu CV vivo y el lugar donde más recruiters buscan.
 
-![LinkedIn](../../ima/ima11.png)
+![LinkedIn](../../ima/ima12.png)
 
 | Elemento | Qué poner |
 |----------|-----------|
@@ -110,7 +110,7 @@ Una página web amplía lo que el CV no alcanza a contar: proyectos, explicacion
 
 **GitHub Pages** te permite publicar una página **gratis**, en una dirección como `tunombre.github.io`. Y hoy, con ayuda de la inteligencia artificial, puedes lograr diseños muy atractivos sin ser experto.
 
-![Página web](../../ima/ima12.png)
+![Página web](../../ima/ima11.png)
 
 **Qué debería tener:**
 
