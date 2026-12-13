@@ -18,7 +18,11 @@ Como mínimo necesitas **dos presentaciones**: tu **currículum** y tu **perfil 
 
 ### 1.1 El currículum
 
-El CV es la base: mucho de lo demás (LinkedIn, página web) se construye a partir de él.
+El currículum es tu **primera presentación**. Muchas veces es lo único que ve un recruiter antes de decidir si te llama, y lo revisa en pocos segundos. Por eso tiene que ser **formal, limpio y cuidado al detalle**: sin errores de ortografía, con fechas consistentes y con enlaces que funcionen.
+
+Hoy se busca contratar por **lo que sabes hacer y lo que has logrado**, no por tu apariencia, tu origen, tu edad o tu vida personal. Tu CV debe contener **solo información profesional**.
+
+Además, es la base de todo lo demás: tu LinkedIn y tu página web se construyen a partir de él.
 
 ![El currículum](../../ima/ima10.png)
 
@@ -36,20 +40,50 @@ El CV es la base: mucho de lo demás (LinkedIn, página web) se construye a part
 | 8 | **Academic & research** | Títulos, investigaciones, publicaciones. |
 | 9 | **Reference** | Personas que puedan dar referencias, o "disponibles a solicitud". |
 
-**Lo que NO debe llevar:**
+#### 🚫 Nunca pongas foto
 
-- ❌ **Foto.** En muchos procesos genera sesgos o rechazos.
+El CV actual **no lleva foto. En ningún caso.**
+
+- Una foto muestra datos que no tienen nada que ver con tu trabajo (edad, origen, apariencia) y abre la puerta a sesgos.
+- Por eso muchos recruiters y empresas descartan directamente los CV con foto: quieren un proceso justo, basado solo en la información.
+- Los filtros automáticos (ATS) y las herramientas de IA leen texto. Una imagen no les aporta nada y puede desordenar la lectura de tu CV.
+
+**Tampoco debe llevar:**
+
 - ❌ **Datos personales sensibles:** número de cédula o identificación, dirección exacta, fecha de nacimiento, estado civil.
-- ❌ Diseños con columnas complejas, tablas o gráficos que los filtros automáticos (ATS) no leen bien.
+- ❌ Diseños con columnas complejas, tablas o gráficos que los ATS no leen bien.
 
-**Logros, no tareas:** verbo de acción + qué hiciste + resultado medible.
+#### Logros, no tareas
+
+Verbo de acción + qué hiciste + resultado medible.
 
 - ❌ "Responsable de reportes."
 - ✅ "Automaticé los reportes mensuales con Python y reduje 12 horas de trabajo manual por semana."
 
 **Un CV maestro + versiones adaptadas.** Ten un CV completo y ajusta el perfil, el summary y las skills a cada oferta importante.
 
-📄 **Ejemplo real:** [CV de ejemplo (PDF)](../../docs/CV%20Oscar%20CM%202025.pdf). Úsalo como referencia de estructura, no como plantilla para copiar.
+#### 📄 Ejemplo real
+
+Este es un CV real que sigue estas reglas. Míralo en miniatura (haz clic para abrirlo) o [descárgalo en PDF](../../docs/CV%20Oscar%20CM%202025.pdf). Úsalo como referencia de estructura, no como plantilla para copiar.
+
+<p align="center">
+  <a href="../../docs/CV%20Oscar%20CM%202025.pdf"><img src="../../ima/ima15.png" width="300" alt="CV de ejemplo, página 1"></a>
+  &nbsp;&nbsp;
+  <a href="../../docs/CV%20Oscar%20CM%202025.pdf"><img src="../../ima/ima16.png" width="300" alt="CV de ejemplo, página 2"></a>
+</p>
+
+**¿Por qué es un buen CV?**
+
+- ✅ **Sin foto ni datos personales sensibles.** Solo nombre y contacto profesional.
+- ✅ **Título de mercado bajo el nombre:** `Data Scientist | AI Engineer | Data Engineer | Statistical Programmer`. En un segundo se sabe qué perfil es.
+- ✅ **Presencia en una sola línea:** email, LinkedIn, GitHub y página web.
+- ✅ **Profile summary breve:** años de experiencia, sectores (finanzas, salud, energía, auditoría, educación) y qué aporta.
+- ✅ **Skills agrupadas por categoría:** Analytics, AI, Data Engineer, Cloud, Programming, Tools, Methodology, habilidades blandas e idiomas. Se lee rápido y está lleno de palabras clave para los ATS.
+- ✅ **Experiencia contada con proyectos concretos:** asistente legal con IA, detección de fraude, pronóstico de demanda eléctrica, entre otros.
+- ✅ **Orden cronológico inverso:** lo más reciente primero.
+- ✅ **Dos páginas para más de 15 años de experiencia:** completo, sin ser largo.
+- ✅ **Texto real en una sola columna:** los ATS lo leen sin problema.
+- ✅ **Consistente** con el perfil de LinkedIn y la página web.
 
 ### 1.2 El perfil de LinkedIn
 
