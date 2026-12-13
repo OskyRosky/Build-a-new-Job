@@ -8,6 +8,7 @@ Registro de cambios de [Etapa 2: Presencia y marca](../02-presencia-y-marca/). L
 
 - Orden de imágenes: ninguna imagen va justo después de un título. Cada sección abre con su explicación y luego la imagen (ima9 a ima14).
 - Sección 1.1 El currículum ampliada: el CV como primera presentación (formal, cuidado al detalle, solo información profesional); apartado "Nunca pongas foto" con el porqué; CV de ejemplo en miniatura (ima15 e ima16, páginas 1 y 2 del PDF de docs/) con enlace de descarga; lista "¿Por qué es un buen CV?".
+- Parte 2 Presencia ampliada: nueva sección 2.1 "Tu propia página web, gratis, con GitHub" (sin dominio propio, `usuario.github.io`, ejemplo real oskyrosky.github.io, GitHub para cualquier profesión, foto permitida en la web pero no en el CV, 4 pasos). Los pasos se movieron desde 1.3, que ahora remite a 2.1.
 
 ## 2026-12-07
 

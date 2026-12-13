@@ -119,14 +119,7 @@ Una página web amplía lo que el CV no alcanza a contar: proyectos, explicacion
 - **CV descargable.**
 - **Contacto:** email, LinkedIn y GitHub.
 
-**Cómo empezar:**
-
-1. Crea una cuenta en GitHub.
-2. Crea un repositorio llamado `tunombre.github.io`.
-3. Pídele a una IA una página HTML sencilla con tus secciones y súbela.
-4. Activa GitHub Pages en la configuración del repositorio.
-
-No es obligatorio para todas las profesiones, pero siempre suma.
+En la Parte 2 verás lo fácil que es crearla, gratis y sin ser desarrollador.
 
 ## Parte 2. Presencia
 
@@ -137,8 +130,8 @@ Si a alguien le gustó tu presentación, **¿dónde te encuentra y cómo te cont
 | Canal | Para qué sirve |
 |-------|----------------|
 | **LinkedIn** | Te encuentran los recruiters y te escriben directo. |
-| **Página web / GitHub Pages** | Te encuentran al buscarte en Google; ven tu portafolio completo. |
-| **Perfil de GitHub** | Evidencia de tu trabajo (software, datos, IA). |
+| **Página web / GitHub Pages** | Te encuentran al buscarte en Google; ven tu portafolio completo. Gratis con GitHub (ver 2.1). |
+| **Perfil de GitHub** | Reúne tu contenido profesional en un solo lugar. Útil para cualquier profesión, no solo para desarrolladores. |
 | **Correo electrónico** | El contacto formal. Que sea profesional: `nombre.apellido@...` |
 | **Plataformas de tu sector** | Según tu profesión: Behance (diseño), Google Scholar o ResearchGate (investigación), etc. |
 
@@ -147,6 +140,34 @@ Si a alguien le gustó tu presentación, **¿dónde te encuentra y cómo te cont
 - Busca tu nombre en Google: debería aparecer tu LinkedIn o tu página.
 - Los enlaces de tu CV funcionan y llevan al lugar correcto.
 - Tus perfiles personales públicos no tienen nada que perjudique tu imagen.
+
+### 2.1 Tu propia página web, gratis, con GitHub
+
+Tener presencia en internet es mucho más fácil de lo que parece. **No necesitas comprar un dominio** del tipo `www.tunombre.com` ni pagar un hosting. Con una cuenta de GitHub tienes una página web gratis, en una dirección como esta:
+
+> `tuusuario.github.io`
+
+Cualquier persona puede buscarte ahí y ver quién eres, qué has hecho y cómo contactarte.
+
+🌐 **Ejemplo real:** [oskyrosky.github.io](https://oskyrosky.github.io/)
+
+**GitHub no es solo para desarrolladores.** Te recomendamos crear tu cuenta y tu repositorio aunque seas médico, administrador, docente o diseñador. Ahí puedes reunir todo tu contenido profesional en un solo lugar:
+
+- Tu página web, con tu propuesta de valor.
+- Tu portafolio de proyectos (Etapa 3).
+- Tu CV descargable.
+- Tus contactos: email, LinkedIn y otras redes profesionales.
+
+**¿Y la foto?** En tu página web **sí puedes poner foto**, igual que en LinkedIn. Ahí ayuda a que te reconozcan y genera cercanía. La regla de "nunca foto" aplica solo al CV.
+
+**Cómo crearla en 4 pasos:**
+
+1. Crea una cuenta en [GitHub](https://github.com). Elige un usuario profesional, porque será parte de tu dirección web.
+2. Crea un repositorio público llamado exactamente `tuusuario.github.io`.
+3. Pídele a una IA (Claude, ChatGPT) una página HTML sencilla con tus secciones: Sobre mí, Portafolio, CV y Contacto. Súbela al repositorio como `index.html`.
+4. Ve a **Settings → Pages** del repositorio y confirma que se publica desde la rama `main`. En unos minutos tu página estará en línea.
+
+Después, agrega la dirección a tu CV, a tu LinkedIn y a tu firma de correo.
 
 ## Reglas de oro
 
