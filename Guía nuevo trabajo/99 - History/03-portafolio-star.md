@@ -7,6 +7,7 @@ Registro de cambios de [Etapa 3: Portafolio (STAR)](../03-portafolio-star/). Lo 
 ## 2026-12-13
 
 - Reescritura completa según Osky: conexión con Etapas 1 y 2 (tener tu esencia clara y documentada antes de la entrevista); por qué ir más allá del CV con un documento aparte; tres niveles de un proyecto (CV, portafolio web, documento STAR); STAR con términos en inglés y por qué lo usan los entrevistadores; respuesta débil vs STAR; 7 pasos; preguntas de seguimiento; errores comunes; checklist de cierre. Espacios ocultos para ima17 e ima18.
+- Nueva sección "Organiza tu portafolio en un solo documento": una fila por proyecto (Id, Lugar, Proyecto, Descripción STAR), tenerlo antes de las entrevistas da propiedad y claridad. Ejemplo real en docs/Portafolio de proyectos STAR - ejemplo.xlsx y nueva plantilla-portafolio.csv.
 
 ## 2026-12-06
 

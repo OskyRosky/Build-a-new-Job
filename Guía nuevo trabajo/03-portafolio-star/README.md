@@ -72,6 +72,25 @@ Pregunta: *"Cuéntame de un proyecto del que estés orgulloso."*
 
 La segunda respuesta muestra contexto, responsabilidad, acciones propias y resultados medibles.
 
+## Organiza tu portafolio en un solo documento
+
+Lo ideal es tener **todos tus proyectos en un solo lugar**, organizados y escritos en STAR. Puede ser una hoja de Excel o Google Sheets con una fila por proyecto:
+
+| Columna | Qué va |
+|---------|--------|
+| **Id** | Número del proyecto. |
+| **Lugar** | Empresa, institución o cliente. |
+| **Proyecto** | El resumen de 1-2 líneas que usas en tu CV. |
+| **Descripción STAR** | Situación, Tarea, Acción y Resultado, completos. |
+
+Tenerlo así **antes de las entrevistas** cambia todo: hablas con **propiedad y claridad** de lo que has hecho, porque ya lo pensaste, lo ordenaste y lo escribiste. No dependes de la memoria en el momento de más nervios.
+
+También te sirve para elegir rápido qué proyectos contar según la oferta y para actualizar tu CV y tu página web.
+
+📊 **Ejemplo real:** [Portafolio de proyectos STAR (Excel)](../../docs/Portafolio%20de%20proyectos%20STAR%20-%20ejemplo.xlsx). 25 proyectos de distintos trabajos, cada uno con su versión corta para el CV y su descripción STAR completa. Úsalo como referencia de estructura.
+
+👉 Para empezar el tuyo: [plantilla-portafolio.csv](plantilla-portafolio.csv) (ábrela con Excel o impórtala en Google Sheets).
+
 ## Cómo construir tu portafolio
 
 1. **Haz una lista** de todos tus proyectos y logros de los últimos 3 a 5 años. Sin filtrar todavía.
@@ -111,7 +130,7 @@ Agrega estas respuestas al documento de cada proyecto.
 
 **Documentado**
 
-- [ ] Una lista completa de mis proyectos y logros de los últimos 3 a 5 años.
+- [ ] Una lista completa de mis proyectos y logros de los últimos 3 a 5 años, organizada en un solo documento (Excel o similar).
 - [ ] Entre 3 y 6 proyectos escritos en STAR completo, con números.
 - [ ] Respuestas a las preguntas de seguimiento de cada proyecto.
 
