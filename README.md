@@ -39,7 +39,7 @@ Cada etapa tiene una pregunta y un entregable. Úsalos para saber si ya la cumpl
 | 3 | 🗂️ [Portafolio (STAR)](Gu%C3%ADa%20nuevo%20trabajo/03-portafolio-star/) | ¿Qué he hecho y qué impacto tuvo? | 3 a 6 proyectos descritos en formato STAR |
 | 4 | 📊 [Seguimiento](Gu%C3%ADa%20nuevo%20trabajo/04-seguimiento/) | ¿A qué postulo, por qué y cuánto encaja? | Tracker (CSV/Excel o huntr.co) |
 | 5 | 📨 [Conocer el mercado y postular](Gu%C3%ADa%20nuevo%20trabajo/05-postular/) | ¿Qué ofrece el mercado y cómo postulo? | Lista de empresas objetivo + postulaciones |
-| 6 | 📚 [Constancia y formación](Gu%C3%ADa%20nuevo%20trabajo/06-constancia-y-formacion/) | ¿Qué hago mientras espero? | Rutina semanal + plan de aprendizaje |
+| 6 | 📚 [Constancia y formación](Gu%C3%ADa%20nuevo%20trabajo/06-constancia-y-formacion/) | ¿Cómo aprovecho la espera y sigo creciendo? | Rutina semanal + plan de formación |
 | 7 | 🎤 [Entrevistas](Gu%C3%ADa%20nuevo%20trabajo/07-entrevistas/) | ¿Cómo me preparo para cada conversación? | Preparación JD vs CV + banco de preguntas |
 | 8 | 🏆 [Mejores ofertas](Gu%C3%ADa%20nuevo%20trabajo/08-mejores-ofertas/) | ¿Esta oferta vale la pena? | Matriz para evaluar ofertas |
 | 9 | 🌱 [El verdadero bienestar laboral](Gu%C3%ADa%20nuevo%20trabajo/09-bienestar-laboral/) | ¿Cómo dejo de depender 100% de un empleador? | Plan de fuentes de ingreso propias y flujo de caja |

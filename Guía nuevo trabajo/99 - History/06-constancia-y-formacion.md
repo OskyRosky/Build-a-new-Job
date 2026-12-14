@@ -4,6 +4,10 @@ Registro de cambios de [Etapa 6: Constancia y formación](../06-constancia-y-for
 
 [← Índice del historial](README.md)
 
+## 2026-12-14
+
+- Reestructuración completa según Osky: el espacio de espera entre postular y la entrevista; la búsqueda no es lineal; qué evalúan realmente (conocimiento, mercado, capacidad de evolucionar, relaciones) y el mensaje de evolución; cuatro frentes (presentación viva, formación técnica con ejemplos por perfil y por empresa objetivo, formación humana, seguir conociendo el mercado); convertir lo aprendido en evidencia; rutina semanal ampliada (tiempo completo vs empleado); cuidarte; "¿Cuándo paro? Nunca" (el cambio es la única constante); checklist de cierre. Plantilla plan-semanal.md reorganizada por frentes. Pregunta de la etapa en el README general actualizada. Imágenes pendientes (6 o 7, cuando Osky apruebe el texto).
+
 ## 2026-12-06
 
 - Barra de navegación arriba y abajo: volver a la guía general, etapa anterior y etapa siguiente.
