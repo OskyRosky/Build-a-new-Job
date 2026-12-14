@@ -43,15 +43,15 @@ Y necesita **revisión constante**. Tu perfil cambia, el mercado cambia y tus me
 
 ![La actitud para recorrer la guía](/ima/prologo-4.png)
 
-## Te acompaña NG
+## Te acompaña Nicole
 
-Para que todo esto no se quede en teoría, a lo largo de la guía vamos a seguir a **NG**. Ella es una profesional como tú, con experiencia, con dudas y con ganas de dar el siguiente paso en su carrera. Es la protagonista de las ilustraciones que verás en cada etapa.
+Para que todo esto no se quede en teoría, a lo largo de la guía vamos a seguir a **Nicole**. Ella es una profesional como tú, con experiencia, con dudas y con ganas de dar el siguiente paso en su carrera. Es la protagonista de las ilustraciones que verás en cada etapa.
 
-NG va a recorrer el mismo camino que te proponemos. Primero se detendrá a pensar quién es como profesional. Después pondrá al día su CV, su LinkedIn y su página web, y documentará sus proyectos. Llevará el control de sus postulaciones, estudiará el mercado, seguirá formándose mientras espera respuesta, se preparará para cada entrevista y, al final, sabrá elegir la mejor oferta entre las que lleguen.
+Nicole va a recorrer el mismo camino que te proponemos. Primero se detendrá a pensar quién es como profesional. Después pondrá al día su CV, su LinkedIn y su página web, y documentará sus proyectos. Llevará el control de sus postulaciones, estudiará el mercado, seguirá formándose mientras espera respuesta, se preparará para cada entrevista y, al final, sabrá elegir la mejor oferta entre las que lleguen.
 
 Verla avanzar te ayudará a imaginar cómo aplicar cada etapa en tu propia historia. Si ella puede construir estos cimientos paso a paso, tú también.
 
-![NG, la protagonista de la guía](/ima/prologo-5.png)
+![Nicole, la protagonista de la guía](/ima/prologo-5.png)
 
 ---
 
