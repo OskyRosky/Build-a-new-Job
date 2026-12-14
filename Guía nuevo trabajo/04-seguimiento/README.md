@@ -7,7 +7,7 @@ Ya sabes quién eres (Etapa 1), cómo te presentas (Etapa 2) y qué has logrado 
 
 Es la etapa que casi nadie hace. Y es la que más ordena tu búsqueda.
 
-<!-- Imagen pendiente: ![Sin seguimiento](../../ima/ima24.png) -->
+![Sin seguimiento](../../ima/ima24.png)
 
 ## ¿Por qué es tan importante?
 
@@ -32,7 +32,7 @@ No importa cuál uses. Importa que la uses **siempre**.
 | **Notion / Trello** | Tableros visuales, fáciles de personalizar. | Quien ya usa esas herramientas. |
 | **Un asistente de IA** (ChatGPT, Claude, Gemini) | Analiza cada oferta, la compara con tu CV y te ayuda a llenar el registro. | Complemento de cualquiera de las anteriores. |
 
-<!-- Imagen pendiente: ![Opciones de herramientas](../../ima/ima25.png) -->
+![Opciones de herramientas](../../ima/ima25.png)
 
 ## Qué registrar de cada oferta
 
@@ -56,7 +56,7 @@ Cada postulación avanza por etapas. Moverla de estado te muestra en qué punto 
 
 `Interesado` → `Postulado` → `Contacto HR` → `Entrevista técnica` → `Prueba` → `Entrevista final` → `Oferta` → `Aceptada / Rechazada / Descartada`
 
-<!-- Imagen pendiente: ![Estados de una postulación](../../ima/ima26.png) -->
+![Estados de una postulación](../../ima/ima26.png)
 
 Regla simple: **cada postulación activa debe tener una próxima acción y una fecha.** Por ejemplo: "Escribir al recruiter el 15 de enero".
 
@@ -83,7 +83,7 @@ El **encaje** es el porcentaje de requisitos de la oferta que cumples. Te ayuda 
 
 Las ofertas suelen ser listas de deseos: casi nadie cumple el 100 %. No te descartes antes de tiempo.
 
-<!-- Imagen pendiente: ![Calcular el encaje](../../ima/ima27.png) -->
+![Calcular el encaje](../../ima/ima27.png)
 
 ## Usa la IA para dar seguimiento
 
@@ -98,7 +98,7 @@ Con ChatGPT, Claude o Gemini puedes ahorrar mucho tiempo en esta etapa. Algunos 
 
 ⚠️ Revisa siempre lo que te responde la IA y no compartas datos sensibles como tu número de identificación o contraseñas.
 
-<!-- Imagen pendiente: ![La IA como asistente de seguimiento](../../ima/ima28.png) -->
+![La IA como asistente de seguimiento](../../ima/ima28.png)
 
 ## Revisa tus números cada 2 semanas
 
