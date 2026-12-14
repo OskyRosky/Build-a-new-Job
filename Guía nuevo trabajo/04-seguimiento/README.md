@@ -1,5 +1,5 @@
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 3: Portafolio (STAR)](../03-portafolio-star/) · [Etapa 5: Postular →](../05-postular/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 3: Portafolio (STAR)](../03-portafolio-star/) · [Etapa 5: Conocer el mercado y postular →](../05-postular/)
 
 # Etapa 4: Herramienta de seguimiento de postulaciones
 
@@ -127,4 +127,4 @@ Tu registro te dice si vas por buen camino:
 ---
 
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 3: Portafolio (STAR)](../03-portafolio-star/) · [Etapa 5: Postular →](../05-postular/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 3: Portafolio (STAR)](../03-portafolio-star/) · [Etapa 5: Conocer el mercado y postular →](../05-postular/)

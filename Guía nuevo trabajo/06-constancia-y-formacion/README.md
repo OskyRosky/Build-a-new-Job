@@ -1,5 +1,5 @@
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 5: Postular](../05-postular/) · [Etapa 7: Entrevistas →](../07-entrevistas/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 5: Conocer el mercado y postular](../05-postular/) · [Etapa 7: Entrevistas →](../07-entrevistas/)
 
 # Etapa 6: Constancia y formación continua
 
@@ -43,4 +43,4 @@ Convierte lo aprendido en **evidencia**: un certificado, un proyecto nuevo en tu
 ---
 
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 5: Postular](../05-postular/) · [Etapa 7: Entrevistas →](../07-entrevistas/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 5: Conocer el mercado y postular](../05-postular/) · [Etapa 7: Entrevistas →](../07-entrevistas/)
