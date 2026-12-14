@@ -5,6 +5,7 @@ Aquí se registra todo lo que se va haciendo en la guía. Hay un archivo por sec
 | Sección | Historial |
 |---|---|
 | 00 · Main (página principal) | [00-main.md](00-main.md) |
+| 00 · Prólogo | [00-prologo.md](00-prologo.md) |
 | 01 · Perfil profesional | [01-perfil-profesional.md](01-perfil-profesional.md) |
 | 02 · Presencia y marca | [02-presencia-y-marca.md](02-presencia-y-marca.md) |
 | 03 · Portafolio (STAR) | [03-portafolio-star.md](03-portafolio-star.md) |
@@ -14,6 +15,7 @@ Aquí se registra todo lo que se va haciendo en la guía. Hay un archivo por sec
 | 07 · Entrevistas | [07-entrevistas.md](07-entrevistas.md) |
 | 08 · Mejores ofertas | [08-mejores-ofertas.md](08-mejores-ofertas.md) |
 | 09 · El verdadero bienestar laboral | [09-bienestar-laboral.md](09-bienestar-laboral.md) |
+| 10 · Epílogo | [10-epilogo.md](10-epilogo.md) |
 
 ---
 

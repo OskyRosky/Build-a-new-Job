@@ -1,5 +1,5 @@
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 8: Mejores ofertas](../08-mejores-ofertas/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 8: Mejores ofertas](../08-mejores-ofertas/) · [Epílogo →](../10-epilogo/)
 
 # 9: El verdadero bienestar laboral
 
@@ -78,4 +78,4 @@ Todo tiene riesgo: el empleo, el negocio y el *trading*. La respuesta no es camb
 ---
 
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 8: Mejores ofertas](../08-mejores-ofertas/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 8: Mejores ofertas](../08-mejores-ofertas/) · [Epílogo →](../10-epilogo/)

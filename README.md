@@ -20,11 +20,12 @@ Para eso es esta guía. Sirve para cualquier perfil: software, administración, 
 
 <!-- Imagen pendiente: ![como-usar](/ima/ima2.png) -->
 
+- **Empieza por el prólogo.** Explica por qué existe la guía y cómo recorrerla.
 - **Avanza en orden.** Cada etapa se apoya en la anterior.
 - **Usa los ejemplos como referencia.** CVs, preguntas y formas de presentarte, adaptados a tu historia.
 - **Vuelve a ella.** Repásala periódicamente y cada vez que tengas una nueva oferta o entrevista.
 
-## Las 8 etapas (+1 visión final)
+## Estructura de la guía: prólogo, 8 etapas, visión final y epílogo
 
 Las etapas 1 a 8 aumentan tu probabilidad de lograr una mejor posición laboral, en otra empresa o en la tuya. La 9 es la visión de fondo: el empleo es la plataforma, no el destino. El verdadero bienestar viene de tener ingresos propios y diversificados.
 
@@ -34,17 +35,19 @@ Cada etapa tiene una pregunta y un entregable. Úsalos para saber si ya la cumpl
 
 | # | Etapa | Pregunta que responde | Entregable |
 |---|-------|----------------------|------------|
+| · | 📖 [Prólogo](Gu%C3%ADa%20nuevo%20trabajo/00-prologo/) | ¿Por qué existe esta guía y cómo recorrerla? | La actitud correcta para empezar |
 | 1 | 🧭 [Perfil profesional](Gu%C3%ADa%20nuevo%20trabajo/01-perfil-profesional/) | ¿Qué soy y qué le ofrezco al mercado? | Ficha de perfil + top 5 habilidades |
 | 2 | 🪪 [Presentación y presencia](Gu%C3%ADa%20nuevo%20trabajo/02-presencia-y-marca/) | ¿Cómo me presento y cómo me encuentran? | LinkedIn, CV y sitio web actualizados |
 | 3 | 🗂️ [Portafolio (STAR)](Gu%C3%ADa%20nuevo%20trabajo/03-portafolio-star/) | ¿Qué he hecho y qué impacto tuvo? | 3 a 6 proyectos descritos en formato STAR |
 | 4 | 📊 [Seguimiento](Gu%C3%ADa%20nuevo%20trabajo/04-seguimiento/) | ¿A qué postulo, por qué y cuánto encaja? | Tracker (CSV/Excel o huntr.co) |
 | 5 | 📨 [Conocer el mercado y postular](Gu%C3%ADa%20nuevo%20trabajo/05-postular/) | ¿Qué ofrece el mercado y cómo postulo? | Lista de empresas objetivo + postulaciones |
 | 6 | 📚 [Constancia y formación](Gu%C3%ADa%20nuevo%20trabajo/06-constancia-y-formacion/) | ¿Cómo aprovecho la espera y sigo creciendo? | Rutina semanal + plan de formación |
-| 7 | 🎤 [Entrevistas](Gu%C3%ADa%20nuevo%20trabajo/07-entrevistas/) | ¿Cómo me preparo para cada conversación? | Preparación JD vs CV + banco de preguntas |
+| 7 | 🎤 [Entrevistas](Gu%C3%ADa%20nuevo%20trabajo/07-entrevistas/) | ¿Cómo me preparo antes, durante y después? | Preparación JD vs CV + banco de preguntas |
 | 8 | 🏆 [Mejores ofertas](Gu%C3%ADa%20nuevo%20trabajo/08-mejores-ofertas/) | ¿Esta oferta vale la pena? | Matriz para evaluar ofertas |
 | 9 | 🌱 [El verdadero bienestar laboral](Gu%C3%ADa%20nuevo%20trabajo/09-bienestar-laboral/) | ¿Cómo dejo de depender 100% de un empleador? | Plan de fuentes de ingreso propias y flujo de caja |
+| · | 🌅 [Epílogo](Gu%C3%ADa%20nuevo%20trabajo/10-epilogo/) | ¿Qué construí y cómo sigo? | Un ciclo que vuelve a empezar |
 
-**Empieza aquí 👉 [Etapa 1: Perfil profesional](Gu%C3%ADa%20nuevo%20trabajo/01-perfil-profesional/)**
+**Empieza aquí 👉 [Prólogo](Gu%C3%ADa%20nuevo%20trabajo/00-prologo/)**
 
 ![ml3](/ima/ima2.png)
 

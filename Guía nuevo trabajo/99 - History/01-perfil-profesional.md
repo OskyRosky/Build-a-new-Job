@@ -4,6 +4,10 @@ Registro de cambios de [Etapa 1: Perfil profesional](../01-perfil-profesional/).
 
 [← Índice del historial](README.md)
 
+## 2026-12-14
+
+- Navegación: enlace "← Prólogo" agregado.
+
 ## 2026-12-06
 
 - Imágenes `ima5.png` (Paso 1), `ima6.png` (Paso 3) e `ima7.png` (Paso 4).

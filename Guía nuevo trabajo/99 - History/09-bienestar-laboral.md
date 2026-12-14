@@ -4,6 +4,10 @@ Registro de cambios de [Etapa 9: El verdadero bienestar laboral](../09-bienestar
 
 [← Índice del historial](README.md)
 
+## 2026-12-14
+
+- Navegación: enlace "Epílogo →" agregado.
+
 ## 2026-12-06
 
 - Barra de navegación arriba y abajo (volver a la guía general y etapa anterior); se quitó el enlace duplicado "Volver al inicio".

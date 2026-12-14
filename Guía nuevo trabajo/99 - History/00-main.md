@@ -4,6 +4,10 @@ Registro de cambios de [Main (página principal)](../../README.md). Lo más reci
 
 [← Índice del historial](README.md)
 
+## 2026-12-14
+
+- Nueva estructura: Prólogo al inicio y Epílogo al final (filas nuevas en la tabla, "Empieza aquí" apunta al Prólogo, punto nuevo en "Cómo usar esta guía"). Título de la sección: "Estructura de la guía: prólogo, 8 etapas, visión final y epílogo". Pregunta de la Etapa 7 actualizada (antes, durante y después).
+
 ## 2026-12-07
 
 - Tabla y navegación: etapa 2 renombrada a "Presentación y presencia".
