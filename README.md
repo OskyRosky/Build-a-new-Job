@@ -8,7 +8,7 @@
 
 ¿Quieres un nuevo puesto laboral? Un nuevo empleo, un cargo distinto o empezar en otra empresa.
 
-![ml3](/ima/ima1.png)
+![ml3](/ima/prologo-1.png)
 
 ## Por qué existe esta guía
 
@@ -43,7 +43,7 @@ Con esos cimientos no postulas a cualquier cosa: postulas a las **mejores oportu
 
 ## Cómo usar esta guía
 
-<!-- Imagen pendiente: ![como-usar](/ima/ima2.png) -->
+<!-- Imagen pendiente: ![como-usar](/ima/prologo-2.png) -->
 
 - **Avanza en orden.** Cada etapa se apoya en la anterior.
 - **Usa los ejemplos como referencia.** CVs, preguntas y formas de presentarte, adaptados a tu historia.
@@ -53,7 +53,7 @@ Con esos cimientos no postulas a cualquier cosa: postulas a las **mejores oportu
 
 Las etapas 1 a 8 aumentan tu probabilidad de lograr una mejor posición laboral, en otra empresa o en la tuya. La 9 es la visión de fondo: el empleo es la plataforma, no el destino. El verdadero bienestar viene de tener ingresos propios y diversificados.
 
-<!-- Imagen pendiente: ![vision-9](/ima/ima8.png) -->
+<!-- Imagen pendiente: ![vision-9](/ima/guia-1.png) -->
 
 Cada etapa tiene una pregunta y un entregable. Úsalos para saber si ya la cumpliste.
 
@@ -73,7 +73,7 @@ Cada etapa tiene una pregunta y un entregable. Úsalos para saber si ya la cumpl
 
 **Empieza aquí 👉 [Etapa 1: Perfil profesional](Gu%C3%ADa%20nuevo%20trabajo/01-perfil-profesional/)**
 
-![ml3](/ima/ima2.png)
+![ml3](/ima/prologo-2.png)
 
 ## Principios
 

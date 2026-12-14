@@ -6,6 +6,53 @@ Registro de cambios de [Main (página principal)](../../README.md). Lo más reci
 
 ## 2026-12-14
 
+- Pedido de Osky: todas las imágenes de `ima/` renombradas por sección (prologo-N, perfil-N, presentacion-N, portafolio-N, seguimiento-N, postular-N, constancia-N, guia-N), numeradas en el orden en que aparecen en el texto. Enlaces actualizados en todos los README; se verificó que no quede ningún enlace roto. Las entradas anteriores de este historial conservan los nombres viejos. Equivalencias:
+
+| Antes | Ahora |
+|---|---|
+| ima1 | prologo-1 |
+| ima2 | prologo-2 |
+| ima8 | guia-1 |
+| ima3 | perfil-1 |
+| ima6 | perfil-2 |
+| ima5 | perfil-3 |
+| ima7 | perfil-4 |
+| ima4 | perfil-5 |
+| ima9 | presentacion-1 |
+| ima10 | presentacion-2 |
+| ima15 | presentacion-3 |
+| ima16 | presentacion-4 |
+| ima12 | presentacion-5 |
+| ima11 | presentacion-6 |
+| ima13 | presentacion-7 |
+| ima14 | presentacion-8 |
+| ima17 | portafolio-1 |
+| ima20 | portafolio-2 |
+| ima19 | portafolio-3 |
+| ima21 | portafolio-4 |
+| ima18 | portafolio-5 |
+| ima22 | portafolio-6 |
+| ima23 | portafolio-7 |
+| ima24 | seguimiento-1 |
+| ima25 | seguimiento-2 |
+| ima26 | seguimiento-3 |
+| ima27 | seguimiento-4 |
+| ima28 | seguimiento-5 |
+| ima29 | postular-1 |
+| ima30 | postular-2 |
+| ima32 | postular-3 |
+| ima31 | postular-4 |
+| ima34 | postular-5 |
+| ima33 | postular-6 |
+| ima35 | postular-7 |
+| ima36 | constancia-1 |
+| ima39 | constancia-2 |
+| ima37 | constancia-3 |
+| ima38 | constancia-4 |
+| ima40 | constancia-5 |
+| ima42 | constancia-6 |
+| ima41 | constancia-7 |
+
 - Pedido de Osky: el README principal ahora abre con el **Prólogo** (insignias, para quién es, ima1, por qué existe la guía, la idea central de cimientos y la actitud). Después sigue "Guía en la obtención de una mejor posición laboral" con cómo usarla, la tabla de estructura, principios, contribuir y licencia. La fila del Prólogo enlaza a #prólogo y "Empieza aquí" vuelve a la Etapa 1.
 
 - Nueva estructura: Prólogo al inicio y Epílogo al final (filas nuevas en la tabla, "Empieza aquí" apunta al Prólogo, punto nuevo en "Cómo usar esta guía"). Título de la sección: "Estructura de la guía: prólogo, 8 etapas, visión final y epílogo". Pregunta de la Etapa 7 actualizada (antes, durante y después).

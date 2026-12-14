@@ -10,7 +10,7 @@ En la Etapa 1 definiste **quién eres**. Ahora toca trabajar dos cosas:
 
 Hoy muchos recruiters revisan tu LinkedIn y tu página web antes de llamarte. Lo que encuentren ahí decide si das el siguiente paso.
 
-![Presentación y presencia](../../ima/ima9.png)
+![Presentación y presencia](../../ima/presentacion-1.png)
 
 ## Parte 1. Presentación
 
@@ -24,7 +24,7 @@ Hoy se busca contratar por **lo que sabes hacer y lo que has logrado**, no por t
 
 Además, es la base de todo lo demás: tu LinkedIn y tu página web se construyen a partir de él.
 
-![El currículum](../../ima/ima10.png)
+![El currículum](../../ima/presentacion-2.png)
 
 **Estructura recomendada, en este orden:**
 
@@ -67,9 +67,9 @@ Verbo de acción + qué hiciste + resultado medible.
 Este es un CV real que sigue estas reglas. Míralo en miniatura (haz clic para abrirlo) o [descárgalo en PDF](../../docs/CV%20Oscar%20CM%202025.pdf). Úsalo como referencia de estructura, no como plantilla para copiar.
 
 <p align="center">
-  <a href="../../docs/CV%20Oscar%20CM%202025.pdf"><img src="../../ima/ima15.png" width="300" alt="CV de ejemplo, página 1"></a>
+  <a href="../../docs/CV%20Oscar%20CM%202025.pdf"><img src="../../ima/presentacion-3.png" width="300" alt="CV de ejemplo, página 1"></a>
   &nbsp;&nbsp;
-  <a href="../../docs/CV%20Oscar%20CM%202025.pdf"><img src="../../ima/ima16.png" width="300" alt="CV de ejemplo, página 2"></a>
+  <a href="../../docs/CV%20Oscar%20CM%202025.pdf"><img src="../../ima/presentacion-4.png" width="300" alt="CV de ejemplo, página 2"></a>
 </p>
 
 **¿Por qué es un buen CV?**
@@ -89,7 +89,7 @@ Este es un CV real que sigue estas reglas. Míralo en miniatura (haz clic para a
 
 LinkedIn es tu CV vivo y el lugar donde más recruiters buscan.
 
-![LinkedIn](../../ima/ima12.png)
+![LinkedIn](../../ima/presentacion-5.png)
 
 | Elemento | Qué poner |
 |----------|-----------|
@@ -110,7 +110,7 @@ Una página web amplía lo que el CV no alcanza a contar: proyectos, explicacion
 
 **GitHub Pages** te permite publicar una página **gratis**, en una dirección como `tunombre.github.io`. Y hoy, con ayuda de la inteligencia artificial, puedes lograr diseños muy atractivos sin ser experto.
 
-![Página web](../../ima/ima11.png)
+![Página web](../../ima/presentacion-6.png)
 
 **Qué debería tener:**
 
@@ -125,7 +125,7 @@ En la Parte 2 verás lo fácil que es crearla, gratis y sin ser desarrollador.
 
 Si a alguien le gustó tu presentación, **¿dónde te encuentra y cómo te contacta?** Ese camino tiene que estar claro y funcionando.
 
-![Presencia](../../ima/ima13.png)
+![Presencia](../../ima/presentacion-7.png)
 
 | Canal | Para qué sirve |
 |-------|----------------|
@@ -182,7 +182,7 @@ Una presentación bien trabajada aumenta muchísimo la probabilidad de que te bu
 
 Vale la pena invertir aquí. No se hace una vez: se trabaja y se mejora constantemente.
 
-![Primera impresión](../../ima/ima14.png)
+![Primera impresión](../../ima/presentacion-8.png)
 
 ## Checklist completo
 

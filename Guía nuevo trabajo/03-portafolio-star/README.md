@@ -7,7 +7,7 @@ En la Etapa 1 definiste **quién eres**. En la Etapa 2, **cómo te presentas y d
 
 Antes de que te llamen a una entrevista necesitas tener clara tu esencia profesional: qué proyectos hiciste, qué problema resolvían, qué hiciste tú y qué se logró. Y no solo tenerlo en la cabeza: **tenerlo por escrito**.
 
-![Documentar tus proyectos](../../ima/ima17.png)
+![Documentar tus proyectos](../../ima/portafolio-1.png)
 
 ## ¿Por qué ir más allá del CV?
 
@@ -36,7 +36,7 @@ Cada proyecto se cuenta en tres versiones, de la más corta a la más completa:
 
 El nivel 3 es la base: de ahí salen los otros dos.
 
-![Tres niveles de un mismo proyecto](../../ima/ima20.png)
+![Tres niveles de un mismo proyecto](../../ima/portafolio-2.png)
 
 ## ¿Qué es STAR?
 
@@ -49,7 +49,7 @@ STAR es la forma estándar de contar una experiencia. Hoy la usan la mayoría de
 | **A** | Action | Acción | ¿Qué hiciste **tú**, paso a paso? | 50% |
 | **R** | Result | Resultado | ¿Qué se logró? ¿Cómo se midió? | 20% |
 
-![El método STAR](../../ima/ima19.png)
+![El método STAR](../../ima/portafolio-3.png)
 
 ### ¿Por qué los entrevistadores usan STAR?
 
@@ -74,7 +74,7 @@ Pregunta: *"Cuéntame de un proyecto del que estés orgulloso."*
 
 La segunda respuesta muestra contexto, responsabilidad, acciones propias y resultados medibles.
 
-![Respuesta débil vs respuesta STAR](../../ima/ima21.png)
+![Respuesta débil vs respuesta STAR](../../ima/portafolio-4.png)
 
 ## Organiza tu portafolio en un solo documento
 
@@ -89,7 +89,7 @@ Lo ideal es tener **todos tus proyectos en un solo lugar**, organizados y escrit
 
 Tenerlo así **antes de las entrevistas** cambia todo: hablas con **propiedad y claridad** de lo que has hecho, porque ya lo pensaste, lo ordenaste y lo escribiste. No dependes de la memoria en el momento de más nervios.
 
-![Llegar a la entrevista con tu portafolio STAR](../../ima/ima18.png)
+![Llegar a la entrevista con tu portafolio STAR](../../ima/portafolio-5.png)
 
 También te sirve para elegir rápido qué proyectos contar según la oferta y para actualizar tu CV y tu página web.
 
@@ -98,13 +98,13 @@ También te sirve para elegir rápido qué proyectos contar según la oferta y p
 Este es un portafolio real con 25 proyectos de distintos trabajos. Míralo en la vista resumida (haz clic para descargar el Excel) o [descárgalo aquí](../../docs/Portafolio%20de%20proyectos%20STAR%20-%20ejemplo.xlsx). Úsalo como referencia de estructura, no como plantilla para copiar.
 
 <p align="center">
-  <a href="../../docs/Portafolio%20de%20proyectos%20STAR%20-%20ejemplo.xlsx"><img src="../../ima/ima22.png" width="800" alt="Vista del portafolio STAR en Excel"></a>
+  <a href="../../docs/Portafolio%20de%20proyectos%20STAR%20-%20ejemplo.xlsx"><img src="../../ima/portafolio-6.png" width="800" alt="Vista del portafolio STAR en Excel"></a>
 </p>
 
 Cada celda de la columna **Description** guarda la historia completa de un proyecto. Así se ve una de ellas:
 
 <p align="center">
-  <img src="../../ima/ima23.png" width="650" alt="Descripción STAR completa de un proyecto">
+  <img src="../../ima/portafolio-7.png" width="650" alt="Descripción STAR completa de un proyecto">
 </p>
 
 **¿Por qué es un buen formato de portafolio?**

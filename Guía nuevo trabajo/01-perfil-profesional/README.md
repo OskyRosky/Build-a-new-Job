@@ -5,7 +5,7 @@
 
 Antes de buscar, necesitas responder con claridad: **¿qué tipo de profesional soy y qué le ofrezco al mercado?**
 
-![Descubrir tu perfil profesional](../../ima/ima3.png)
+![Descubrir tu perfil profesional](../../ima/perfil-1.png)
 
 Si no puedes explicarlo en una frase, nadie más podrá: ni los sistemas que filtran CVs ni el recruiter.
 
@@ -37,7 +37,7 @@ Ese título va en **todos lados**: titular de LinkedIn, encabezado del CV, sitio
 - Palabras y frases clave que se repiten (herramientas, metodologías, responsabilidades).
 - Perfiles parecidos al tuyo que aparecen junto a esas ofertas.
 
-![Top 5 de habilidades](../../ima/ima6.png)
+![Top 5 de habilidades](../../ima/perfil-2.png)
 
 
 Con esa lista vas a construir y ajustar todo lo que sigue.
@@ -65,7 +65,7 @@ Puede haber mezclas, como un senior con funciones de lead. Lo importante es ser 
 
 No llenes la lista de todo lo que sabes. Elige **un top 5 por cada tipo**: las que más te diferencian y más piden las ofertas que te interesan.
 
-![Top 5 de habilidades](../../ima/ima5.png)
+![Top 5 de habilidades](../../ima/perfil-3.png)
 
 ## Paso 4. Escribe tu propuesta de valor
 
@@ -81,7 +81,7 @@ Ejemplos:
 - "Soy Product Manager con 5 años en e-commerce. Lidero equipos de producto y aumenté la conversión del checkout en 15%."
 - "Soy médica internista con 6 años en hospital público, con experiencia en gestión de pacientes crónicos y formación de residentes."
 
-![Propuesta de valor](../../ima/ima7.png)
+![Propuesta de valor](../../ima/perfil-4.png)
 
 ## Paso 5. Define qué buscas
 
@@ -97,7 +97,7 @@ Saber de antemano qué quieres te ayuda a filtrar ofertas:
 
 Toma 10 ofertas de tu perfil objetivo y marca cuántas veces aparece cada habilidad. Las que aparecen en 7 o más son **obligatorias**: si te falta alguna, va directo a tu plan de formación (Etapa 6).
 
-![Ejercicio de validación](../../ima/ima4.png)
+![Ejercicio de validación](../../ima/perfil-5.png)
 
 ## Plantilla
 
