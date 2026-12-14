@@ -10,7 +10,7 @@ Esta etapa tiene dos partes:
 1. **Conocer el mercado:** qué ofertas hay, dónde están y en qué empresas te conviene trabajar.
 2. **Postular:** hacerte notar, con la actitud correcta y por el canal correcto.
 
-<!-- Imagen pendiente: ![Conocer el mercado y postular](../../ima/ima29.png) -->
+![Conocer el mercado y postular](../../ima/ima29.png)
 
 ## ¿Qué es postular?
 
@@ -28,7 +28,7 @@ Antes de enviar la primera postulación, revisa con qué actitud lo haces. Esto 
 
 La experiencia te da seguridad. La humildad hace que quieran trabajar contigo.
 
-<!-- Imagen pendiente: ![Vengo a colaborar](../../ima/ima30.png) -->
+![Vengo a colaborar](../../ima/ima30.png)
 
 ---
 
@@ -47,7 +47,7 @@ Antes de postular necesitas saber **qué ofrece el mercado** para tu perfil: qu�
 | **Portales del sector** | Bolsas especializadas en tecnología, salud, academia o sector público. |
 | **Recruiters y headhunters** | Conéctate con los de tu área en LinkedIn. |
 
-<!-- Imagen pendiente: ![Dónde encontrar ofertas](../../ima/ima31.png) -->
+![Dónde encontrar ofertas](../../ima/ima32.png)
 
 ### Arma tu lista de empresas objetivo
 
@@ -73,7 +73,7 @@ No postules a todo lo que aparece. Define **entre 20 y 40 empresas** donde quier
 
 Revisa los sitios de carreras de tus empresas A y B **cada semana**.
 
-<!-- Imagen pendiente: ![Lista de empresas objetivo](../../ima/ima32.png) -->
+![Lista de empresas objetivo](../../ima/ima31.png)
 
 👉 Plantilla: [empresas-objetivo.csv](empresas-objetivo.csv)
 
@@ -92,7 +92,7 @@ Hoy hay herramientas de IA que postulan por ti a cientos de ofertas en segundos,
 
 Usa la IA para **analizar** la oferta y **adaptar** tu CV (Etapa 4), pero **postula tú, de forma manual y con intención**.
 
-<!-- Imagen pendiente: ![Postulación personal vs masiva](../../ima/ima33.png) -->
+![Postulación personal vs masiva](../../ima/ima34.png)
 
 ### Prioridad: el sitio web de la empresa
 
@@ -109,7 +109,7 @@ Muchas grandes empresas, como Microsoft, publican sus vacantes en LinkedIn pero 
 
 `Ves la oferta en LinkedIn` → `La buscas en el sitio de la empresa` → `Postulas ahí` → `La registras en tu seguimiento` → `Contactas al recruiter`
 
-<!-- Imagen pendiente: ![Flujo recomendado para postular](../../ima/ima34.png) -->
+![Flujo recomendado para postular](../../ima/ima33.png)
 
 ### Por cada postulación
 
@@ -128,7 +128,7 @@ Después de postular, escribe al recruiter por LinkedIn. Breve, amable y enfocad
 
 > Hola [Nombre], acabo de postular al puesto de [Puesto] en [Empresa]. Tengo [X años] de experiencia en [área] y recientemente [logro relevante]. Creo que puedo aportar al equipo en [tema de la oferta] y me encantaría conversar. ¡Muchas gracias!
 
-<!-- Imagen pendiente: ![Mensaje al recruiter](../../ima/ima35.png) -->
+![Mensaje al recruiter](../../ima/ima35.png)
 
 ## ✅ Para cerrar la Etapa 5 debes tener
 
