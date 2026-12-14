@@ -6,6 +6,8 @@ Registro de cambios de [Main (página principal)](../../README.md). Lo más reci
 
 ## 2026-12-14
 
+- Parte "Guía en la obtención..." reescrita según Osky: "Cómo usar" en párrafos; "Estructura de la guía" explicada antes de la tabla, con prologo-2 (el camino de las etapas) activa ahí; principios desarrollados en prosa (claridad, evidencia, orden, crecimiento, bienestar); contribuir en un párrafo. Espacios ocultos para guia-2 (cómo usar) y guia-3 (principios). Se retiró el espacio oculto de guia-1: esa imagen es de "Presencia y marca" y no corresponde aquí.
+
 - Pedido de Osky: todas las imágenes de `ima/` renombradas por sección (prologo-N, perfil-N, presentacion-N, portafolio-N, seguimiento-N, postular-N, constancia-N, guia-N), numeradas en el orden en que aparecen en el texto. Enlaces actualizados en todos los README; se verificó que no quede ningún enlace roto. Las entradas anteriores de este historial conservan los nombres viejos. Equivalencias:
 
 | Antes | Ahora |
