@@ -7,6 +7,8 @@ Entre el momento en que postulas y el momento en que te llaman a una entrevista 
 
 La mayoría de las personas espera de brazos cruzados. Tú vas a **aprovechar ese espacio**: para ser constante, para formarte y para llegar a la entrevista tan preparado que se note.
 
+![El espacio de espera](../../ima/ima36.png)
+
 ## La búsqueda no es lineal
 
 Esta guía va en orden, etapa por etapa, porque así es más fácil de aprender. Pero en la vida real **todo pasa al mismo tiempo**:
@@ -16,6 +18,8 @@ Esta guía va en orden, etapa por etapa, porque así es más fácil de aprender.
 - Postular a algunas ofertas de nivel C (Etapa 5) te sirve para **entrenar**: aprendes cómo son los procesos y pierdes el miedo a las entrevistas.
 
 No hace falta tener todo perfecto para empezar. Se construye **poco a poco**, semana a semana.
+
+![La búsqueda no es lineal](../../ima/ima37.png)
 
 ## ¿Qué evalúan realmente en una entrevista?
 
@@ -32,6 +36,8 @@ Las empresas no buscan a alguien que se quede quieto. Buscan a alguien que **evo
 
 Por eso tu mensaje tiene que ser: *"Estuve aquí, aprendí esto y quiero seguir creciendo. Y sé que esta empresa es el mejor lugar para dar ese siguiente paso."* Esa historia solo es creíble si de verdad te estás formando.
 
+![Lo que evalúan en una entrevista](../../ima/ima38.png)
+
 ## Los cuatro frentes de la constancia
 
 En el espacio de espera trabajas cuatro frentes al mismo tiempo.
@@ -46,6 +52,8 @@ Tu CV, tu LinkedIn, tu página web y tu portafolio **no se hacen una vez**. Se a
 - Descubres palabras clave nuevas en el mercado.
 
 Cada actualización es una señal para los recruiters de que estás activo y creciendo.
+
+![Mantener viva tu presentación](../../ima/ima39.png)
 
 ### 2. Formación técnica
 
@@ -65,6 +73,8 @@ Es la formación en los **conocimientos duros** de tu profesión. La pregunta cl
 3. Compáralas con tu top 5 de la Etapa 1.
 4. Lo que te falte es tu **plan de formación**.
 
+![Formación técnica](../../ima/ima40.png)
+
 ### 3. Formación humana
 
 La formación no es solo técnica. **Tú también evolucionas como persona**, y eso pesa tanto como lo técnico:
@@ -76,6 +86,8 @@ La formación no es solo técnica. **Tú también evolucionas como persona**, y 
 - **Idiomas:** el inglés abre mercados internacionales y trabajos remotos.
 
 **Cómo practicarla:** enseña lo que sabes, presenta en reuniones o eventos, participa en comunidades de tu área, pide feedback a colegas y practica entrevistas con alguien de confianza.
+
+![Formación humana](../../ima/ima41.png)
 
 ### 4. Seguir conociendo el mercado
 
@@ -127,6 +139,8 @@ La respuesta es una sola palabra: **nunca**.
 No paras cuando consigues el trabajo. No paras si te quedas toda la vida en la misma empresa. No paras si algún día tienes tu propia empresa. **El cambio es la única constante**, y quien deja de evolucionar se queda atrás.
 
 Sí, lleva tiempo. Pero eso es exactamente lo que diferencia a la persona que destaca y consigue sus mejores oportunidades de la persona que no lo logra. No te formas solo para un puesto: **te formas para la vida**.
+
+![Nunca dejar de evolucionar](../../ima/ima42.png)
 
 ## Plantilla
 
