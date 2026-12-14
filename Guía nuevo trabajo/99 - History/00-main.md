@@ -6,6 +6,8 @@ Registro de cambios de [Main (página principal)](../../README.md). Lo más reci
 
 ## 2026-12-14
 
+- Pedido de Osky: Entrevistas dividida en tres etapas separadas (7 antes, 8 durante, 9 después), cada una con su página, fila en la tabla y navegación. Mejores ofertas pasa a ser la Etapa 10, El verdadero bienestar laboral el punto 11 y el Epílogo la sección 12. Carpetas renombradas: 07-entrevistas → 07-entrevistas-antes, 08-mejores-ofertas → 10-mejores-ofertas, 09-bienestar-laboral → 11-bienestar-laboral, 10-epilogo → 12-epilogo (y sus historiales). Enlaces y referencias a números de etapa actualizados en toda la guía.
+
 - Parte "Guía en la obtención..." reescrita según Osky: "Cómo usar" en párrafos; "Estructura de la guía" explicada antes de la tabla, con prologo-2 (el camino de las etapas) activa ahí; principios desarrollados en prosa (claridad, evidencia, orden, crecimiento, bienestar); contribuir en un párrafo. Espacios ocultos para guia-2 (cómo usar) y guia-3 (principios). Se retiró el espacio oculto de guia-1: esa imagen es de "Presencia y marca" y no corresponde aquí.
 
 - Pedido de Osky: todas las imágenes de `ima/` renombradas por sección (prologo-N, perfil-N, presentacion-N, portafolio-N, seguimiento-N, postular-N, constancia-N, guia-N), numeradas en el orden en que aparecen en el texto. Enlaces actualizados en todos los README; se verificó que no quede ningún enlace roto. Las entradas anteriores de este historial conservan los nombres viejos. Equivalencias:
@@ -85,13 +87,13 @@ Registro de cambios de [Main (página principal)](../../README.md). Lo más reci
   - Eliminadas las secciones "Estructura del repositorio", "Historial" e "Imágen de test".
   - "Contribuir": pide una estrella y compartir la guía con personas sin empleo o que buscan una nueva posición.
 - (Osky) Nueva sección "Imágen de test" al final del README con `![job](/resources/ima1.png)`, y nueva carpeta `ima/` con `ima1.png`. Ojo: la imagen está en `ima/`, no en `resources/`, así que el enlace no la muestra; la ruta correcta sería `ima/ima1.png`. También se creó la carpeta vacía `docs/`.
-- Creada la carpeta `99 - History` con un historial .md por sección (00-main a 09-bienestar-laboral) y enlace desde la sección "Historial" del README principal.
+- Creada la carpeta `99 - History` con un historial .md por sección (00-main a 11-bienestar-laboral) y enlace desde la sección "Historial" del README principal.
 - Creada la carpeta `00 - Main` (reservada para el menú principal; aún vacía).
 - Título y descripción: la guía también apunta a construir algo propio, no solo a conseguir empleo.
 - Sección renombrada a "Las 8 etapas (+1 visión final)" con explicación de por qué existe un punto 9.
 - Fila 9 agregada a la tabla: El verdadero bienestar laboral.
 - Nuevo principio: "No pongas todos los huevos en una canasta" (diversificar y cuidar el flujo de caja).
-- Estructura del repositorio actualizada con 09-bienestar-laboral y 99-history.
+- Estructura del repositorio actualizada con 11-bienestar-laboral y 99-history.
 - Enlaces de la tabla corregidos (daban 404): ahora usan rutas `Gu%C3%ADa%20nuevo%20trabajo/0X-.../`.
 - Creación inicial del README principal con las 8 etapas, cómo usar la guía, principios y estructura.
 

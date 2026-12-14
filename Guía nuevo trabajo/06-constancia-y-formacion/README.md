@@ -1,5 +1,5 @@
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 5: Conocer el mercado y postular](../05-postular/) · [Etapa 7: Entrevistas →](../07-entrevistas/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 5: Conocer el mercado y postular](../05-postular/) · [Etapa 7: Entrevistas, parte 1 →](../07-entrevistas-antes/)
 
 # Etapa 6: Constancia y formación continua
 
@@ -167,4 +167,4 @@ Sí, lleva tiempo. Pero eso es exactamente lo que diferencia a la persona que de
 ---
 
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 5: Conocer el mercado y postular](../05-postular/) · [Etapa 7: Entrevistas →](../07-entrevistas/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 5: Conocer el mercado y postular](../05-postular/) · [Etapa 7: Entrevistas, parte 1 →](../07-entrevistas-antes/)

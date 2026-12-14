@@ -1,7 +1,7 @@
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 7: Entrevistas](../07-entrevistas/) · [Etapa 9: El verdadero bienestar laboral →](../09-bienestar-laboral/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 9: Entrevistas, parte 3](../09-entrevistas-despues/) · [11: El verdadero bienestar laboral →](../11-bienestar-laboral/)
 
-# Etapa 8: Buscar siempre las mejores ofertas
+# Etapa 10: Buscar siempre las mejores ofertas
 
 Todo este cimiento existe para una cosa: **postular a los mejores puestos del mercado**, no aceptar lo primero que llegue.
 
@@ -44,4 +44,4 @@ Perfil → Presencia → Portafolio → Seguimiento → Postular → Formarse �
 ---
 
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 7: Entrevistas](../07-entrevistas/) · [Etapa 9: El verdadero bienestar laboral →](../09-bienestar-laboral/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 9: Entrevistas, parte 3](../09-entrevistas-despues/) · [11: El verdadero bienestar laboral →](../11-bienestar-laboral/)

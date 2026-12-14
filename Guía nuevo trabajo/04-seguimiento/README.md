@@ -44,7 +44,7 @@ No importa cuál uses. Importa que la uses **siempre**.
 | **¿Por qué me interesa?** | Te obliga a postular con intención, no por impulso. |
 | **Encaje con mi perfil (%)** | Qué tanto cumples lo que piden (ver abajo). |
 | **Requisitos que no cumplo** | Lo que debes preparar o aprender (Etapa 6). |
-| **Salario, modalidad y ubicación** | Para comparar ofertas (Etapa 8). |
+| **Salario, modalidad y ubicación** | Para comparar ofertas (Etapa 10). |
 | **Estado y próxima acción con fecha** | Para que nada quede en el olvido. |
 | **Contactos** | Recruiter, referido o personas del equipo. |
 | **Qué repasar si me llaman** | Temas, proyectos STAR y habilidades que vas a necesitar en la entrevista. |
@@ -108,7 +108,7 @@ Tu registro te dice si vas por buen camino:
 |---------|---------------|
 | **Postulaciones enviadas** | Aumenta el ritmo. Una meta razonable: 3 a 5 postulaciones de calidad por semana. |
 | **% que pasan a primera entrevista** | Revisa tu CV, tus palabras clave y el encaje de las ofertas que eliges. |
-| **% que pasan de entrevista a oferta** | Practica entrevistas (Etapa 7) y repasa tus historias STAR (Etapa 3). |
+| **% que pasan de entrevista a oferta** | Practica entrevistas (Etapas 7 a 9) y repasa tus historias STAR (Etapa 3). |
 | **% de ofertas con encaje de 70 % o más** | Estás postulando a lo que no es para ti. Afina tu búsqueda. |
 
 ## Plantilla

@@ -6,6 +6,8 @@ Registro de cambios de [Prólogo](../00-prologo/). Lo más reciente va arriba.
 
 ## 2026-12-14
 
+- Imágenes del prólogo y la guía reorganizadas en 7 espacios ocultos (prologo-1 a prologo-7): inicio, por qué existe, cimientos, actitud, NG, estructura y principios. Las imágenes anteriores se renombraron a prologo-anterior-1 y prologo-anterior-2 (no se borraron) para que las nuevas no las sobrescriban. Se quitaron los espacios guia-2 y guia-3.
+
 - Nueva sección "Te acompaña NG" al final del prólogo: NG es la protagonista de las ilustraciones y recorre todas las etapas hasta conseguir la mejor oferta. Espacio oculto para prologo-6.
 
 - Prólogo reescrito según Osky: más explicación en prosa y menos viñetas y preguntas; intro ampliada; "La idea central" explicada como texto; actitud con responsabilidad, paciencia, honestidad y revisión constante. Se quitó la barra de navegación repetida al final del prólogo. Espacios ocultos para prologo-3, prologo-4 y prologo-5.

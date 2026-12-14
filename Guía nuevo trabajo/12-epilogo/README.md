@@ -1,5 +1,5 @@
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← 9: El verdadero bienestar laboral](../09-bienestar-laboral/)
+[🏠 Volver a la guía general](../../README.md) · [← 11: El verdadero bienestar laboral](../11-bienestar-laboral/)
 
 # Epílogo
 
@@ -17,9 +17,11 @@ Si recorriste las etapas, hoy tienes algo que la mayoría de las personas no tie
 | 4 | Control de tus postulaciones. |
 | 5 | Conocimiento del mercado y una forma correcta de postular. |
 | 6 | Constancia y un plan de formación. |
-| 7 | Preparación para antes, durante y después de cada entrevista. |
-| 8 | Criterio para elegir la mejor oferta. |
-| 9 | Una visión de bienestar más allá del empleo. |
+| 7 | Preparación antes de cada entrevista. |
+| 8 | Seguridad para comunicar durante la entrevista. |
+| 9 | Seguimiento y aprendizaje después de cada entrevista. |
+| 10 | Criterio para elegir la mejor oferta. |
+| 11 | Una visión de bienestar más allá del empleo. |
 
 Esos son tus **cimientos**. Nadie te los puede quitar.
 
@@ -51,4 +53,4 @@ Mucho éxito en tu camino.
 ---
 
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← 9: El verdadero bienestar laboral](../09-bienestar-laboral/)
+[🏠 Volver a la guía general](../../README.md) · [← 11: El verdadero bienestar laboral](../11-bienestar-laboral/)

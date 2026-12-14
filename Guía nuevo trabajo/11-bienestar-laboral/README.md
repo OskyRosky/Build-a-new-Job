@@ -1,11 +1,11 @@
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 8: Mejores ofertas](../08-mejores-ofertas/) · [Epílogo →](../10-epilogo/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 10: Mejores ofertas](../10-mejores-ofertas/) · [Epílogo →](../12-epilogo/)
 
-# 9: El verdadero bienestar laboral
+# 11: El verdadero bienestar laboral
 
-> Las etapas 1 a 8 te ayudan a conseguir un **buen trabajo**. Este punto 9 no es una etapa más de la búsqueda: es **la visión de fondo**. El objetivo último no es trabajar para alguien, es **construir algo propio**.
+> Las etapas 1 a 10 te ayudan a conseguir un **buen trabajo**. Este punto 11 no es una etapa más de la búsqueda: es **la visión de fondo**. El objetivo último no es trabajar para alguien, es **construir algo propio**.
 
-## Por qué un punto 9 si son 8 etapas
+## Por qué un punto 11 si son 10 etapas
 
 Esta guía está hecha para encontrar empleo, y eso es necesario: el empleo paga las cuentas, da experiencia y genera el capital para lo que viene. Pero conseguir trabajo es un **medio**, no el fin. El verdadero bienestar llega cuando tus ingresos **no dependen al 100% de otra persona**.
 
@@ -78,4 +78,4 @@ Todo tiene riesgo: el empleo, el negocio y el *trading*. La respuesta no es camb
 ---
 
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 8: Mejores ofertas](../08-mejores-ofertas/) · [Epílogo →](../10-epilogo/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 10: Mejores ofertas](../10-mejores-ofertas/) · [Epílogo →](../12-epilogo/)
