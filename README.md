@@ -1,4 +1,4 @@
-# Guía en la obtención de una mejor posición laboral.
+# Prólogo
 
 ![Idioma](https://img.shields.io/badge/idioma-español-blue)
 [![Licencia: CC BY 4.0](https://img.shields.io/badge/licencia-CC%20BY%204.0-lightgrey)](LICENSE)
@@ -10,17 +10,41 @@
 
 ![ml3](/ima/ima1.png)
 
-**¿Cuál es la mejor forma de obtenerlo?**
+## Por qué existe esta guía
 
-No es enviar currículums sin parar. Es construir antes **cimientos fuertes**: saber quién eres como profesional, cómo te presentas, qué has logrado y a dónde vas. Así llegas a las ofertas y entrevistas con la mayor probabilidad de ser contratado.
+Buscar trabajo suele hacerse al revés: se abre LinkedIn, se envían decenas de currículums y se espera. Casi siempre el resultado es silencio, frustración o una oferta que no era la que queríamos.
 
-Para eso es esta guía. Sirve para cualquier perfil: software, administración, medicina, docencia, diseño y más.
+Esta guía nació de una búsqueda real y de las preguntas de estudiantes, colegas y personas cercanas que querían un mejor trabajo y no sabían por dónde empezar. La idea es simple: **ordenar el camino** para que cualquier persona pueda recorrerlo.
+
+## La idea central: cimientos antes que postulaciones
+
+**¿Cuál es la mejor forma de obtener un mejor trabajo?** No es enviar currículums sin parar. Es construir antes **cimientos fuertes**:
+
+- Saber **quién eres** como profesional.
+- Saber **cómo te presentas** y dónde te encuentran.
+- Tener **documentado lo que has hecho**.
+- **Conocer el mercado** y postular con intención.
+- **Prepararte** para cada conversación.
+- **Elegir bien** entre las ofertas que lleguen.
+
+Con esos cimientos no postulas a cualquier cosa: postulas a las **mejores oportunidades**, y llegas preparado. Sirve para cualquier perfil: software, datos, administración, medicina, docencia, diseño y más.
+
+## Con qué actitud recorrerla
+
+- **Hazla, no solo la leas.** La claridad llega cuando escribes, completas las plantillas y practicas.
+- **No es lineal.** La guía va en orden, pero en la vida real vas a trabajar varias etapas al mismo tiempo.
+- **Lleva tiempo.** No se termina en un fin de semana. Se construye poco a poco.
+- **Sé honesto contigo.** Reconocer lo que te falta es el primer paso para conseguirlo.
+- **Vuelve a ella.** Cada nueva oferta, entrevista o cambio de rumbo es una buena excusa para repasarla.
+
+---
+
+# Guía en la obtención de una mejor posición laboral
 
 ## Cómo usar esta guía
 
 <!-- Imagen pendiente: ![como-usar](/ima/ima2.png) -->
 
-- **Empieza por el prólogo.** Explica por qué existe la guía y cómo recorrerla.
 - **Avanza en orden.** Cada etapa se apoya en la anterior.
 - **Usa los ejemplos como referencia.** CVs, preguntas y formas de presentarte, adaptados a tu historia.
 - **Vuelve a ella.** Repásala periódicamente y cada vez que tengas una nueva oferta o entrevista.
@@ -35,7 +59,7 @@ Cada etapa tiene una pregunta y un entregable. Úsalos para saber si ya la cumpl
 
 | # | Etapa | Pregunta que responde | Entregable |
 |---|-------|----------------------|------------|
-| · | 📖 [Prólogo](Gu%C3%ADa%20nuevo%20trabajo/00-prologo/) | ¿Por qué existe esta guía y cómo recorrerla? | La actitud correcta para empezar |
+| · | 📖 [Prólogo](#prólogo) | ¿Por qué existe esta guía y cómo recorrerla? | La actitud correcta para empezar |
 | 1 | 🧭 [Perfil profesional](Gu%C3%ADa%20nuevo%20trabajo/01-perfil-profesional/) | ¿Qué soy y qué le ofrezco al mercado? | Ficha de perfil + top 5 habilidades |
 | 2 | 🪪 [Presentación y presencia](Gu%C3%ADa%20nuevo%20trabajo/02-presencia-y-marca/) | ¿Cómo me presento y cómo me encuentran? | LinkedIn, CV y sitio web actualizados |
 | 3 | 🗂️ [Portafolio (STAR)](Gu%C3%ADa%20nuevo%20trabajo/03-portafolio-star/) | ¿Qué he hecho y qué impacto tuvo? | 3 a 6 proyectos descritos en formato STAR |
@@ -47,7 +71,7 @@ Cada etapa tiene una pregunta y un entregable. Úsalos para saber si ya la cumpl
 | 9 | 🌱 [El verdadero bienestar laboral](Gu%C3%ADa%20nuevo%20trabajo/09-bienestar-laboral/) | ¿Cómo dejo de depender 100% de un empleador? | Plan de fuentes de ingreso propias y flujo de caja |
 | · | 🌅 [Epílogo](Gu%C3%ADa%20nuevo%20trabajo/10-epilogo/) | ¿Qué construí y cómo sigo? | Un ciclo que vuelve a empezar |
 
-**Empieza aquí 👉 [Prólogo](Gu%C3%ADa%20nuevo%20trabajo/00-prologo/)**
+**Empieza aquí 👉 [Etapa 1: Perfil profesional](Gu%C3%ADa%20nuevo%20trabajo/01-perfil-profesional/)**
 
 ![ml3](/ima/ima2.png)
 

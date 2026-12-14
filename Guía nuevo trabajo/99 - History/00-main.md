@@ -6,6 +6,8 @@ Registro de cambios de [Main (página principal)](../../README.md). Lo más reci
 
 ## 2026-12-14
 
+- Pedido de Osky: el README principal ahora abre con el **Prólogo** (insignias, para quién es, ima1, por qué existe la guía, la idea central de cimientos y la actitud). Después sigue "Guía en la obtención de una mejor posición laboral" con cómo usarla, la tabla de estructura, principios, contribuir y licencia. La fila del Prólogo enlaza a #prólogo y "Empieza aquí" vuelve a la Etapa 1.
+
 - Nueva estructura: Prólogo al inicio y Epílogo al final (filas nuevas en la tabla, "Empieza aquí" apunta al Prólogo, punto nuevo en "Cómo usar esta guía"). Título de la sección: "Estructura de la guía: prólogo, 8 etapas, visión final y epílogo". Pregunta de la Etapa 7 actualizada (antes, durante y después).
 
 ## 2026-12-07
