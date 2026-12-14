@@ -6,6 +6,8 @@ Registro de cambios de [Main (página principal)](../../README.md). Lo más reci
 
 ## 2026-12-14
 
+- Etapas 7, 8 y 9 (Entrevistas) con el mismo ícono 🎤 en la tabla.
+
 - Pedido de Osky: Entrevistas dividida en tres etapas separadas (7 antes, 8 durante, 9 después), cada una con su página, fila en la tabla y navegación. Mejores ofertas pasa a ser la Etapa 10, El verdadero bienestar laboral el punto 11 y el Epílogo la sección 12. Carpetas renombradas: 07-entrevistas → 07-entrevistas-antes, 08-mejores-ofertas → 10-mejores-ofertas, 09-bienestar-laboral → 11-bienestar-laboral, 10-epilogo → 12-epilogo (y sus historiales). Enlaces y referencias a números de etapa actualizados en toda la guía.
 
 - Parte "Guía en la obtención..." reescrita según Osky: "Cómo usar" en párrafos; "Estructura de la guía" explicada antes de la tabla, con prologo-2 (el camino de las etapas) activa ahí; principios desarrollados en prosa (claridad, evidencia, orden, crecimiento, bienestar); contribuir en un párrafo. Espacios ocultos para guia-2 (cómo usar) y guia-3 (principios). Se retiró el espacio oculto de guia-1: esa imagen es de "Presencia y marca" y no corresponde aquí.
