@@ -1,3 +1,6 @@
+<!-- nav -->
+[🏠 Ir a la guía general](#guía-en-la-obtención-de-una-mejor-posición-laboral) · [Etapa 1: Perfil profesional →](Gu%C3%ADa%20nuevo%20trabajo/01-perfil-profesional/)
+
 # Prólogo
 
 ![Idioma](https://img.shields.io/badge/idioma-español-blue)
@@ -36,6 +39,9 @@ Con esos cimientos no postulas a cualquier cosa: postulas a las **mejores oportu
 - **Lleva tiempo.** No se termina en un fin de semana. Se construye poco a poco.
 - **Sé honesto contigo.** Reconocer lo que te falta es el primer paso para conseguirlo.
 - **Vuelve a ella.** Cada nueva oferta, entrevista o cambio de rumbo es una buena excusa para repasarla.
+
+<!-- nav -->
+[🏠 Ir a la guía general](#guía-en-la-obtención-de-una-mejor-posición-laboral) · [Etapa 1: Perfil profesional →](Gu%C3%ADa%20nuevo%20trabajo/01-perfil-profesional/)
 
 ---
 
