@@ -19,7 +19,7 @@ Esta guía va en orden, etapa por etapa, porque así es más fácil de aprender.
 
 No hace falta tener todo perfecto para empezar. Se construye **poco a poco**, semana a semana.
 
-![La búsqueda no es lineal](../../ima/ima37.png)
+![La búsqueda no es lineal](../../ima/ima39.png)
 
 ## ¿Qué evalúan realmente en una entrevista?
 
@@ -36,7 +36,7 @@ Las empresas no buscan a alguien que se quede quieto. Buscan a alguien que **evo
 
 Por eso tu mensaje tiene que ser: *"Estuve aquí, aprendí esto y quiero seguir creciendo. Y sé que esta empresa es el mejor lugar para dar ese siguiente paso."* Esa historia solo es creíble si de verdad te estás formando.
 
-![Lo que evalúan en una entrevista](../../ima/ima38.png)
+![Lo que evalúan en una entrevista](../../ima/ima37.png)
 
 ## Los cuatro frentes de la constancia
 
@@ -53,7 +53,7 @@ Tu CV, tu LinkedIn, tu página web y tu portafolio **no se hacen una vez**. Se a
 
 Cada actualización es una señal para los recruiters de que estás activo y creciendo.
 
-![Mantener viva tu presentación](../../ima/ima39.png)
+![Mantener viva tu presentación](../../ima/ima38.png)
 
 ### 2. Formación técnica
 
@@ -87,7 +87,7 @@ La formación no es solo técnica. **Tú también evolucionas como persona**, y 
 
 **Cómo practicarla:** enseña lo que sabes, presenta en reuniones o eventos, participa en comunidades de tu área, pide feedback a colegas y practica entrevistas con alguien de confianza.
 
-![Formación humana](../../ima/ima41.png)
+![Formación humana](../../ima/ima42.png)
 
 ### 4. Seguir conociendo el mercado
 
@@ -140,7 +140,7 @@ No paras cuando consigues el trabajo. No paras si te quedas toda la vida en la m
 
 Sí, lleva tiempo. Pero eso es exactamente lo que diferencia a la persona que destaca y consigue sus mejores oportunidades de la persona que no lo logra. No te formas solo para un puesto: **te formas para la vida**.
 
-![Nunca dejar de evolucionar](../../ima/ima42.png)
+![Nunca dejar de evolucionar](../../ima/ima41.png)
 
 ## Plantilla
 
