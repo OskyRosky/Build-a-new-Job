@@ -11,7 +11,7 @@
 
 Tal vez buscas tu primer empleo, tal vez llevas años en el mismo lugar y sientes que es momento de cambiar, o tal vez quieres crecer dentro de tu propia empresa. En cualquiera de esos casos, el reto es el mismo: pasar de donde estás hoy a una posición mejor. Esta guía te acompaña en ese camino, paso a paso, para que no lo recorras a ciegas.
 
-<!-- Imagen pendiente: ![Buscar un mejor trabajo](/ima/prologo-1.png) -->
+![Buscar un mejor trabajo](/ima/prologo-1.png)
 
 ## Por qué existe esta guía
 
@@ -19,7 +19,7 @@ La mayoría de las personas busca trabajo al revés. Abre LinkedIn, envía decen
 
 Esta guía nació de una búsqueda real y de las preguntas de estudiantes, colegas y personas cercanas que querían un mejor trabajo y no sabían por dónde empezar. Su propósito es sencillo: **ordenar el camino** para que cualquier persona, de cualquier profesión, pueda recorrerlo con claridad.
 
-<!-- Imagen pendiente: ![Por qué existe esta guía](/ima/prologo-2.png) -->
+![Por qué existe esta guía](/ima/prologo-2.png)
 
 ## La idea central: cimientos antes que postulaciones
 
@@ -29,7 +29,7 @@ Esos cimientos empiezan por saber quién eres como profesional y qué le ofreces
 
 Con esa base ya no postulas a cualquier cosa. Postulas a las **mejores oportunidades**, y lo haces con seguridad, porque sabes lo que vales y lo puedes demostrar. Esto aplica a cualquier perfil: software, datos, administración, medicina, docencia, diseño y más.
 
-<!-- Imagen pendiente: ![Cimientos antes que postulaciones](/ima/prologo-3.png) -->
+![Cimientos antes que postulaciones](/ima/prologo-3.png)
 
 ## Con qué actitud recorrerla
 
@@ -41,7 +41,7 @@ Pide **honestidad**. Reconocer lo que te falta, una habilidad, una certificació
 
 Y necesita **revisión constante**. Tu perfil cambia, el mercado cambia y tus metas también. Vuelve a la guía cada vez que tengas una nueva oferta, una entrevista o un cambio de rumbo, y ajusta lo que haga falta.
 
-<!-- Imagen pendiente: ![La actitud para recorrer la guía](/ima/prologo-4.png) -->
+![La actitud para recorrer la guía](/ima/prologo-4.png)
 
 ## Te acompaña NG
 
@@ -51,7 +51,7 @@ NG va a recorrer el mismo camino que te proponemos. Primero se detendrá a pensa
 
 Verla avanzar te ayudará a imaginar cómo aplicar cada etapa en tu propia historia. Si ella puede construir estos cimientos paso a paso, tú también.
 
-<!-- Imagen pendiente: ![NG, la protagonista de la guía](/ima/prologo-5.png) -->
+![NG, la protagonista de la guía](/ima/prologo-5.png)
 
 ---
 
@@ -67,7 +67,7 @@ En cada etapa encontrarás una explicación, ejemplos reales, plantillas para co
 
 La guía está organizada como un camino. Empieza con este **prólogo**, que explica por qué existe y con qué actitud recorrerla. Sigue con **diez etapas**, que te llevan desde definir tu perfil profesional hasta elegir la mejor oferta, y que aumentan tu probabilidad de lograr una mejor posición, en otra empresa o en la tuya. Las etapas 7, 8 y 9 están dedicadas a la entrevista, antes, durante y después, porque es el momento que decide la mejor posición. Después viene un **punto 11**, que no es una etapa de la búsqueda sino una visión de fondo: el empleo es la plataforma, no el destino, y el verdadero bienestar llega cuando tus ingresos no dependen por completo de otra persona. Cierra con un **epílogo**, que repasa lo que construiste y te invita a volver a empezar, cada vez más fuerte.
 
-<!-- Imagen pendiente: ![El camino de la guía](/ima/prologo-6.png) -->
+![El camino de la guía](/ima/prologo-6.png)
 
 Cada etapa responde una pregunta y deja un entregable. Úsalos para saber si ya la cumpliste antes de pasar a la siguiente.
 
@@ -93,7 +93,7 @@ Cada etapa responde una pregunta y deja un entregable. Úsalos para saber si ya 
 
 Detrás de cada etapa hay unas pocas ideas que se repiten. Son la brújula de la guía: cuando tengas que tomar una decisión y no sepas qué hacer, vuelve a ellas.
 
-<!-- Imagen pendiente: ![Principios de la guía](/ima/prologo-7.png) -->
+![Principios de la guía](/ima/prologo-7.png)
 
 ### Claridad: saber a dónde vas desde el inicio
 
