@@ -7,7 +7,7 @@ Llegó el momento. Si trabajaste bien tus fundamentos, tu CV, tu portafolio y tu
 
 Por eso la tranquilidad no se improvisa. Te la da el trabajo previo. Quien llega con buenas bases, buenos proyectos y una buena preparación no tiene que adivinar qué decir; tiene que saber expresarlo. Esta etapa es sobre eso: cómo expresar bien lo que ya sabes y mostrar, además, la clase de persona que eres.
 
-<!-- Imagen pendiente: ![Nicole tranquila antes de su entrevista](../../ima/durante-1.png) -->
+![Nicole tranquila antes de su entrevista](../../ima/durante-1.png)
 
 ## 1. Antes de empezar: contexto y actitud
 
@@ -25,7 +25,7 @@ En una **empresa que está empezando**, es probable que hables con los fundadore
 
 Tener esto claro también te protege de crearte expectativas que no corresponden: una empresa grande suele tener procesos largos, un outsourcing depende de sus clientes y una startup ofrece mucho aprendizaje, pero menos estructura.
 
-<!-- Imagen pendiente: ![Tres tipos de empresa: grande, outsourcing y startup](../../ima/durante-2.png) -->
+![Tres tipos de empresa: grande, outsourcing y startup](../../ima/durante-2.png)
 
 ### Tu espacio y la puntualidad
 
@@ -33,7 +33,7 @@ Ya revisaste la logística en la [Etapa 7](../07-entrevistas-antes/). El día de
 
 Sé siempre puntual. Ser puntual no es conectarte justo a la hora, sino estar listo un par de minutos antes. Si la entrevista es a las 10:00, a las 9:57 ya deberías estar en la sala de espera, con la cámara y el audio probados. Hay una frase antigua que lo resume: *"La puntualidad es la cortesía de los reyes"*. Llegar antes dice mucho de ti sin que tengas que decir nada.
 
-<!-- Imagen pendiente: ![Nicole conectada unos minutos antes de la hora](../../ima/durante-3.png) -->
+![Nicole conectada unos minutos antes de la hora](../../ima/durante-3.png)
 
 ### La actitud
 
@@ -43,7 +43,7 @@ Muchas empresas valoran tanto la forma de ser de una persona como su conocimient
 
 Piensa en dos candidatos con un nivel técnico parecido. Uno responde bien, pero corta al entrevistador y habla con aires de superioridad. El otro saluda con amabilidad, escucha, agradece cada pregunta y reconoce lo que le falta. Casi siempre eligen al segundo. Aunque no seas la persona más destacada técnicamente, puedes destacar por ser educado, amable y respetuoso. A las personas les encanta trabajar con alguien así, y eso se nota desde el saludo: *"Buenos días, muchas gracias por el espacio. Es un gusto conocerles."*
 
-<!-- Imagen pendiente: ![Nicole escucha con atención y humildad](../../ima/durante-4.png) -->
+![Nicole escucha con atención y humildad](../../ima/durante-4.png)
 
 ## 2. Las partes de la entrevista
 
@@ -59,7 +59,7 @@ Por ejemplo, Nicole podría decir: *"Un gusto. Soy ingeniera de software con cua
 
 Es la misma presentación personal que preparaste en la [Etapa 7](../07-entrevistas-antes/), ahora en voz alta y frente a otra persona.
 
-<!-- Imagen pendiente: ![Nicole se presenta en una entrevista virtual](../../ima/durante-5.png) -->
+![Nicole se presenta en una entrevista virtual](../../ima/durante-5.png)
 
 ### Tus proyectos
 
@@ -69,7 +69,7 @@ Un ejemplo de Nicole: *"El área de atención tardaba hasta dos días en confirm
 
 Concéntrate en lo que hiciste tú, no en lo que hizo el equipo, y cierra siempre con un resultado concreto. Prepárate también para las preguntas de seguimiento: por qué elegiste esa solución, qué alternativas consideraste y qué harías distinto hoy.
 
-<!-- Imagen pendiente: ![Nicole cuenta un proyecto con el método STAR](../../ima/durante-6.png) -->
+![Nicole cuenta un proyecto con el método STAR](../../ima/durante-6.png)
 
 ### Respuestas cortas y fundamentadas
 
@@ -79,7 +79,7 @@ Además, cada respuesta debe estar fundamentada. Decir *"sé trabajar con Docker
 
 Eso suma una cantidad enorme de puntos, porque muestra a alguien serio, que da a conocer lo que ha hecho, que lo demuestra, que lo fundamenta y que además lo pone a disposición de otros. Ten esos enlaces abiertos antes de empezar, para no buscarlos en el momento.
 
-<!-- Imagen pendiente: ![Nicole muestra su proyecto en GitHub y Docker](../../ima/durante-7.png) -->
+![Nicole muestra su proyecto en GitHub y Docker](../../ima/durante-7.png)
 
 ### Las pruebas técnicas
 
@@ -89,7 +89,7 @@ No son imposibles. En general no son preguntas sumamente profundas, sino de nive
 
 En las pruebas en vivo, piensa en voz alta. Quien te evalúa quiere ver cómo razonas, no solo el resultado. Por ejemplo: *"Primero voy a aclarar qué entradas recibe la función. Luego resolveré el caso más simple y después lo optimizo."* Divide el problema en partes y, si te equivocas, corrígelo con tranquilidad. Una buena forma de trabajar vale tanto como una respuesta perfecta.
 
-<!-- Imagen pendiente: ![Nicole piensa en voz alta durante una prueba técnica](../../ima/durante-8.png) -->
+![Nicole piensa en voz alta durante una prueba técnica](../../ima/durante-8.png)
 
 ### Cuando no sabes la respuesta
 
@@ -101,7 +101,7 @@ Para estos momentos sirve el **método del gusano**. Imagina que sabes todo sobr
 
 En una entrevista funciona igual. Si te preguntan por Kubernetes y nunca lo has usado, pero sí Docker, puedes decir: *"No lo he usado directamente, pero entiendo que orquesta contenedores. He trabajado bastante con Docker: así es como empaqueté y desplegué mi último proyecto…"*. No respondiste al 100 %, pero mostraste el conocimiento que tienes y que se relaciona con la pregunta. La clave es reconocer primero lo que no sabes y no usar el método para evadir la pregunta.
 
-<!-- Imagen pendiente: ![El método del gusano](../../ima/durante-9.png) -->
+![El método del gusano](../../ima/durante-9.png)
 
 ### Las preguntas de comportamiento
 
@@ -113,7 +113,7 @@ Es imposible que en el trabajo no haya conflictos, así que no hace falta fingir
 
 Estas habilidades también se entrenan. *Cómo ganar amigos e influir sobre las personas* de Dale Carnegie es un buen punto de partida, junto con lecturas sobre comunicación y comportamiento asertivo en el trabajo.
 
-<!-- Imagen pendiente: ![Nicole responde una pregunta de comportamiento con un ejemplo real](../../ima/durante-10.png) -->
+![Nicole responde una pregunta de comportamiento con un ejemplo real](../../ima/durante-10.png)
 
 ### Si te preguntan por salario
 
@@ -137,7 +137,7 @@ Por ejemplo, Nicole podría cerrar así: *"Muchas gracias por el espacio y por s
 
 Pregunta también cuáles son los siguientes pasos y en qué plazos. Una despedida educada y cálida deja una última impresión que muchas veces pesa en la decisión, porque a todos nos gusta trabajar con personas educadas y colaboradoras. Durante toda la conversación, toma notas breves: te van a servir en la [Etapa 9](../09-entrevistas-despues/).
 
-<!-- Imagen pendiente: ![Nicole agradece y se despide con amabilidad](../../ima/durante-11.png) -->
+![Nicole agradece y se despide con amabilidad](../../ima/durante-11.png)
 
 ## ✅ Para cerrar la Etapa 8 debes tener
 
