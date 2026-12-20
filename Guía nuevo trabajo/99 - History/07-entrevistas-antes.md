@@ -6,6 +6,7 @@ Registro de cambios de [Etapa 7: Previo a la entrevista](../07-entrevistas-antes
 
 ## 2026-12-20
 
+- Tabla de las tres etapas de entrevistas reemplazada por un párrafo. Referencia a jd-vs-cv.md ahora con nombre descriptivo ("Comparación entre el puesto y mi CV") y explicación de su contenido; plantillas con nombres descriptivos. Seis marcadores ocultos de imagen previo-1..6.
 - Etapa renombrada a "Previo a la entrevista" (título: "Etapa 7: Entrevistas · Previo a la entrevista").
 - Texto reescrito en prosa: el primer contacto llega por correo o LinkedIn (por qué importan correo profesional, LinkedIn y redes coherentes); fase de preparación ("The more I sweat in peace, the less I bleed in war", incertidumbre y suerte); cómo avanza un proceso (primera ronda con RR. HH. sobre la descripción del puesto, luego rondas técnicas) en prosa en vez de tabla; estudiar la descripción del puesto; encaje CV–puesto (ejemplo del actor de teatro); tener presentes los proyectos STAR; conocer la empresa (qué es, por qué, por qué yo); presentación personal (se explica qué es un pitch, hoja de ruta, humildad y colaboración); practicar en voz alta; pruebas técnicas; inglés para hispanohablantes; lista de preguntas; "No vas a saberlo todo"; logística.
 - Checklist actualizado. Imágenes pendientes (~7).

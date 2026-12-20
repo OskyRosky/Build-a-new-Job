@@ -5,13 +5,7 @@
 
 Un día llega un correo o un mensaje por LinkedIn: una empresa vio tu perfil y quiere conversar contigo sobre un puesto. Todo lo que construiste en las etapas anteriores te trajo hasta este momento. Los cimientos te abren la puerta; **la entrevista es lo que te permite conseguir la mejor posición**.
 
-Por su importancia, las entrevistas ocupan tres etapas de esta guía:
-
-| Etapa | Momento | Objetivo |
-|-------|---------|----------|
-| **7** · estás aquí | Previo a la entrevista | Prepararte. |
-| [8](../08-entrevistas-durante/) | Durante la entrevista | Comunicar lo que sabes y lo que puedes aportar. |
-| [9](../09-entrevistas-despues/) | Después de la entrevista | Dar seguimiento y aprender. |
+Por su importancia, las entrevistas ocupan tres etapas de esta guía. Esta etapa trata de lo que haces previo a la entrevista: prepararte. La [Etapa 8](../08-entrevistas-durante/) cubre lo que pasa durante la entrevista, cuando comunicas lo que sabes y lo que puedes aportar. La [Etapa 9](../09-entrevistas-despues/) trata de lo que haces después: dar seguimiento y aprender del proceso.
 
 ## Por qué importaba tanto tu presencia
 
@@ -19,11 +13,15 @@ Ese primer mensaje explica por qué en la [Etapa 2](../02-presencia-y-marca/) in
 
 El correo debe parecerse a tu nombre, sin apodos ni números al azar: algo como nombre.apellido@… transmite seriedad desde el primer contacto. Lo mismo aplica a tu perfil de LinkedIn, tu GitHub o tu página personal: el mismo nombre, la misma foto y la misma historia en todos lados. Cuando todo coincide, quien te contacta confía más rápido. Responde ese primer mensaje pronto, con cortesía y de forma breve, y confirma día, hora y formato.
 
+<!-- Imagen pendiente: ![Nicole recibe una invitación a entrevista por correo y LinkedIn](../../ima/previo-1.png) -->
+
 ## Una fase de preparación
 
 Desde que recibes la invitación hasta el día de la entrevista estás en una fase de preparación. Hay una frase que lo resume bien: *"The more I sweat in peace, the less I bleed in war"*. Mientras más te preparas antes, menos sufres durante.
 
 Una entrevista siempre trae incertidumbre: no sabes exactamente qué te van a preguntar ni quién estará al otro lado. Esa incertidumbre no se elimina, pero se reduce mucho con preparación. Se suele decir que la suerte llega cuando encuentra a alguien preparado. Quien llega preparado se nota desde el primer minuto, y quien improvisa también.
+
+<!-- Imagen pendiente: ![Nicole se prepara con calma antes de la entrevista](../../ima/previo-2.png) -->
 
 ## Cómo suele avanzar un proceso
 
@@ -41,7 +39,9 @@ Si mencionan una herramienta, un método o un concepto que no dominas del todo, 
 
 Tu CV y la descripción del puesto deben tener relación. Si eres actor de teatro y postulas a ingeniería de software sin ninguna experiencia en el área, lo más probable es que ni siquiera te llamen. Cuando sí te llaman, es porque algo en tu perfil encaja, y tu trabajo es entender exactamente qué.
 
-Usa la plantilla [jd-vs-cv.md](jd-vs-cv.md) para comparar requisito por requisito con tu experiencia. Identifica dónde eres fuerte y dónde tienes brechas. Para las brechas, prepara una respuesta honesta: *"No lo he usado en producción, pero hice X y aprendo rápido."*
+Para hacerlo con orden, esta guía incluye un documento de trabajo: [Comparación entre el puesto y mi CV](jd-vs-cv.md). Ahí copias cada requisito de la descripción del puesto, marcas si lo cumples, anotas qué proyecto o experiencia lo demuestra y cómo lo vas a explicar. También tiene espacio para tus brechas, los proyectos STAR que vas a usar, lo que sabes de la empresa y tu presentación personal. Llenarlo te deja claro dónde eres fuerte y dónde no. Para las brechas, prepara una respuesta honesta: *"No lo he usado en producción, pero hice X y aprendo rápido."*
+
+<!-- Imagen pendiente: ![Nicole compara la descripción del puesto con su CV](../../ima/previo-3.png) -->
 
 ## Ten presentes todos tus proyectos
 
@@ -53,6 +53,8 @@ Antes de la entrevista responde tres preguntas: qué es la empresa, por qué esa
 
 Con esto tus respuestas dejan de ser genéricas. Puedes conectar lo que sabes hacer con lo que la empresa necesita, y eso es justamente lo que buscan escuchar.
 
+<!-- Imagen pendiente: ![Nicole investiga la empresa](../../ima/previo-4.png) -->
+
 ## Prepara tu presentación personal
 
 Casi todas las entrevistas empiezan igual: *"Cuéntame sobre ti"*. En inglés a esta respuesta se le llama *pitch*: una presentación breve, de uno a dos minutos, que resume quién eres y por qué estás ahí.
@@ -60,6 +62,8 @@ Casi todas las entrevistas empiezan igual: *"Cuéntame sobre ti"*. En inglés a 
 Piensa en ella como una hoja de ruta. Empieza por quién eres hoy, sigue con lo que has hecho que se relaciona con el puesto y termina con por qué te interesa este paso en esta empresa. Escríbela, pero no la memorices palabra por palabra.
 
 El tono importa tanto como el contenido. Llegas a ayudar y a colaborar, no a demostrar que eres mejor que nadie. Habla siempre desde la humildad: con seguridad sobre lo que sabes y con apertura sobre lo que te falta.
+
+<!-- Imagen pendiente: ![Nicole practica su presentación personal en voz alta](../../ima/previo-5.png) -->
 
 ## Practica en voz alta
 
@@ -85,10 +89,12 @@ Es imposible saberlo todo, y nadie espera que lo sepas. Va a llegar una pregunta
 
 El día anterior confirma la hora, el enlace o la dirección. Si la entrevista es virtual, prueba cámara, audio e internet, y busca un lugar silencioso. Si es presencial, calcula el tiempo de llegada con margen. Ten a mano tu CV, tus notas, tu lista de preguntas y un vaso de agua.
 
+<!-- Imagen pendiente: ![Nicole lista para su entrevista virtual](../../ima/previo-6.png) -->
+
 ## Plantillas
 
-- 👉 [jd-vs-cv.md](jd-vs-cv.md): comparación entre la descripción del puesto y tu perfil.
-- 👉 [banco-preguntas.md](banco-preguntas.md): preguntas frecuentes y preguntas para el entrevistador.
+- 👉 [Comparación entre el puesto y mi CV](jd-vs-cv.md): requisitos, evidencias, brechas, empresa y presentación personal en un solo documento.
+- 👉 [Banco de preguntas](banco-preguntas.md): preguntas frecuentes de Recursos Humanos, de comportamiento y técnicas, y preguntas para hacerle al entrevistador.
 
 ## ✅ Para cerrar la Etapa 7 debes tener
 
