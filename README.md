@@ -80,9 +80,9 @@ Cada etapa responde una pregunta y deja un entregable. Úsalos para saber si ya 
 | 4 | 📊 [Seguimiento](Gu%C3%ADa%20nuevo%20trabajo/04-seguimiento/) | ¿A qué postulo, por qué y cuánto encaja? | Tracker (CSV/Excel o huntr.co) |
 | 5 | 📨 [Conocer el mercado y postular](Gu%C3%ADa%20nuevo%20trabajo/05-postular/) | ¿Qué ofrece el mercado y cómo postulo? | Lista de empresas objetivo + postulaciones |
 | 6 | 📚 [Constancia y formación](Gu%C3%ADa%20nuevo%20trabajo/06-constancia-y-formacion/) | ¿Cómo aprovecho la espera y sigo creciendo? | Rutina semanal + plan de formación |
-| 7 | 🎤 [Entrevistas, parte 1: antes](Gu%C3%ADa%20nuevo%20trabajo/07-entrevistas-antes/) | ¿Cómo me preparo antes de la entrevista? | Investigación, JD vs CV, pitch y preguntas |
-| 8 | 🎤 [Entrevistas, parte 2: durante](Gu%C3%ADa%20nuevo%20trabajo/08-entrevistas-durante/) | ¿Cómo respondo y me presento en la entrevista? | Respuestas STAR y presentación de proyectos |
-| 9 | 🎤 [Entrevistas, parte 3: después](Gu%C3%ADa%20nuevo%20trabajo/09-entrevistas-despues/) | ¿Qué hago cuando termina la entrevista? | Seguimiento, registro y aprendizajes |
+| 7 | 🎤 [Previo a la entrevista](Gu%C3%ADa%20nuevo%20trabajo/07-entrevistas-antes/) | ¿Cómo me preparo para la entrevista? | Presencia, puesto, empresa, presentación personal y práctica |
+| 8 | 🎤 [Durante la entrevista](Gu%C3%ADa%20nuevo%20trabajo/08-entrevistas-durante/) | ¿Cómo respondo y me presento en la entrevista? | Respuestas STAR y presentación de proyectos |
+| 9 | 🎤 [Después de la entrevista](Gu%C3%ADa%20nuevo%20trabajo/09-entrevistas-despues/) | ¿Qué hago cuando termina la entrevista? | Seguimiento, registro y aprendizajes |
 | 10 | 🏆 [Mejores ofertas](Gu%C3%ADa%20nuevo%20trabajo/10-mejores-ofertas/) | ¿Esta oferta vale la pena? | Matriz para evaluar ofertas |
 | 11 | 🌱 [El verdadero bienestar laboral](Gu%C3%ADa%20nuevo%20trabajo/11-bienestar-laboral/) | ¿Cómo dejo de depender 100% de un empleador? | Plan de fuentes de ingreso propias y flujo de caja |
 | · | 🌅 [Epílogo](Gu%C3%ADa%20nuevo%20trabajo/12-epilogo/) | ¿Qué construí y cómo sigo? | Un ciclo que vuelve a empezar |

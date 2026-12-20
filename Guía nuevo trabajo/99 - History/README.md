@@ -12,9 +12,9 @@ Aquí se registra todo lo que se va haciendo en la guía. Hay un archivo por sec
 | 04 · Seguimiento | [04-seguimiento.md](04-seguimiento.md) |
 | 05 · Conocer el mercado y postular | [05-postular.md](05-postular.md) |
 | 06 · Constancia y formación | [06-constancia-y-formacion.md](06-constancia-y-formacion.md) |
-| 07 · Entrevistas, parte 1: antes | [07-entrevistas-antes.md](07-entrevistas-antes.md) |
-| 08 · Entrevistas, parte 2: durante | [08-entrevistas-durante.md](08-entrevistas-durante.md) |
-| 09 · Entrevistas, parte 3: después | [09-entrevistas-despues.md](09-entrevistas-despues.md) |
+| 07 · Previo a la entrevista | [07-entrevistas-antes.md](07-entrevistas-antes.md) |
+| 08 · Durante la entrevista | [08-entrevistas-durante.md](08-entrevistas-durante.md) |
+| 09 · Después de la entrevista | [09-entrevistas-despues.md](09-entrevistas-despues.md) |
 | 10 · Mejores ofertas | [10-mejores-ofertas.md](10-mejores-ofertas.md) |
 | 11 · El verdadero bienestar laboral | [11-bienestar-laboral.md](11-bienestar-laboral.md) |
 | 12 · Epílogo | [12-epilogo.md](12-epilogo.md) |

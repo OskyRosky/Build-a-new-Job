@@ -4,6 +4,12 @@ Registro de cambios de [Main (página principal)](../../README.md). Lo más reci
 
 [← Índice del historial](README.md)
 
+## 2026-12-20
+
+- Tabla: etapas 7, 8 y 9 ahora se llaman "Previo a la entrevista", "Durante la entrevista" y "Después de la entrevista". Nueva pregunta y entregable de la Etapa 7.
+- Barras de navegación de las etapas 6 a 10 actualizadas con los nuevos nombres.
+
+
 ## 2026-12-14
 
 - Etapas 7, 8 y 9 (Entrevistas) con el mismo ícono 🎤 en la tabla.

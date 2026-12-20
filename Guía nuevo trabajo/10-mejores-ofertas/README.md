@@ -1,5 +1,5 @@
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 9: Entrevistas, parte 3](../09-entrevistas-despues/) · [11: El verdadero bienestar laboral →](../11-bienestar-laboral/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 9: Después de la entrevista](../09-entrevistas-despues/) · [11: El verdadero bienestar laboral →](../11-bienestar-laboral/)
 
 # Etapa 10: Buscar siempre las mejores ofertas
 
@@ -44,4 +44,4 @@ Perfil → Presencia → Portafolio → Seguimiento → Postular → Formarse �
 ---
 
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 9: Entrevistas, parte 3](../09-entrevistas-despues/) · [11: El verdadero bienestar laboral →](../11-bienestar-laboral/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 9: Después de la entrevista](../09-entrevistas-despues/) · [11: El verdadero bienestar laboral →](../11-bienestar-laboral/)

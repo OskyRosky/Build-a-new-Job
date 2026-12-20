@@ -1,7 +1,7 @@
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 7: Entrevistas, parte 1](../07-entrevistas-antes/) · [Etapa 9: Entrevistas, parte 3 →](../09-entrevistas-despues/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 7: Previo a la entrevista](../07-entrevistas-antes/) · [Etapa 9: Después de la entrevista →](../09-entrevistas-despues/)
 
-# Etapa 8: Entrevistas, parte 2 · Durante la entrevista
+# Etapa 8: Entrevistas · Durante la entrevista
 
 Llegó el momento. Ya te preparaste (Etapa 7) y ahora toca mostrar quién eres. La entrevista es una conversación, no un examen: la empresa quiere saber si puedes hacer el trabajo, si vas a encajar con el equipo y si vas a crecer con ellos. Tú también estás evaluando si ese lugar es para ti.
 
@@ -56,4 +56,4 @@ Durante toda la conversación, **toma notas breves**. Te van a servir en la Etap
 ---
 
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 7: Entrevistas, parte 1](../07-entrevistas-antes/) · [Etapa 9: Entrevistas, parte 3 →](../09-entrevistas-despues/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 7: Previo a la entrevista](../07-entrevistas-antes/) · [Etapa 9: Después de la entrevista →](../09-entrevistas-despues/)

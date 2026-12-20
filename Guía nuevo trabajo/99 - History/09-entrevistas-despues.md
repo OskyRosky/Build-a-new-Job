@@ -1,8 +1,13 @@
-# Historial: Etapa 9: Entrevistas, parte 3
+# Historial: Etapa 9: Después de la entrevista
 
-Registro de cambios de [Etapa 9: Entrevistas, parte 3](../09-entrevistas-despues/). Lo más reciente va arriba.
+Registro de cambios de [Etapa 9: Después de la entrevista](../09-entrevistas-despues/). Lo más reciente va arriba.
 
 [← Índice del historial](README.md)
+
+## 2026-12-20
+
+- Renombrada a "Después de la entrevista" (título y barra de navegación).
+
 
 ## 2026-12-14
 

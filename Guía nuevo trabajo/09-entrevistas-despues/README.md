@@ -1,7 +1,7 @@
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 8: Entrevistas, parte 2](../08-entrevistas-durante/) · [Etapa 10: Mejores ofertas →](../10-mejores-ofertas/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 8: Durante la entrevista](../08-entrevistas-durante/) · [Etapa 10: Mejores ofertas →](../10-mejores-ofertas/)
 
-# Etapa 9: Entrevistas, parte 3 · Después de la entrevista
+# Etapa 9: Entrevistas · Después de la entrevista
 
 La entrevista no termina cuando cierras la llamada o sales de la oficina. Lo que haces después también cuenta: deja una buena impresión, te mantiene en la mente del equipo y, sobre todo, te hace mejor para la siguiente.
 
@@ -51,4 +51,4 @@ No siempre van a responder, pero cuando lo hacen, ese feedback vale oro. Convié
 ---
 
 <!-- nav -->
-[🏠 Volver a la guía general](../../README.md) · [← Etapa 8: Entrevistas, parte 2](../08-entrevistas-durante/) · [Etapa 10: Mejores ofertas →](../10-mejores-ofertas/)
+[🏠 Volver a la guía general](../../README.md) · [← Etapa 8: Durante la entrevista](../08-entrevistas-durante/) · [Etapa 10: Mejores ofertas →](../10-mejores-ofertas/)
