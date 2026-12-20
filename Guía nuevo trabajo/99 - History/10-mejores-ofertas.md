@@ -6,6 +6,7 @@ Registro de cambios de [Etapa 10: Mejores ofertas](../10-mejores-ofertas/). Lo m
 
 ## 2026-12-20
 
+- Imágenes ofertas-1..7 activadas (nombres y contenido verificados).
 - Etapa reescrita en prosa (sin viñetas) en tres bloques: 1. La mentalidad: buscar siempre lo mejor (llegar a un puesto no es quedarse, ejemplo de Nicole; buscar con filtro; mantener el perfil vivo); 2. Evaluar y negociar (evaluación con ejemplo de dos ofertas y la matriz, señales de alerta, negociación con frases); 3. Crecer de forma continua (mantenerse al día, cita de Heráclito, ciclo continuo en una línea). Checklist nuevo. Imágenes pendientes.
 
 
