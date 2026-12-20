@@ -22,7 +22,7 @@ Abre tu herramienta de seguimiento (Etapa 4) y actualiza el estado, la próxima 
 
 ## Evalúate con honestidad
 
-Tómate unos minutos para revisar tu desempeño. ¿Tu pitch fue claro? ¿Tus historias STAR tenían resultados? ¿Hubo alguna pregunta que no supiste responder? Cada entrevista es práctica, y cada aprendizaje va a tu plan de formación (Etapa 6).
+Tómate unos minutos para revisar tu desempeño. ¿Tu presentación personal fue clara? ¿Tus historias STAR tenían resultados? ¿Hubo alguna pregunta que no supiste responder? Cada entrevista es práctica, y cada aprendizaje va a tu plan de formación (Etapa 6).
 
 ## Da seguimiento
 

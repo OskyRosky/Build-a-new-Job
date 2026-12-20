@@ -6,6 +6,7 @@ Registro de cambios de [Etapa 9: Después de la entrevista](../09-entrevistas-de
 
 ## 2026-12-20
 
+- "¿Tu pitch fue claro?" cambiado a "¿Tu presentación personal fue clara?".
 - Renombrada a "Después de la entrevista" (título y barra de navegación).
 
 

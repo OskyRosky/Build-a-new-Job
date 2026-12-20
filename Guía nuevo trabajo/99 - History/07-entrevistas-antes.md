@@ -6,6 +6,7 @@ Registro de cambios de [Etapa 7: Previo a la entrevista](../07-entrevistas-antes
 
 ## 2026-12-20
 
+- Mejoras tras revisión: secciones agrupadas en tres bloques (1. El primer contacto, 2. Conocer el puesto, tu perfil y la empresa, 3. Practicar y llegar listo); nueva sección "Ten clara tu expectativa salarial" + ítem en checklist; traducción de "The more I sweat in peace…"; plantillas con vocabulario unificado (jd-vs-cv.md: "Comparación entre el puesto y mi CV", "descripción del puesto", "presentación personal"; banco-preguntas.md: "Recursos Humanos").
 - Imágenes activadas (7). Archivos 7-N renombrados por contenido: 7-1→previo-1 (Llegó la invitación), 7-2→previo-2 (sweat in peace), 7-3→previo-3 (¿Cómo encaja mi perfil?), 7-6→previo-4 (Conoce la empresa), 7-4→previo-5 (Mi presentación personal), 7-7→previo-6 (Practica el formato de la prueba, en pruebas técnicas), 7-5→previo-7 (Todo listo, en logística).
 - Tabla de las tres etapas de entrevistas reemplazada por un párrafo. Referencia a jd-vs-cv.md ahora con nombre descriptivo ("Comparación entre el puesto y mi CV") y explicación de su contenido; plantillas con nombres descriptivos. Seis marcadores ocultos de imagen previo-1..6.
 - Etapa renombrada a "Previo a la entrevista" (título: "Etapa 7: Entrevistas · Previo a la entrevista").

@@ -2,7 +2,7 @@
 
 Prepara tu respuesta a cada una (idealmente en formato STAR) y practica en voz alta.
 
-## A. Preguntas de HR / Recruiter
+## A. Preguntas de Recursos Humanos
 1. Cuéntame sobre ti.
 2. ¿Por qué estás buscando un cambio?
 3. ¿Por qué quieres trabajar en esta empresa?
@@ -46,7 +46,7 @@ Prepara tu respuesta a cada una (idealmente en formato STAR) y practica en voz a
 - Presentación de un proyecto propio
 - Pruebas psicométricas o de idioma
 
-**Tip:** pregunta siempre a HR el formato de la prueba, la duración y qué herramientas puedes usar.
+**Tip:** pregunta siempre a Recursos Humanos el formato de la prueba, la duración y qué herramientas puedes usar.
 
 ## E. Preguntas para hacerle al entrevistador
 Elige 3-5 según con quién hables. Nunca digas "no tengo preguntas".

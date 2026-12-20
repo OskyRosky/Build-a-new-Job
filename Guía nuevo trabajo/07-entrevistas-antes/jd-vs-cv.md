@@ -1,9 +1,9 @@
-# Comparación: Job Description vs mi CV
+# Comparación entre el puesto y mi CV
 
 **Empresa:** ____ **Puesto:** ____ **Fecha entrevista:** ____
 
 ## 1. Requisitos de la oferta
-| Requisito (copiado del JD) | Obligatorio / Deseable | ¿Lo cumplo? (Sí/Parcial/No) | Evidencia (proyecto STAR, experiencia) | Cómo lo voy a explicar |
+| Requisito (copiado de la descripción del puesto) | Obligatorio / Deseable | ¿Lo cumplo? (Sí/Parcial/No) | Evidencia (proyecto STAR, experiencia) | Cómo lo voy a explicar |
 |----------------------------|------------------------|-----------------------------|----------------------------------------|------------------------|
 | | | | | |
 | | | | | |
@@ -27,7 +27,7 @@
 - Cultura y valores:
 - Entrevistadores (nombre, rol, trayectoria):
 
-## 5. Mi pitch para este puesto (2 min)
+## 5. Mi presentación personal para este puesto (1 a 2 min)
 >
 
 ## 6. Mis preguntas para esta entrevista
