@@ -7,6 +7,8 @@ La entrevista no termina cuando cierras la llamada o sales de la oficina. El cic
 
 Quedes o no quedes, esta etapa tiene dos objetivos. El primero es irte siempre de la mejor forma posible, porque las puertas que dejas abiertas pueden volver a abrirse. El segundo, y el más importante, es aprender: cada entrevista te muestra qué hiciste bien, qué puedes mejorar y qué todavía tienes que trabajar.
 
+![El ciclo sigue abierto](../../ima/despues-1.png)
+
 ## 1. Cerrar con gratitud
 
 Agradecer es sencillo y casi nadie lo hace bien. Es la forma de cerrar con la misma educación con la que empezaste.
@@ -21,6 +23,8 @@ Cuando terminas todo el ciclo de entrevistas, vale la pena escribirle también a
 
 > Hola [Nombre], ya terminé todas las etapas del proceso para [puesto]. Quería agradecerte por tu acompañamiento: para mí fue una experiencia muy constructiva. Quedo a la espera de los resultados y, de nuevo, muchas gracias por todo lo que hiciste durante el proceso. Quedo atenta.
 
+![Nicole agradece a quienes la acompañaron](../../ima/despues-2.png)
+
 ## 2. Aprender de cada entrevista
 
 Más allá del resultado, la entrevista es sobre todo una oportunidad de aprender. Para aprovecharla hay que registrar, evaluar y convertir lo aprendido en mejoras concretas.
@@ -31,6 +35,8 @@ Ese mismo día, mientras lo tienes fresco, abre tu herramienta de seguimiento ([
 
 En unos días ya no vas a recordar los detalles. Lo que no anotas, no lo puedes mejorar.
 
+![Nicole registra lo que pasó en la entrevista](../../ima/despues-3.png)
+
 ### Evalúate con honestidad
 
 Después, tómate unos minutos para evaluarte. Hazte tres preguntas: qué hice bien, qué no estuvo tan bien y puedo mejorar, y qué todavía tengo que trabajar.
@@ -39,11 +45,15 @@ Por ejemplo, después de una entrevista Nicole anotó: *"Bien: mi presentación 
 
 Sé justo contigo. No se trata de castigarte por lo que salió mal, sino de ver con claridad dónde estás.
 
+![Qué hice bien, qué puedo mejorar y qué tengo que trabajar](../../ima/despues-4.png)
+
 ### Lleva lo aprendido a tu CV, tu portafolio y tu formación
 
 Lo que descubres en una entrevista sirve para mejorar todo lo anterior. Si notaste que un proyecto no se entendía bien, mejóralo en tu portafolio STAR ([Etapa 3](../03-portafolio-star/)). Si te preguntaron por algo que sí sabes hacer pero no aparece en tu CV, agrégalo ([Etapa 2](../02-presencia-y-marca/)). Si el entrevistador no encontró tu repositorio o tu documentación estaba incompleta, trabaja esa visibilidad. Y lo que todavía tienes que trabajar va directo a tu plan de formación ([Etapa 6](../06-constancia-y-formacion/)).
 
 Así cada entrevista, aunque no termine en oferta, deja tu perfil un poco más fuerte para la siguiente.
+
+![Cada entrevista te deja más fuerte](../../ima/despues-5.png)
 
 ### Entrevistas para entrenar y entrevistas para llegar
 
@@ -54,6 +64,8 @@ Si estás empezando, tiene sentido presentarte a algunas entrevistas también pa
 Si ya tienes un nivel intermedio o senior, la situación cambia. Ya no necesitas tanto entrenamiento, y tu tiempo vale más. Lo lógico es postular a los lugares donde realmente quieres llegar y prepararte a fondo para cada uno.
 
 En ambos casos la evaluación es la misma: qué salió bien, qué salió mal y cómo mejorar.
+
+![Entrevistas para entrenar y entrevistas para llegar](../../ima/despues-6.png)
 
 ## 3. Dar seguimiento y dejar la puerta abierta
 
@@ -82,6 +94,8 @@ Aun así, despídete siempre con educación. Por ejemplo:
 Si quieres, pide feedback con amabilidad: *"Me gustaría seguir mejorando. ¿Podrías compartirme algún comentario sobre mi proceso?"*. No siempre van a responder, pero cuando lo hacen, ese comentario vale oro y va directo a tu evaluación.
 
 No quedar hoy no significa no quedar nunca. Puede que la persona elegida no acepte, que se vaya a los pocos meses o que el equipo crezca. En ese momento alguien va a pensar: *"¿Te acuerdas de la candidata que se despidió tan bien? Llamémosla."*. Por eso siempre hay que irse con la mejor actitud.
+
+![Dejar la puerta abierta](../../ima/despues-7.png)
 
 ## ✅ Para cerrar la Etapa 9 debes tener
 
