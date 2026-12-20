@@ -7,7 +7,7 @@ Llegaste al final de la guía. Pero, como verás, el final es en realidad un nue
 
 Empezaste con una pregunta sencilla: cómo conseguir una mejor posición laboral. En el camino descubriste que la respuesta no estaba en postular más, sino en construir mejor. Nicole recorrió contigo cada etapa, con dudas, con entrevistas que salieron bien y otras que no tanto, y con la constancia de seguir adelante. Ese mismo camino es el tuyo.
 
-<!-- Imagen pendiente: ![El final es un nuevo comienzo](../../ima/epilogo-1.png) -->
+![El final es un nuevo comienzo](../../ima/epilogo-1.png)
 
 ## Lo que construiste
 
@@ -29,7 +29,7 @@ Si recorriste las etapas, hoy tienes algo que la mayoría de las personas no tie
 
 Esos son tus **cimientos**, y nadie te los puede quitar. Una empresa puede cerrar, un puesto puede desaparecer y un proceso puede no salir como esperabas, pero la claridad, la evidencia de tu trabajo y la forma en que te preparas se quedan contigo y te acompañan a donde vayas.
 
-<!-- Imagen pendiente: ![Tus cimientos](../../ima/epilogo-2.png) -->
+![Tus cimientos](../../ima/epilogo-2.png)
 
 ## Cuando consigas el trabajo
 
@@ -41,7 +41,7 @@ Documenta desde el primer día. Cada proyecto nuevo, cada problema que resuelves
 
 Mantén vivos tu CV, tu LinkedIn y tu página web, aunque no estés buscando nada. No esperes a necesitarlos. Y sigue formándote, porque el cambio es la única constante.
 
-<!-- Imagen pendiente: ![Nicole en su primer día de trabajo](../../ima/epilogo-3.png) -->
+![Nicole en su primer día de trabajo](../../ima/epilogo-3.png)
 
 ## El ciclo continúa
 
@@ -51,7 +51,7 @@ Esta guía no se usa una sola vez. Vuelve a ella cada tres a seis meses, aunque 
 
 Cada vuelta te encuentra un poco más fuerte que la anterior. No hace falta rehacerlo todo: basta con revisar, ajustar lo que cambió y dar el siguiente paso.
 
-<!-- Imagen pendiente: ![El ciclo continúa cada tres a seis meses](../../ima/epilogo-4.png) -->
+![El ciclo continúa cada tres a seis meses](../../ima/epilogo-4.png)
 
 ## Comparte lo que aprendiste
 
@@ -59,7 +59,7 @@ Esta guía nació para ayudar, y crece cuando se comparte. Si te sirvió, compá
 
 Mucho éxito en tu camino. Prepárate, sé constante, mantente humilde y nunca dejes de crecer.
 
-<!-- Imagen pendiente: ![Mucho éxito en tu camino](../../ima/epilogo-5.png) -->
+![Mucho éxito en tu camino](../../ima/epilogo-5.png)
 
 ---
 

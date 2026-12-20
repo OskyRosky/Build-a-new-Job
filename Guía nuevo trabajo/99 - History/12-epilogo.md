@@ -6,6 +6,7 @@ Registro de cambios de [Epílogo](../12-epilogo/). Lo más reciente va arriba.
 
 ## 2026-12-20
 
+- Imágenes epilogo-1..5 activadas (nombres y contenido verificados).
 - Texto mejorado en prosa manteniendo la esencia y la tabla resumen (filas 7-10 actualizadas a los nuevos contenidos). Párrafo de Nicole en la introducción, "Cuando consigas el trabajo" sin viñetas, ciclo en una línea, cierre ampliado. 5 marcadores ocultos de imagen epilogo-1..5.
 
 
