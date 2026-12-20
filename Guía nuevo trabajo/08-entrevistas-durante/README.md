@@ -53,7 +53,7 @@ Casi todas las entrevistas combinan varias de estas partes: tu presentación, tu
 
 Casi siempre empieza con *"Háblame de ti"*. Es la primera oportunidad de mostrar claridad, y muchas personas la desperdician.
 
-No respondas *"Mi nombre es Nicole García, tengo 28 años y vivo en…"*. Tu nombre ya lo saben, y tus datos personales no responden a lo que preguntan. Lo que quieren saber es quién eres profesionalmente. Empieza por tu perfil, sigue con tus habilidades y tus proyectos más relevantes para el puesto, y cierra ofreciéndote a ampliar. Todo en dos o tres minutos.
+No respondas *"Mi nombre es Nicole García, tengo YX años y vivo en…"*. Tu nombre ya lo saben, y tus datos personales no responden a lo que preguntan. Lo que quieren saber es quién eres profesionalmente. Empieza por tu perfil, sigue con tus habilidades y tus proyectos más relevantes para el puesto, y cierra ofreciéndote a ampliar. Todo en dos o tres minutos.
 
 Por ejemplo, Nicole podría decir: *"Un gusto. Soy ingeniera de software con cuatro años de experiencia en desarrollo de aplicaciones web. Mis fortalezas son el desarrollo backend y la automatización de pruebas. Uno de mis proyectos recientes fue una plataforma de reservas que redujo el tiempo de atención en un 30 %. Me interesa este puesto porque combina lo que hago con el tipo de producto que ustedes construyen. Con mucho gusto respondo cualquier pregunta o duda que tengan."*
 
@@ -77,7 +77,7 @@ Una respuesta no debe convertirse en un monólogo de cinco o seis minutos sin qu
 
 Además, cada respuesta debe estar fundamentada. Decir *"sé trabajar con Docker"* es una afirmación; mostrar un proyecto tuyo funcionando es una prueba. Por eso importan tanto tu portafolio y tu GitHub. Si la persona quiere más detalle y te da el espacio, puedes abrir el proyecto: compartir pantalla, mostrar el repositorio con su documentación, o levantar el contenedor de Docker y explicar el proyecto funcionando.
 
-Eso suma una cantidad enorme de puntos, porque muestra a alguien serio, que da a conocer lo que ha hecho, que lo demuestra, que lo fundamenta y que además lo pone a disposición de otros. Ten esos enlaces abiertos antes de empezar, para no buscarlos en el momento.
+ƒEso suma una cantidad enorme de puntos, porque muestra a alguien serio, que da a conocer lo que ha hecho, que lo demuestra, que lo fundamenta y que además lo pone a disposición de otros. Ten esos enlaces abiertos antes de empezar, para no buscarlos en el momento.
 
 ![Nicole muestra su proyecto en GitHub y Docker](../../ima/durante-7.png)
 
