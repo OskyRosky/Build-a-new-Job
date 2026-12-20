@@ -13,7 +13,7 @@ Ese primer mensaje explica por qué en la [Etapa 2](../02-presencia-y-marca/) in
 
 El correo debe parecerse a tu nombre, sin apodos ni números al azar: algo como nombre.apellido@… transmite seriedad desde el primer contacto. Lo mismo aplica a tu perfil de LinkedIn, tu GitHub o tu página personal: el mismo nombre, la misma foto y la misma historia en todos lados. Cuando todo coincide, quien te contacta confía más rápido. Responde ese primer mensaje pronto, con cortesía y de forma breve, y confirma día, hora y formato.
 
-<!-- Imagen pendiente: ![Nicole recibe una invitación a entrevista por correo y LinkedIn](../../ima/previo-1.png) -->
+![Nicole recibe una invitación a entrevista por correo y LinkedIn](../../ima/previo-1.png)
 
 ## Una fase de preparación
 
@@ -21,7 +21,7 @@ Desde que recibes la invitación hasta el día de la entrevista estás en una fa
 
 Una entrevista siempre trae incertidumbre: no sabes exactamente qué te van a preguntar ni quién estará al otro lado. Esa incertidumbre no se elimina, pero se reduce mucho con preparación. Se suele decir que la suerte llega cuando encuentra a alguien preparado. Quien llega preparado se nota desde el primer minuto, y quien improvisa también.
 
-<!-- Imagen pendiente: ![Nicole se prepara con calma antes de la entrevista](../../ima/previo-2.png) -->
+![Nicole se prepara con calma antes de la entrevista](../../ima/previo-2.png)
 
 ## Cómo suele avanzar un proceso
 
@@ -41,7 +41,7 @@ Tu CV y la descripción del puesto deben tener relación. Si eres actor de teatr
 
 Para hacerlo con orden, esta guía incluye un documento de trabajo: [Comparación entre el puesto y mi CV](jd-vs-cv.md). Ahí copias cada requisito de la descripción del puesto, marcas si lo cumples, anotas qué proyecto o experiencia lo demuestra y cómo lo vas a explicar. También tiene espacio para tus brechas, los proyectos STAR que vas a usar, lo que sabes de la empresa y tu presentación personal. Llenarlo te deja claro dónde eres fuerte y dónde no. Para las brechas, prepara una respuesta honesta: *"No lo he usado en producción, pero hice X y aprendo rápido."*
 
-<!-- Imagen pendiente: ![Nicole compara la descripción del puesto con su CV](../../ima/previo-3.png) -->
+![Nicole compara la descripción del puesto con su CV](../../ima/previo-3.png)
 
 ## Ten presentes todos tus proyectos
 
@@ -53,7 +53,7 @@ Antes de la entrevista responde tres preguntas: qué es la empresa, por qué esa
 
 Con esto tus respuestas dejan de ser genéricas. Puedes conectar lo que sabes hacer con lo que la empresa necesita, y eso es justamente lo que buscan escuchar.
 
-<!-- Imagen pendiente: ![Nicole investiga la empresa](../../ima/previo-4.png) -->
+![Nicole investiga la empresa](../../ima/previo-4.png)
 
 ## Prepara tu presentación personal
 
@@ -63,7 +63,7 @@ Piensa en ella como una hoja de ruta. Empieza por quién eres hoy, sigue con lo 
 
 El tono importa tanto como el contenido. Llegas a ayudar y a colaborar, no a demostrar que eres mejor que nadie. Habla siempre desde la humildad: con seguridad sobre lo que sabes y con apertura sobre lo que te falta.
 
-<!-- Imagen pendiente: ![Nicole practica su presentación personal en voz alta](../../ima/previo-5.png) -->
+![Nicole practica su presentación personal en voz alta](../../ima/previo-5.png)
 
 ## Practica en voz alta
 
@@ -72,6 +72,8 @@ Preparar mentalmente no es suficiente. Repasa las preguntas más probables del [
 ## Prepárate para las pruebas técnicas
 
 En muchas áreas habrá una prueba: un ejercicio en vivo, un caso para resolver en casa, un caso práctico o una presentación. Pregunta qué formato tendrá y practica justamente ese formato. Repasa los fundamentos de tu área, porque muchas pruebas evalúan bases, no trucos.
+
+![Nicole practica el formato de la prueba técnica](../../ima/previo-6.png)
 
 ## El inglés también se prepara
 
@@ -89,7 +91,7 @@ Es imposible saberlo todo, y nadie espera que lo sepas. Va a llegar una pregunta
 
 El día anterior confirma la hora, el enlace o la dirección. Si la entrevista es virtual, prueba cámara, audio e internet, y busca un lugar silencioso. Si es presencial, calcula el tiempo de llegada con margen. Ten a mano tu CV, tus notas, tu lista de preguntas y un vaso de agua.
 
-<!-- Imagen pendiente: ![Nicole lista para su entrevista virtual](../../ima/previo-6.png) -->
+![Nicole lista para su entrevista virtual](../../ima/previo-7.png)
 
 ## Plantillas
 
