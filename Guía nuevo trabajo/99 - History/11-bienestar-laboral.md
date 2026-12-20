@@ -6,6 +6,7 @@ Registro de cambios de [11: El verdadero bienestar laboral](../11-bienestar-labo
 
 ## 2026-12-20
 
+- Imágenes bienestar-1..7 activadas (nombres y contenido verificados).
 - Reescrito en prosa en tres bloques: 1. El riesgo que casi nadie ve (el empleo no es para siempre: reestructuraciones y cierres en sector público y privado, ejemplo; riesgo de concentración); 2. Hay otro mundo allá afuera (algo propio con ejemplo de Nicole, ingresos del conocimiento, mercado financiero: bonos, acciones, fondos, trading, criptos, aprender antes de invertir; todo tiene riesgo); 3. Construir con orden (flujo de caja, avanzar sin saltar al vacío). Preguntas para reflexionar ampliadas a 10. Checklist actualizado. Título del historial corregido (decía Etapa 9). Imágenes pendientes.
 
 
